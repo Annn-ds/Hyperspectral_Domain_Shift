@@ -10,6 +10,7 @@ Dữ liệu gồm 114 phổ lá, chia 4 nhóm theo năm và môi trường.
 |---|---|---|---|
 | [Data/](Data/) | Dữ liệu phổ gốc | | |
 | [Paper/](Paper/) | Bài báo gốc | | |
+| [Paper/acm_draft/](Paper/acm_draft/) | Bản thảo bài báo của nhóm (mẫu ACM sigconf, tiếng Anh); xem nhanh: [PDF](Paper/ACM_draft_preview.pdf). Nhánh `overleaf` chỉ chứa thư mục này để mở trên Overleaf | | [figures](Paper/acm_draft/figures/) |
 | [Pipeline 01](Pipeline/Pipeline_01_Spectral_Baselines/README.md) | Các mô hình cơ sở | [PLAN](Pipeline/Pipeline_01_Spectral_Baselines/PLAN.md) | [figures](Pipeline/Pipeline_01_Spectral_Baselines/results/figures/) |
 | [Pipeline 02](Pipeline/Pipeline_02_DomainShift_Quantum/README.md) | Dịch chuyển miền và học máy lượng tử | [PLAN](Pipeline/Pipeline_02_DomainShift_Quantum/PLAN.md) | [figures](Pipeline/Pipeline_02_DomainShift_Quantum/results/figures/) |
 | [Pipeline 03](Pipeline/Pipeline_03_Physics_ReliableShift/README.md) | Đặc trưng vật lý (PROSPECT), cổng rủi ro, few-shot | [PLAN](Pipeline/Pipeline_03_Physics_ReliableShift/PLAN.md) | [figures](Pipeline/Pipeline_03_Physics_ReliableShift/results/figures/) |

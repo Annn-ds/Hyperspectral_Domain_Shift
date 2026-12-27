@@ -141,6 +141,7 @@ set PY=C:\Users\Admin\anaconda3\envs\plantgpu\python.exe
 %PY% external_eval.py gate     (và: prospect, stress, spatial)
 %PY% analyze_p03.py domain compare gate extgate conformal fewshot lowprev ablation
 %PY% refine_p03.py test        (03.1; rồi: run, analyze, prevalence)
+%PY% quantum_retention.py saved   (rồi: fixed, latent, paired; thăm dò: đặc trưng lượng tử có giữ được khi chuyển miền)
 %PY% make_figures.py
 %PY% build_report_p03.py
 ```

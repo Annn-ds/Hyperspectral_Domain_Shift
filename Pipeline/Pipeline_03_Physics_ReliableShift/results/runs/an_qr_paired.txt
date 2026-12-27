@@ -1,0 +1,41 @@
+    clf           a               b  kind   d_auc       p  p_holm
+0    LR  PROSPECT 7        paper_d1  year  0.1692  0.0002  0.0025
+3    LR  PROSPECT 7        paper_d1   all  0.0262  0.1612  0.4836
+4    LR  PROSPECT 7     SG d1 (P02)  year  0.2163  0.0002  0.0025
+7    LR  PROSPECT 7     SG d1 (P02)   all  0.0428  0.0497  0.2487
+8    LR  PROSPECT 7  8 ratios (P02)  year  0.0766  0.0972  0.1945
+11   LR  PROSPECT 7  8 ratios (P02)   all  0.0793  0.0167  0.1240
+12   LR  PROSPECT 7   EMSC spectrum  year  0.1330  0.0007  0.0045
+15   LR  PROSPECT 7   EMSC spectrum   all  0.0581  0.0125  0.1125
+16   LR  PROSPECT 7             CWT  year  0.1600  0.0002  0.0025
+19   LR  PROSPECT 7             CWT   all  0.0156  0.3562  0.4836
+20   LR         raw        paper_d1  year  0.1178  0.0007  0.0045
+23   LR         raw        paper_d1   all  0.0363  0.0657  0.2629
+24   LR         raw     SG d1 (P02)  year  0.1648  0.0002  0.0025
+27   LR         raw     SG d1 (P02)   all  0.0530  0.0222  0.1335
+28   LR         raw  8 ratios (P02)  year  0.0252  0.6341  0.6341
+31   LR         raw  8 ratios (P02)   all  0.0894  0.0155  0.1240
+32   LR         raw   EMSC spectrum  year  0.0816  0.0372  0.1117
+35   LR         raw   EMSC spectrum   all  0.0683  0.0105  0.1050
+36   LR         raw             CWT  year  0.1086  0.0012  0.0050
+39   LR         raw             CWT   all  0.0257  0.2172  0.4836
+40  SVM  PROSPECT 7        paper_d1  year  0.0145  0.6781  1.0000
+43  SVM  PROSPECT 7        paper_d1   all  0.0970  0.0040  0.0400
+44  SVM  PROSPECT 7     SG d1 (P02)  year -0.0318  0.3842  1.0000
+47  SVM  PROSPECT 7     SG d1 (P02)   all  0.0722  0.0387  0.1937
+48  SVM  PROSPECT 7  8 ratios (P02)  year  0.2775  0.0002  0.0025
+51  SVM  PROSPECT 7  8 ratios (P02)   all  0.1070  0.0187  0.1340
+52  SVM  PROSPECT 7   EMSC spectrum  year  0.0051  0.9128  1.0000
+55  SVM  PROSPECT 7   EMSC spectrum   all  0.0420  0.3059  0.9368
+56  SVM  PROSPECT 7             CWT  year  0.0625  0.0807  0.4036
+59  SVM  PROSPECT 7             CWT   all -0.0035  0.9168  1.0000
+60  SVM         raw        paper_d1  year  0.1118  0.0157  0.1102
+63  SVM         raw        paper_d1   all  0.1072  0.0065  0.0585
+64  SVM         raw     SG d1 (P02)  year  0.0655  0.1355  0.5419
+67  SVM         raw     SG d1 (P02)   all  0.0823  0.0300  0.1800
+68  SVM         raw  8 ratios (P02)  year  0.3748  0.0002  0.0025
+71  SVM         raw  8 ratios (P02)   all  0.1171  0.0167  0.1340
+72  SVM         raw   EMSC spectrum  year  0.1024  0.0365  0.2189
+75  SVM         raw   EMSC spectrum   all  0.0522  0.2342  0.9368
+76  SVM         raw             CWT  year  0.1598  0.0007  0.0060
+79  SVM         raw             CWT   all  0.0067  0.8650  1.0000
