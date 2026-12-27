@@ -1,0 +1,40 @@
+% Figure 1, drawn in TikZ so that it can be edited directly in Overleaf.
+\begin{tikzpicture}[
+  font=\sffamily\scriptsize, >={Latex[length=1.6mm]},
+  col/.style={draw=#1, fill=#1!6, rounded corners=2pt, minimum height=50mm, inner sep=0pt},
+  head/.style={font=\sffamily\bfseries\scriptsize, align=center},
+  item/.style={draw=#1!70, fill=white, rounded corners=1.5pt, align=center, inner sep=2pt, minimum height=8.6mm},
+  flow/.style={->, line width=1pt, draw=black!65}]
+\definecolor{pA}{HTML}{555555}\definecolor{pB}{HTML}{1F6FC4}\definecolor{pC}{HTML}{D9541E}\definecolor{pD}{HTML}{8A6D00}\definecolor{pE}{HTML}{00876C}
+% columns
+\node[col=pA, minimum width=28mm] (A) at (0,0) {};
+\node[col=pB, minimum width=35mm] (B) at (3.65,0) {};
+\node[col=pC, minimum width=35mm] (C) at (7.65,0) {};
+\node[col=pD, minimum width=28mm] (D) at (11.3,0) {};
+\node[col=pE, minimum width=28mm] (E) at (14.6,0) {};
+\foreach \a/\b in {A/B,B/C,C/D,D/E} \draw[flow] (\a.east) -- (\b.west);
+% 1 data
+\node[head] at (0,2.2) {1. Leaf spectra};
+\node[item=pA, text width=23mm] at (0,1.25) {114 plants, ASD\\350--2500\,nm};
+\node[item=pA, text width=23mm] at (0,0.05) {4 domains:\\2024/2025 $\times$\\greenhouse/field};
+\node[item=pA, text width=23mm] at (0,-1.4) {Remove 4 noisy\\regions: 1,641\\channels};
+% 2 representation
+\node[head] at (3.65,2.2) {2. Representation};
+\node[item=pB, text width=30mm] at (3.65,1.05) {\textbf{Amplitude-preserving}\\raw reflectance;\\PROSPECT-PRO traits};
+\node[item=pB, text width=30mm] at (3.65,-0.95) {\textbf{Amplitude-suppressing}\\derivatives, EMSC,\\wavelets, band ratios};
+% 3 encoder
+\node[head] at (7.65,2.2) {3. Encoder and classifier};
+\node[item=pC, text width=30mm] at (7.65,1.3) {\textbf{Quantum} PQK,\\DR-VQC, Dressed-QNN};
+\node[item=pC, text width=30mm] at (7.65,-0.05) {\textbf{Matched controls}\\no CNOT; Fourier; MLP\\(all 480 parameters)};
+\node[item=pC, text width=30mm] at (7.65,-1.5) {\textbf{Classical} logistic,\\SVM, di-PLS};
+% 4 protocol
+\node[head] at (11.3,2.2) {4. Domain shift};
+\node[item=pD, text width=23mm] at (11.3,1.3) {6 cross-year\\6 cross-environment\\4 leave-one-out};
+\node[item=pD, text width=23mm] at (11.3,-0.05) {\textbf{Mode A}\\target unseen};
+\node[item=pD, text width=23mm] at (11.3,-1.4) {\textbf{Mode B}\\unlabelled target\\alignment};
+% 5 evaluation
+\node[head] at (14.6,2.2) {5. Evaluation};
+\node[item=pE, text width=23mm] at (14.6,1.3) {ROC-AUC, Brier;\\chance by label\\permutation};
+\node[item=pE, text width=23mm] at (14.6,-0.05) {Plant-level paired\\tests, Holm};
+\node[item=pE, text width=23mm] at (14.6,-1.4) {\textbf{Retention}\\trained vs.\ refitted\\readout};
+\end{tikzpicture}
