@@ -1,0 +1,3 @@
+domain   EPO/di-PLS-v3              18.6s  source OOF AUC 0.902
+domain   SPORT/PORTO-PLS             3.8s  source OOF AUC 0.906
+domain   UOT-GP-ARD                  2.5s  source OOF AUC 0.872

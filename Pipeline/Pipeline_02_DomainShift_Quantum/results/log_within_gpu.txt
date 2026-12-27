@@ -1,0 +1,4 @@
+within   Spectral-QCNN          49.3s  
+within   DR-VQC                 27.6s  
+within   Dressed-QNN            29.0s  
+within   MixStyle-ResNet1D      59.0s  

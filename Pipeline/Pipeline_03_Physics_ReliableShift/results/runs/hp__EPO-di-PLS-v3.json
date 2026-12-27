@@ -1,0 +1,226 @@
+[
+ {
+  "task": "2024_GH->2025_GH",
+  "mode": "A",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 1
+ },
+ {
+  "task": "2025_GH->2024_GH",
+  "mode": "A",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 6
+ },
+ {
+  "task": "2024_Field->2025_Field",
+  "mode": "A",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 7
+ },
+ {
+  "task": "2025_Field->2024_Field",
+  "mode": "A",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 5
+ },
+ {
+  "task": "2024_GH->2024_Field",
+  "mode": "A",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 1
+ },
+ {
+  "task": "2024_Field->2024_GH",
+  "mode": "A",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 7
+ },
+ {
+  "task": "2025_GH->2025_Field",
+  "mode": "A",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 6
+ },
+ {
+  "task": "2025_Field->2025_GH",
+  "mode": "A",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 5
+ },
+ {
+  "task": "LODO->2024_GH",
+  "mode": "A",
+  "epo_r": 1,
+  "lam": 1,
+  "A": 3
+ },
+ {
+  "task": "LODO->2024_Field",
+  "mode": "A",
+  "epo_r": 1,
+  "lam": 100,
+  "A": 1
+ },
+ {
+  "task": "LODO->2025_GH",
+  "mode": "A",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 2
+ },
+ {
+  "task": "LODO->2025_Field",
+  "mode": "A",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 1
+ },
+ {
+  "task": "2024->2025",
+  "mode": "A",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 2
+ },
+ {
+  "task": "2025->2024",
+  "mode": "A",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 8
+ },
+ {
+  "task": "GH->Field",
+  "mode": "A",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 1
+ },
+ {
+  "task": "Field->GH",
+  "mode": "A",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 1
+ },
+ {
+  "task": "2024_GH->2025_GH",
+  "mode": "B",
+  "epo_r": 0,
+  "lam": 1000,
+  "A": 1
+ },
+ {
+  "task": "2025_GH->2024_GH",
+  "mode": "B",
+  "epo_r": 0,
+  "lam": 1,
+  "A": 6
+ },
+ {
+  "task": "2024_Field->2025_Field",
+  "mode": "B",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 7
+ },
+ {
+  "task": "2025_Field->2024_Field",
+  "mode": "B",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 5
+ },
+ {
+  "task": "2024_GH->2024_Field",
+  "mode": "B",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 1
+ },
+ {
+  "task": "2024_Field->2024_GH",
+  "mode": "B",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 7
+ },
+ {
+  "task": "2025_GH->2025_Field",
+  "mode": "B",
+  "epo_r": 0,
+  "lam": 1000,
+  "A": 6
+ },
+ {
+  "task": "2025_Field->2025_GH",
+  "mode": "B",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 5
+ },
+ {
+  "task": "LODO->2024_GH",
+  "mode": "B",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 4
+ },
+ {
+  "task": "LODO->2024_Field",
+  "mode": "B",
+  "epo_r": 1,
+  "lam": 0,
+  "A": 1
+ },
+ {
+  "task": "LODO->2025_GH",
+  "mode": "B",
+  "epo_r": 1,
+  "lam": 0,
+  "A": 2
+ },
+ {
+  "task": "LODO->2025_Field",
+  "mode": "B",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 1
+ },
+ {
+  "task": "2024->2025",
+  "mode": "B",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 2
+ },
+ {
+  "task": "2025->2024",
+  "mode": "B",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 8
+ },
+ {
+  "task": "GH->Field",
+  "mode": "B",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 1
+ },
+ {
+  "task": "Field->GH",
+  "mode": "B",
+  "epo_r": 0,
+  "lam": 0,
+  "A": 1
+ }
+]

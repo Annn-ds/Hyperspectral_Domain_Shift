@@ -1,0 +1,10 @@
+PASS E1 
+PASS PROSPECT-PRO reflectance == torchrtm 1.6855866653724128e-05
+PASS energy: R + T <= 1 
+PASS inversion recovers N, Cab, Cw (median |log error|) with a 1 % specular offset [0.003 0.002 0.007 0.02  0.002 0.037 0.04 ]
+PASS synthetic RMSE 0.0004838496732954746
+PASS inversion is stateless 0.0
+PASS splice removes the steps max step 0.0142 -> 0.00006
+PASS splice leaves 400-725 nm untouched 
+PASS EMSC removes gain, offset and tilt 
+PASS EMSC keeps amplitude 

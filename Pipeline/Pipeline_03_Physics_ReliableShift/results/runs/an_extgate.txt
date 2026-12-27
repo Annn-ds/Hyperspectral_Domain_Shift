@@ -1,0 +1,41 @@
+
+== all pairs by decision
+            auc    acc     n
+decision                    
+ADAPT     0.524  0.500    82
+RED       0.552  0.522  1075
+TRUST     0.662  0.599    43
+without same-plant (phase) pairs: {'mean': {'ADAPT': 0.43, 'RED': 0.552, 'TRUST': 0.384}, 'size': {'ADAPT': 41, 'RED': 1070, 'TRUST': 9}}
+
+== source AUC >= .70 by decision
+            auc    acc    n
+decision                   
+ADAPT     0.546  0.519   34
+RED       0.574  0.536  443
+TRUST     0.598  0.542   18
+without same-plant (phase) pairs: {'mean': {'ADAPT': 0.47, 'RED': 0.573, 'TRUST': 0.393}, 'size': {'ADAPT': 18, 'RED': 438, 'TRUST': 6}}
+
+== external gate
+               subset          signal  pairs    rho      p  failure_AUC  p_holm
+0           all pairs      domain_AUC    240 -0.306  0.003        0.635   0.030
+1           all pairs        MMD2_rbf    240 -0.188  0.034        0.596   0.306
+2           all pairs          DI_med    240 -0.167  0.051        0.573   0.408
+3           all pairs         out_AOA    240 -0.096  0.251        0.544   1.000
+4           all pairs         LPD_med    240  0.054  0.463        0.530   1.000
+5           all pairs       simca_out    240 -0.131  0.077        0.590   0.538
+6           all pairs             ESS    240 -0.087  0.282        0.480   1.000
+7           all pairs  RMSE_RTM_ratio    240 -0.013  0.758        0.534   1.000
+8           all pairs             ATC    240 -0.049  0.557        0.502   1.000
+9           all pairs         nuclear    240  0.226  0.002        0.584   0.022
+10          all pairs    disagreement    240  0.049  0.514        0.503   1.000
+11  source AUC >= .70      domain_AUC    120 -0.309  0.005        0.667   0.050
+12  source AUC >= .70        MMD2_rbf    120 -0.153  0.177        0.605   1.000
+13  source AUC >= .70          DI_med    120 -0.157  0.183        0.575   1.000
+14  source AUC >= .70         out_AOA    120 -0.061  0.584        0.544   1.000
+15  source AUC >= .70         LPD_med    120 -0.011  0.919        0.505   1.000
+16  source AUC >= .70       simca_out    120 -0.195  0.064        0.599   0.575
+17  source AUC >= .70             ESS    120 -0.168  0.133        0.461   1.000
+18  source AUC >= .70  RMSE_RTM_ratio    120 -0.060  0.546        0.539   1.000
+19  source AUC >= .70             ATC    120 -0.033  0.833        0.452   1.000
+20  source AUC >= .70         nuclear    120  0.321  0.001        0.607   0.011
+21  source AUC >= .70    disagreement    120  0.075  0.514        0.484   1.000

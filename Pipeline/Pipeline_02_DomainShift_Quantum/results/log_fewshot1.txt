@@ -1,0 +1,8 @@
+fewshot  target-only:sig         0.1s  
+fewshot  target-only:d1          0.4s  
+fewshot  di-PLS-DA               6.0s  
+fewshot  CORAL-SVM-RBF           0.5s  
+fewshot  PQK-SVM                 0.8s  
+fewshot  PM-MLP                  5.2s  
+fewshot  DI-SpectralFormer      10.2s  
+fewshot  DR-VQC                 25.9s  

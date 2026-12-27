@@ -1,0 +1,194 @@
+[
+ {
+  "task": "2024_GH->2025_GH",
+  "mode": "A",
+  "kind": "SPORT",
+  "nc": "[1, 0, 0, 0]"
+ },
+ {
+  "task": "2025_GH->2024_GH",
+  "mode": "A",
+  "kind": "SPORT",
+  "nc": "[3, 0, 3, 0]"
+ },
+ {
+  "task": "2024_Field->2025_Field",
+  "mode": "A",
+  "kind": "PORTO",
+  "nc": "1"
+ },
+ {
+  "task": "2025_Field->2024_Field",
+  "mode": "A",
+  "kind": "SPORT",
+  "nc": "[2, 1, 0, 0]"
+ },
+ {
+  "task": "2024_GH->2024_Field",
+  "mode": "A",
+  "kind": "SPORT",
+  "nc": "[1, 0, 0, 0]"
+ },
+ {
+  "task": "2024_Field->2024_GH",
+  "mode": "A",
+  "kind": "PORTO",
+  "nc": "1"
+ },
+ {
+  "task": "2025_GH->2025_Field",
+  "mode": "A",
+  "kind": "SPORT",
+  "nc": "[3, 0, 3, 0]"
+ },
+ {
+  "task": "2025_Field->2025_GH",
+  "mode": "A",
+  "kind": "SPORT",
+  "nc": "[2, 1, 0, 0]"
+ },
+ {
+  "task": "LODO->2024_GH",
+  "mode": "A",
+  "kind": "SPORT",
+  "nc": "[1, 0, 0, 0]"
+ },
+ {
+  "task": "LODO->2024_Field",
+  "mode": "A",
+  "kind": "SPORT",
+  "nc": "[1, 0, 0, 0]"
+ },
+ {
+  "task": "LODO->2025_GH",
+  "mode": "A",
+  "kind": "SPORT",
+  "nc": "[1, 0, 0, 0]"
+ },
+ {
+  "task": "LODO->2025_Field",
+  "mode": "A",
+  "kind": "SPORT",
+  "nc": "[1, 0, 0, 0]"
+ },
+ {
+  "task": "2024->2025",
+  "mode": "A",
+  "kind": "SPORT",
+  "nc": "[3, 1, 0, 0]"
+ },
+ {
+  "task": "2025->2024",
+  "mode": "A",
+  "kind": "SPORT",
+  "nc": "[1, 3, 0, 3]"
+ },
+ {
+  "task": "GH->Field",
+  "mode": "A",
+  "kind": "SPORT",
+  "nc": "[1, 0, 0, 0]"
+ },
+ {
+  "task": "Field->GH",
+  "mode": "A",
+  "kind": "SPORT",
+  "nc": "[1, 0, 0, 0]"
+ },
+ {
+  "task": "2024_GH->2025_GH",
+  "mode": "B",
+  "kind": "SPORT",
+  "nc": "[1, 0, 0, 0]"
+ },
+ {
+  "task": "2025_GH->2024_GH",
+  "mode": "B",
+  "kind": "SPORT",
+  "nc": "[3, 0, 3, 0]"
+ },
+ {
+  "task": "2024_Field->2025_Field",
+  "mode": "B",
+  "kind": "PORTO",
+  "nc": "1"
+ },
+ {
+  "task": "2025_Field->2024_Field",
+  "mode": "B",
+  "kind": "SPORT",
+  "nc": "[2, 1, 0, 0]"
+ },
+ {
+  "task": "2024_GH->2024_Field",
+  "mode": "B",
+  "kind": "SPORT",
+  "nc": "[1, 0, 0, 0]"
+ },
+ {
+  "task": "2024_Field->2024_GH",
+  "mode": "B",
+  "kind": "PORTO",
+  "nc": "1"
+ },
+ {
+  "task": "2025_GH->2025_Field",
+  "mode": "B",
+  "kind": "SPORT",
+  "nc": "[3, 0, 3, 0]"
+ },
+ {
+  "task": "2025_Field->2025_GH",
+  "mode": "B",
+  "kind": "SPORT",
+  "nc": "[2, 1, 0, 0]"
+ },
+ {
+  "task": "LODO->2024_GH",
+  "mode": "B",
+  "kind": "SPORT",
+  "nc": "[1, 0, 2, 0]"
+ },
+ {
+  "task": "LODO->2024_Field",
+  "mode": "B",
+  "kind": "SPORT",
+  "nc": "[1, 0, 0, 0]"
+ },
+ {
+  "task": "LODO->2025_GH",
+  "mode": "B",
+  "kind": "SPORT",
+  "nc": "[1, 0, 0, 0]"
+ },
+ {
+  "task": "LODO->2025_Field",
+  "mode": "B",
+  "kind": "SPORT",
+  "nc": "[1, 0, 0, 0]"
+ },
+ {
+  "task": "2024->2025",
+  "mode": "B",
+  "kind": "SPORT",
+  "nc": "[3, 0, 0, 0]"
+ },
+ {
+  "task": "2025->2024",
+  "mode": "B",
+  "kind": "PORTO",
+  "nc": "2"
+ },
+ {
+  "task": "GH->Field",
+  "mode": "B",
+  "kind": "SPORT",
+  "nc": "[1, 0, 0, 0]"
+ },
+ {
+  "task": "Field->GH",
+  "mode": "B",
+  "kind": "SPORT",
+  "nc": "[1, 0, 0, 0]"
+ }
+]

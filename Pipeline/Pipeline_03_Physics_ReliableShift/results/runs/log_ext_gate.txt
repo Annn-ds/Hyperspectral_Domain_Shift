@@ -1,0 +1,18 @@
+16 domains {'CAAN4|glass|early': 80, 'CAAN4|glass|late': 80, 'CUPE|field|early': 80, 'CUPE|field|late': 80, 'CUPE|glass|early': 80, 'CUPE|glass|late': 80, 'HEAN3|glass|early': 80, 'HEAN3|glass|late': 58, 'POCA19|glass|early': 80, 'POCA19|glass|late': 80, 'RASA2|glass|early': 80, 'RASA2|glass|late': 76, 'SEIT|glass|early': 32, 'SEIT|glass|late': 32, 'SOBI2|glass|early': 64, 'SOBI2|glass|late': 48}
+                 auc_src    auc    acc
+model                                 
+EPO/di-PLS-v3      0.648  0.548  0.524
+LR-phys11          0.659  0.556  0.522
+SPORT/PORTO-PLS    0.663  0.561  0.526
+TabPFN-v2          0.642  0.567  0.533
+UOT-GP-ARD         0.607  0.539  0.513
+           auc    acc
+kind                 
+phase    0.670  0.600
+site     0.540  0.534
+species  0.546  0.518
+           mean  size
+decision             
+ADAPT     0.524    82
+RED       0.552  1075
+TRUST     0.662    43

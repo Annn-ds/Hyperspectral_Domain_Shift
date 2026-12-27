@@ -1,0 +1,3 @@
+model,grad_var_mean,grad_abs_mean,frac_params_var_below_1e_4
+DR-VQC,0.0005402532,0.015910488,0.08333333333333333
+Spectral-QCNN,0.011929378,0.07767423,0.0

@@ -1,0 +1,5 @@
+domain   MPS-TensorNet              24.7s  source OOF AUC 0.875
+domain   DI-SpectralFormer-v3       30.2s  source OOF AUC 0.903
+domain   SpectralFormer-scratch     28.1s  source OOF AUC 0.908
+domain   TabPFN-v2                  28.6s  source OOF AUC 0.907
+domain   Phys-ResNet1D             128.0s  source OOF AUC 0.926

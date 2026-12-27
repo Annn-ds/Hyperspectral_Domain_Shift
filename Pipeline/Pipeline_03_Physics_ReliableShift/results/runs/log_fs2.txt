@@ -1,0 +1,2 @@
+fewshot  DI-SpectralFormer-v3       24.2s  
+fewshot  TabPFN-v2                 112.4s  

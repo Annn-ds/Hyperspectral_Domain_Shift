@@ -1,0 +1,47 @@
+
+== coverage, nominal .80
+                 coverage  abstain  acc_singleton    ESS
+kind method                                             
+LODO WCP            0.680    0.352          0.699  0.301
+     unweighted     0.651    0.125          0.690  0.301
+env  WCP            0.643    0.330          0.706  0.423
+     unweighted     0.573    0.195          0.668  0.423
+year WCP            0.655    0.478          0.627  0.405
+     unweighted     0.473    0.205          0.556  0.405
+
+== ESS per task
+task
+2024_GH->2025_GH          0.218
+2025_GH->2024_GH          0.298
+2024_Field->2025_Field    0.210
+2025_Field->2024_Field    0.276
+2024_GH->2024_Field       0.581
+2024_Field->2024_GH       0.607
+2025_GH->2025_Field       0.162
+2025_Field->2025_GH       0.083
+LODO->2024_GH             0.890
+LODO->2024_Field          0.061
+LODO->2025_GH             0.112
+LODO->2025_Field          0.140
+2024->2025                0.962
+2025->2024                0.468
+GH->Field                 0.321
+Field->GH                 0.786
+
+== AURC vs error rate
+       aurc   risk
+kind              
+LODO  0.247  0.330
+env   0.294  0.365
+year  0.416  0.456
+
+== AURC
+                       aurc   risk
+model                             
+DI-SpectralFormer-v3  0.259  0.365
+EPO/di-PLS-v3         0.301  0.398
+MPS-TensorNet         0.462  0.430
+Phys-ResNet1D         0.323  0.388
+SPORT/PORTO-PLS       0.298  0.384
+TabPFN-v2             0.277  0.362
+UOT-GP-ARD            0.376  0.408

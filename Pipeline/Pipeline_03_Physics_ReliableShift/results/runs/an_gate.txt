@@ -1,0 +1,58 @@
+
+== gate v2
+                        kind    auc  auc_B   fail decision  domain_AUC  MMD2_rbf  DI_med  out_AOA  LPD_med  simca_out    ESS  RMSE_RTM_ratio  disagreement decision_P02
+task                                                                                                                                                                   
+2024_GH->2025_GH        year  0.483  0.566  1.000    ADAPT       0.957     0.282   0.553    0.457      1.0      0.565  0.505           0.857         0.043          RED
+2025_GH->2024_GH        year  0.506  0.575  0.857      RED       0.975     0.286   0.555    0.667      0.0      0.250  0.466           1.166         0.375          RED
+2024_Field->2025_Field  year  0.523  0.601  0.857    ADAPT       0.958     0.268   0.848    0.900      0.0      0.950  0.670           2.127         0.100          RED
+2025_Field->2024_Field  year  0.685  0.667  0.429    ADAPT       0.938     0.241   0.618    0.292      4.5      0.042  0.701           0.470         0.125          RED
+2024_GH->2024_Field      env  0.795  0.900  0.286    ADAPT       0.983     0.221   0.381    0.125      4.0      0.333  0.913           0.543         0.167          RED
+2024_Field->2024_GH      env  0.662  0.902  0.429      RED       0.995     0.358   0.952    0.958      0.0      0.917  0.633           1.841         0.083          RED
+2025_GH->2025_Field      env  0.696  0.729  0.286      RED       0.990     0.390   0.653    0.900      0.0      0.550  0.505           1.348         0.450          RED
+2025_Field->2025_GH      env  0.686  0.707  0.429    ADAPT       0.984     0.380   0.719    0.370      1.0      0.630  0.429           0.742         0.196        ADAPT
+LODO->2024_GH           LODO  0.788  0.809  0.286    ADAPT       0.945     0.169   0.348    0.250      5.0      0.000  0.617           1.179         0.083          RED
+LODO->2024_Field        LODO  0.731  0.741  0.286      RED       0.960     0.159   0.375    0.000     14.0      0.000  0.540           0.570         0.500          RED
+LODO->2025_GH           LODO  0.604  0.544  0.714    ADAPT       0.956     0.231   0.498    0.413      1.5      0.457  0.440           0.907         0.304          RED
+LODO->2025_Field        LODO  0.831  0.786  0.000    ADAPT       0.953     0.193   0.397    0.250      5.0      0.350  0.573           1.362         0.200          RED
+2024->2025              year  0.560  0.494  1.000    ADAPT       0.943     0.099   0.499    0.682      0.0      0.697  0.802           1.254         0.167          RED
+2025->2024              year  0.627  0.606  0.714    ADAPT       0.941     0.099   0.359    0.188      4.0      0.042  0.584           0.797         0.188          RED
+GH->Field                env  0.723  0.744  0.286      RED       0.975     0.151   0.396    0.295      3.0      0.273  0.618           0.754         0.409          RED
+Field->GH                env  0.789  0.729  0.000    ADAPT       0.980     0.154   0.596    0.429      1.0      0.057  0.764           1.327         0.157          RED
+
+== by decision
+            auc  auc_B   fail   n
+decision                         
+ADAPT     0.670  0.673  0.519  77
+RED       0.664  0.738  0.429  35
+tasks with mean AUC>=.70 opened: 4 / 6 | cross-year RED: 1 / 6
+
+== meta (16 tasks)
+            signal  rho_target_auc      p  failure_AUC  p_failure  p_holm  p_failure_holm
+0       domain_AUC           0.203  0.458        0.383      0.893   1.000           1.000
+1         MMD2_rbf          -0.271  0.311        0.535      0.358   1.000           1.000
+2           DI_med          -0.368  0.171        0.555      0.292   1.000           1.000
+3          out_AOA          -0.577  0.020        0.651      0.059   0.225           0.575
+4          LPD_med           0.609  0.013        0.679      0.026   0.162           0.291
+5        simca_out          -0.437  0.087        0.648      0.057   0.875           0.575
+6              ESS           0.253  0.370        0.550      0.312   1.000           1.000
+7   RMSE_RTM_ratio          -0.121  0.664        0.510      0.450   1.000           1.000
+8              ATC          -0.318  0.216        0.452      0.806   1.000           1.000
+9          nuclear           0.174  0.516        0.640      0.022   1.000           0.264
+10    disagreement           0.222  0.403        0.414      0.812   1.000           1.000
+11        gate_red          -0.015  1.000        0.461      0.738   1.000           1.000
+
+== replication of P02's gate correlations
+        signal           features      models    rho      p  rho_without_year
+0   domain_AUC     8 ratios (P02)  P02 models -0.817  0.000            -0.370
+1   domain_AUC     8 ratios (P02)  P03 models -0.640  0.008             0.030
+2   domain_AUC  7 PROSPECT traits  P02 models  0.338  0.200            -0.406
+3   domain_AUC  7 PROSPECT traits  P03 models  0.203  0.451            -0.394
+4     MMD2_rbf     8 ratios (P02)  P02 models -0.706  0.002            -0.576
+5     MMD2_rbf     8 ratios (P02)  P03 models -0.626  0.009            -0.321
+6     MMD2_rbf  7 PROSPECT traits  P02 models -0.209  0.438            -0.661
+7     MMD2_rbf  7 PROSPECT traits  P03 models -0.271  0.311            -0.503
+8       DI_med     8 ratios (P02)  P02 models -0.709  0.002            -0.818
+9       DI_med     8 ratios (P02)  P03 models -0.468  0.068            -0.442
+10      DI_med  7 PROSPECT traits  P02 models -0.359  0.172            -0.842
+11      DI_med  7 PROSPECT traits  P03 models -0.368  0.161            -0.552
+ATC mean abs error of predicted accuracy 0.241

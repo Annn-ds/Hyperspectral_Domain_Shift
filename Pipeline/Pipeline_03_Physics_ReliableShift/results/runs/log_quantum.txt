@@ -1,0 +1,4 @@
+quantum  Dressed-QNN                78.5s  source OOF AUC 0.895
+quantum  Separable-Dressed-QNN      64.6s  source OOF AUC 0.890
+quantum  PM-Fourier-MLP              3.2s  source OOF AUC 0.900
+quantum  PM-MLP                      3.0s  source OOF AUC 0.900

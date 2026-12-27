@@ -1,0 +1,75 @@
+              table                    case spec      acc  paper_acc    auc  paper_auc     k
+0   T3 nested LOOCV                 2024_GH  raw   95.833       95.8  1.000        NaN   NaN
+1   T3 nested LOOCV                 2024_GH   d1  100.000      100.0  1.000        NaN   NaN
+2   T3 nested LOOCV              2024_Field  raw   83.333       83.3  0.903        NaN   NaN
+3   T3 nested LOOCV              2024_Field   d1   95.833       95.8  1.000        NaN   NaN
+4   T3 nested LOOCV                 2025_GH  raw   80.435       80.4  0.892        NaN   NaN
+5   T3 nested LOOCV                 2025_GH   d1   91.304       91.3  0.992        NaN   NaN
+6   T3 nested LOOCV              2025_Field  raw   70.000       70.0  0.750        NaN   NaN
+7   T3 nested LOOCV              2025_Field   d1   95.000       95.0  0.980        NaN   NaN
+8     T4 cross-year        2024_GH->2025_GH  raw   50.000       50.0  0.403       0.40  10.0
+9     T4 cross-year        2024_GH->2025_GH   d1   43.478       43.5  0.474       0.47   3.0
+10    T4 cross-year        2025_GH->2024_GH  raw   37.500       37.5  0.222       0.22   6.0
+11    T4 cross-year        2025_GH->2024_GH   d1   45.833       45.8  0.188       0.19   4.0
+12    T4 cross-year  2024_Field->2025_Field  raw   50.000       50.0  0.750       0.75   4.0
+13    T4 cross-year  2024_Field->2025_Field   d1   50.000       50.0  0.600       0.60   8.0
+14    T4 cross-year  2025_Field->2024_Field  raw   50.000       50.0  0.549       0.55   4.0
+15    T4 cross-year  2025_Field->2024_Field   d1   62.500       62.5  0.708       0.71   6.0
+shift                  gain  offset  affine  affine+tilt  affine+noise
+VIS_Chl_SlopeRatio      0.0     0.0     0.0       0.0000        0.5603
+REIP_Guyot              0.0     0.0     0.0       0.0146        0.0167
+RE_D1_Asym              0.0     0.0     0.0       0.0171        0.1411
+NIR_RE_StepRatio        0.0     0.0     0.0       0.0236        0.0128
+NIR_Water_CR_Ratio      0.0     0.0     0.0       0.0000        0.4943
+NIR_1265_SlopeRatio     0.0     0.0     0.0       0.0000        3.4221
+SWIR1_Lignin_CR_Ratio   0.0     0.0     0.0       0.0000        0.1874
+SWIR1_Cellulose_Ratio   0.0     0.0     0.0       7.5379        0.6125
+                            min    median       max  min|d|/med|d|  sign_change
+VIS_Chl_SlopeRatio     0.009595  0.014370  0.016501       0.667691        False
+REIP_Guyot             0.257360  0.430613  0.513699       0.597659        False
+RE_D1_Asym             0.014862  0.020823  0.024268       0.713767        False
+NIR_RE_StepRatio       0.423021  0.577538  0.680767       0.732455        False
+NIR_Water_CR_Ratio     0.018286  0.028885  0.044710       0.633065        False
+NIR_1265_SlopeRatio    0.001059  0.001646  0.002611       0.643497        False
+SWIR1_Lignin_CR_Ratio  0.018286  0.028885  0.044710       0.633065        False
+SWIR1_Cellulose_Ratio  0.102706  0.125893  0.154648       0.815817        False
+bank extreme z: {'D480/D715': 5.1, 'CR1760/CR1200': 5.2, 'R900-780/NIRred': 5.2, 'D690/D715': 5.6, 'R500-450/NIRred': 5.8, 'D640/D715': 6.0}
+Cohen d (parasitized - healthy)
+                        2024_GH  2024_Field  2025_GH  2025_Field  same_sign
+VIS_Chl_SlopeRatio        3.74        1.58    -0.45        0.00      False
+REIP_Guyot               -4.00       -2.72     0.15       -0.72      False
+RE_D1_Asym               -2.60       -2.26     0.18       -0.58      False
+NIR_RE_StepRatio         -4.87       -2.95     0.18       -0.78      False
+NIR_Water_CR_Ratio       -1.62        0.18     0.39       -0.65      False
+NIR_1265_SlopeRatio      -1.09        0.40    -1.64        0.16      False
+SWIR1_Lignin_CR_Ratio    -3.04       -1.23    -0.47       -1.05       True
+SWIR1_Cellulose_Ratio     0.06       -0.24    -1.23       -0.17      False
+bank same sign: 9 /48
+raw corr of per-band effect profile between groups
+             2024_GH  2024_Field  2025_GH  2025_Field
+2024_GH        1.00        0.75     0.90        0.97
+2024_Field     0.75        1.00     0.63        0.75
+2025_GH        0.90        0.63     1.00        0.95
+2025_Field     0.97        0.75     0.95        1.00
+d1 corr of per-band effect profile between groups
+             2024_GH  2024_Field  2025_GH  2025_Field
+2024_GH        1.00        0.53     0.27        0.60
+2024_Field     0.53        1.00    -0.23        0.32
+2025_GH        0.27       -0.23     1.00        0.60
+2025_Field     0.60        0.32     0.60        1.00
+1A 2024_GH->2025_GH           n_train= 24 n_test=46
+1A 2025_GH->2024_GH           n_train= 46 n_test=24
+1A 2024_Field->2025_Field     n_train= 24 n_test=20
+1A 2025_Field->2024_Field     n_train= 20 n_test=24
+1B 2024_GH->2024_Field        n_train= 24 n_test=24
+1B 2024_Field->2024_GH        n_train= 24 n_test=24
+1B 2025_GH->2025_Field        n_train= 46 n_test=20
+1B 2025_Field->2025_GH        n_train= 20 n_test=46
+1C LODO->2024_GH              n_train= 90 n_test=24
+1C LODO->2024_Field           n_train= 90 n_test=24
+1C LODO->2025_GH              n_train= 68 n_test=46
+1C LODO->2025_Field           n_train= 94 n_test=20
+1D 2024->2025                 n_train= 48 n_test=66
+1D 2025->2024                 n_train= 66 n_test=48
+1D GH->Field                  n_train= 70 n_test=44
+1D Field->GH                  n_train= 44 n_test=70

@@ -1,0 +1,2 @@
+fewshot  Dressed-QNN            28.3s  
+fewshot  MixStyle-ResNet1D      31.9s  

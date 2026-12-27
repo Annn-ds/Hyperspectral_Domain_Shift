@@ -1,0 +1,2 @@
+fewshot  Spectral-QCNN          32.8s  
+fewshot  Physics-QKA-SVM        22.6s  

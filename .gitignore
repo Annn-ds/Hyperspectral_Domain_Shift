@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Third-party files whose redistribution terms are not confirmed (sources: README.md)
+Pipeline/Pipeline_01_Spectral_Baselines/papers/*.pdf
+Pipeline/Pipeline_03_Physics_ReliableShift/external/cabo.*
+Pipeline/Pipeline_03_Physics_ReliableShift/external/drought.*

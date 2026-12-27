@@ -1,0 +1,5 @@
+transfer,control,tasks,mean_gain,worst_cell,best_cell,cells_below_minus_01,cells
+HTL-spectrum,target-only-spectrum,cross-year,-9.514790764790699e-05,-0.004761904761904756,0.007142857142857145,0,12
+HTL-spectrum,target-only-spectrum,LODO,0.004410774410774411,-0.01428571428571428,0.025,1,12
+HTL-phys11,target-only,cross-year,-0.019619408369408366,-0.07727272727272723,0.01944444444444443,8,12
+HTL-phys11,target-only,LODO,-0.02364049723424723,-0.06818181818181812,0.025,9,12

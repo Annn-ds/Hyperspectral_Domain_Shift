@@ -1,0 +1,6 @@
+within   di-PLS-DA               5.6s  
+within   CORAL-SVM-RBF           0.9s  
+within   PQK-SVM                10.7s  
+within   Physics-QKA-SVM        10.0s  
+within   PM-MLP                  1.8s  
+within   DI-SpectralFormer      19.8s  

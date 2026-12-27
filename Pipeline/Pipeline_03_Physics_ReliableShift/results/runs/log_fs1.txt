@@ -1,0 +1,9 @@
+fewshot  target-only                 0.9s  
+fewshot  HTL-phys11                  1.0s  
+fewshot  HTL-spectrum                5.1s  
+fewshot  Trans-GLM                   1.1s  
+fewshot  EPO/di-PLS-v3              10.4s  
+fewshot  SPORT/PORTO-PLS             1.3s  
+fewshot  UOT-GP-ARD                  1.4s  
+fewshot  Phys-ResNet1D               1.3s  
+fewshot  MPS-TensorNet               1.4s  

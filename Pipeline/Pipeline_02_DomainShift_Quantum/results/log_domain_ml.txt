@@ -1,0 +1,3 @@
+domain   di-PLS-DA               7.5s  source OOF AUC 0.864
+domain   CORAL-SVM-RBF           1.2s  source OOF AUC 0.790
+domain   PQK-SVM                14.4s  source OOF AUC 0.780

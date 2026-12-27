@@ -1,0 +1,4 @@
+domain   PM-MLP                 10.1s  source OOF AUC 0.900
+domain   DI-SpectralFormer      18.8s  source OOF AUC 0.883
+domain   MixStyle-ResNet1D      58.6s  source OOF AUC 0.907
+domain   DR-VQC                 38.0s  source OOF AUC 0.804

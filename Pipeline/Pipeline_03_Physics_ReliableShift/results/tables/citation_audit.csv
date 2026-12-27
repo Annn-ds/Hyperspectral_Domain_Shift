@@ -1,0 +1,41 @@
+cited,status,found_title,found_year,found_vol,found_page,doi,note
+Bhattarai 2026 Front Plant Sci 17:2001033,match,Hyperspectral sensing to identify Orobanche minor parasitism in red clover,2026,17,2001033,10.3389/fpls.2026.2001033,found by title; volume and article number agree
+Caro 2022 Nat Commun 13:4919,match,Generalization in quantum machine learning from few training data,2022,13,4919,10.1038/s41467-022-32550-3,
+Thanasilp 2024 Nat Commun 15:5200,match,Exponential concentration in quantum kernel methods,2024,15,5200,10.1038/s41467-024-49287-w,
+Huang 2021 Nat Commun 12:2631,match,Power of data in quantum machine learning,2021,12,2631,10.1038/s41467-021-22539-9,
+Shaydulin 2022 Phys Rev A 106:042407,match,Importance of kernel bandwidth in quantum machine learning,2022,106,042407,10.1103/physreva.106.042407,
+Delilbasic 2026 IEEE JSTARS 19:30237,not confirmed,IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing,2016,9,C3-C3,10.1109/jstars.2016.2550939,
+Pesah 2021 Phys Rev X 11:041011,match,Absence of Barren Plateaus in Quantum Convolutional Neural Networks,2021,11,041011,10.1103/physrevx.11.041011,
+Hur 2022 Quantum Mach Intell 4:3,match,Quantum convolutional neural network for classical data classification,2022,4,3,10.1007/s42484-021-00061-x,
+Wu 2025 Chin Phys B 34:070302,match,Domain adaptation method inspired by quantum convolutional neural network,2025,34,070302,10.1088/1674-1056/adc7ed,volume and article number agree; query had no title
+Mari 2020 Quantum 4:340,match,Transfer learning in hybrid classical-quantum neural networks,2020,4,340,10.22331/q-2020-10-09-340,
+Hubregtsen 2022 Phys Rev A 106:042431,match,Training quantum embedding kernels on near-term quantum computers,2022,106,042431,10.1103/physreva.106.042431,
+Nikzad-Langerodi 2018 Anal Chem 90:6693,match,Domain-Invariant Partial-Least-Squares Regression,2018,90,6693-6701,10.1021/acs.analchem.8b00498,
+Roger 2003 Chemom Intell Lab Syst 66:191,match,EPO–PLS external parameter orthogonalisation of PLS application to temperature-independent measurement of suga,2003,66,191-204,10.1016/s0169-7439(03)00051-0,
+Meyer 2021 Methods Ecol Evol 12:1620,match,"Author response for ""Predicting into unknown space? Estimating the area of applicability of spatial prediction",2021,,,10.1111/2041-210x.13650/v3/response1,"10.1111/2041-210X.13650: 12, 1620-1633"
+Barber 2021 Ann Stat 49:486,match,Predictive inference with the jackknife+,2021,49,486-507,10.1214/20-aos1965,
+Saerens 2002 Neural Comput 14:21,match,"Adjusting the Outputs of a Classifier to New a
+                    <i>Priori</i>
+                    Probabili",2002,14,21-41,10.1162/089976602753284446,
+Meinshausen 2010 JRSS B 72:417,match,Stability Selection,2010,72,417-473,10.1111/j.1467-9868.2010.00740.x,
+Roberts 2017 Ecography 40:913,match,"Cross‐validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure",2017,40,913-929,10.1111/ecog.02881,
+Ploton 2020 Nat Commun 11:4540,match,Spatial validation reveals poor predictive performance of large-scale ecological mapping models,2020,11,4540,10.1038/s41467-020-18321-y,
+Nadeau 2003 Mach Learn 52:239,match,Inference for the Generalization Error,2003,52,239-281,10.1023/a:1024068626366,
+Féret 2021 Remote Sens Environ 252:112173,match,PROSPECT-PRO for estimating content of nitrogen-containing leaf proteins and other carbon-based constituents,2021,252,112173,10.1016/j.rse.2020.112173,
+Wan 2021 Remote Sens Environ 267:112724,WRONG in the plan,PROSDM: Applicability of PROSPECT model coupled with spectral derivatives and similarity metrics to retrieve l,2021,267,112761,10.1016/j.rse.2021.112761,PROSDM is article 112761; 112724 is a different paper (winter wheat chlorophyll)
+Spafford 2021 Remote Sens Environ 252:112176,match,Spectral subdomains and prior estimation of leaf structure improves PROSPECT inversion on reflectance or trans,2021,252,112176,10.1016/j.rse.2020.112176,
+Afseth 2012 Chemom Intell Lab Syst 117:92,match,"Extended multiplicative signal correction in vibrational spectroscopy, a tutorial",2012,117,92-99,10.1016/j.chemolab.2012.03.004,
+Zeaiter 2006 Chemom Intell Lab Syst 80:227,match,Dynamic orthogonal projection. A new method to maintain the on-line robustness of multivariate calibrations. A,2006,80,227-235,10.1016/j.chemolab.2005.06.011,
+Shin 2024 Phys Rev Research 6:023218,match,Dequantizing quantum machine learning models using tensor networks,2024,6,023218,10.1103/physrevresearch.6.023218,
+Benavoli 2017 JMLR 18:1,not checked,Statistical comparison of classifiers through Bayesian hierarchical modelling,2017,106,1817-1837,10.1007/s10994-017-5641-9,JMLR is not indexed by Crossref
+Barber 2023 Ann Stat 51:816,match,Conformal prediction beyond exchangeability,2023,51,816-845,10.1214/23-aos2276,
+Gil-Fuster 2024 Nat Commun 15:2277,match,Understanding quantum machine learning also requires rethinking generalization,2024,15,2277,10.1038/s41467-024-45882-z,
+Cerezo 2025 Nat Commun 16:7907,match,Does provable absence of barren plateaus imply classical simulability?,2025,16,7907,10.1038/s41467-025-63099-6,
+Flórez-Ablan 2025 Quantum Sci Technol :,match,On the similarity of bandwidth-tuned quantum kernels and classical kernels,2025,10,035051,10.1088/2058-9565/ade7ad,
+Pôças 2024 Data 9:65,match,Spectral Library of Plant Species from Montesinho Natural Park in Portugal,2024,9,65,10.3390/data9050065,
+Narimani 2025 IFAC-PapersOnLine :,match,Early Detection of Branched Broomrape (Phelipanche ramosa) Infestation in Tomato Crops by Using Leaf Spectral ,2025,59,114-119,10.1016/j.ifacol.2025.11.773,title found; the plan gave no volume
+Roger 2020 Chemom Intell Lab Syst :,match,Sequential preprocessing through ORThogonalization (SPORT) and its application to near infrared spectroscopy,2020,199,103975,10.1016/j.chemolab.2020.103975,
+Mishra 2021 Chemom Intell Lab Syst :,match,Parallel pre-processing through orthogonalization (PORTO) and its application to near-infrared spectroscopy,2021,212,104190,10.1016/j.chemolab.2020.104190,
+Pomerantsev 2014 J Chemom 28:,match,Concept and role of extreme objects in PCA/SIMCA,2013,28,429-438,10.1002/cem.2506,
+Lins 2007  :,not confirmed,Postemergence Small Broomrape (<i>Orobanche minor</i>) Control in Red Clover,2005,19,411-415,10.1614/wt-04-175r1,
+Hollmann 2025 Nature 637:319,match,Accurate predictions on small data with a tabular foundation model,2025,637,319-326,10.1038/s41586-024-08328-6,

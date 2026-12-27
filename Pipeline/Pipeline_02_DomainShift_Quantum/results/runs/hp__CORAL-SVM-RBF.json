@@ -1,0 +1,230 @@
+{
+ "A": {
+  "2024_GH->2025_GH": {
+   "how": "none",
+   "emb": null,
+   "C": 0.1,
+   "g": 0.3,
+   "slope": 20.0
+  },
+  "2025_GH->2024_GH": {
+   "how": "none",
+   "emb": null,
+   "C": 1,
+   "g": 0.3,
+   "slope": 3.0340261474086625
+  },
+  "2024_Field->2025_Field": {
+   "how": "none",
+   "emb": null,
+   "C": 0.1,
+   "g": 0.3,
+   "slope": 18.282243427526296
+  },
+  "2025_Field->2024_Field": {
+   "how": "none",
+   "emb": null,
+   "C": 10,
+   "g": 3,
+   "slope": 0.7211260508303252
+  },
+  "2024_GH->2024_Field": {
+   "how": "none",
+   "emb": null,
+   "C": 0.1,
+   "g": 0.3,
+   "slope": 20.0
+  },
+  "2024_Field->2024_GH": {
+   "how": "none",
+   "emb": null,
+   "C": 0.1,
+   "g": 0.3,
+   "slope": 18.282243427526296
+  },
+  "2025_GH->2025_Field": {
+   "how": "none",
+   "emb": null,
+   "C": 1,
+   "g": 0.3,
+   "slope": 3.0340261474086625
+  },
+  "2025_Field->2025_GH": {
+   "how": "none",
+   "emb": null,
+   "C": 10,
+   "g": 3,
+   "slope": 0.7211260508303252
+  },
+  "LODO->2024_GH": {
+   "how": "none",
+   "emb": null,
+   "C": 10,
+   "g": 1,
+   "slope": 0.8630027937333978
+  },
+  "LODO->2024_Field": {
+   "how": "none",
+   "emb": null,
+   "C": 10,
+   "g": 0.3,
+   "slope": 0.293769091929937
+  },
+  "LODO->2025_GH": {
+   "how": "none",
+   "emb": null,
+   "C": 10,
+   "g": 0.3,
+   "slope": 0.420734508747146
+  },
+  "LODO->2025_Field": {
+   "how": "none",
+   "emb": null,
+   "C": 10,
+   "g": 0.3,
+   "slope": 0.3213709445391471
+  },
+  "2024->2025": {
+   "how": "none",
+   "emb": null,
+   "C": 0.1,
+   "g": 0.3,
+   "slope": 6.808068156050241
+  },
+  "2025->2024": {
+   "how": "none",
+   "emb": null,
+   "C": 10,
+   "g": 0.3,
+   "slope": 0.5035112183934526
+  },
+  "GH->Field": {
+   "how": "none",
+   "emb": null,
+   "C": 100,
+   "g": 1,
+   "slope": 0.1
+  },
+  "Field->GH": {
+   "how": "none",
+   "emb": null,
+   "C": 100,
+   "g": 3,
+   "slope": 0.7211260508303252
+  }
+ },
+ "B": {
+  "2024_GH->2025_GH": {
+   "how": "coral",
+   "emb": null,
+   "C": 0.1,
+   "g": 0.3,
+   "slope": 20.0
+  },
+  "2025_GH->2024_GH": {
+   "how": "coral",
+   "emb": null,
+   "C": 1,
+   "g": 0.3,
+   "slope": 3.0340261474086625
+  },
+  "2024_Field->2025_Field": {
+   "how": "coral",
+   "emb": null,
+   "C": 0.1,
+   "g": 0.3,
+   "slope": 18.282243427526296
+  },
+  "2025_Field->2024_Field": {
+   "how": "coral",
+   "emb": null,
+   "C": 10,
+   "g": 3,
+   "slope": 0.7211260508303252
+  },
+  "2024_GH->2024_Field": {
+   "how": "coral",
+   "emb": null,
+   "C": 0.1,
+   "g": 0.3,
+   "slope": 20.0
+  },
+  "2024_Field->2024_GH": {
+   "how": "coral",
+   "emb": null,
+   "C": 0.1,
+   "g": 0.3,
+   "slope": 18.282243427526296
+  },
+  "2025_GH->2025_Field": {
+   "how": "coral",
+   "emb": null,
+   "C": 1,
+   "g": 0.3,
+   "slope": 3.0340261474086625
+  },
+  "2025_Field->2025_GH": {
+   "how": "coral",
+   "emb": null,
+   "C": 10,
+   "g": 3,
+   "slope": 0.7211260508303252
+  },
+  "LODO->2024_GH": {
+   "how": "none",
+   "emb": null,
+   "C": 10,
+   "g": 1,
+   "slope": 0.8630027937333978
+  },
+  "LODO->2024_Field": {
+   "how": "none",
+   "emb": null,
+   "C": 10,
+   "g": 0.3,
+   "slope": 0.293769091929937
+  },
+  "LODO->2025_GH": {
+   "how": "mean",
+   "emb": null,
+   "C": 0.1,
+   "g": 0.3,
+   "slope": 5.6888289803994025
+  },
+  "LODO->2025_Field": {
+   "how": "none",
+   "emb": null,
+   "C": 10,
+   "g": 0.3,
+   "slope": 0.3213709445391471
+  },
+  "2024->2025": {
+   "how": "none",
+   "emb": null,
+   "C": 0.1,
+   "g": 0.3,
+   "slope": 6.808068156050241
+  },
+  "2025->2024": {
+   "how": "none",
+   "emb": null,
+   "C": 10,
+   "g": 0.3,
+   "slope": 0.5035112183934526
+  },
+  "GH->Field": {
+   "how": "none",
+   "emb": null,
+   "C": 100,
+   "g": 1,
+   "slope": 0.1
+  },
+  "Field->GH": {
+   "how": "coral",
+   "emb": null,
+   "C": 0.1,
+   "g": 0.3,
+   "slope": 3.3190961048473313
+  }
+ }
+}

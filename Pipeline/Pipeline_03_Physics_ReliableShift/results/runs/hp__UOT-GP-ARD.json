@@ -1,0 +1,162 @@
+[
+ {
+  "task": "2024_GH->2025_GH",
+  "mode": "A",
+  "tau": null
+ },
+ {
+  "task": "2025_GH->2024_GH",
+  "mode": "A",
+  "tau": null
+ },
+ {
+  "task": "2024_Field->2025_Field",
+  "mode": "A",
+  "tau": null
+ },
+ {
+  "task": "2025_Field->2024_Field",
+  "mode": "A",
+  "tau": null
+ },
+ {
+  "task": "2024_GH->2024_Field",
+  "mode": "A",
+  "tau": null
+ },
+ {
+  "task": "2024_Field->2024_GH",
+  "mode": "A",
+  "tau": null
+ },
+ {
+  "task": "2025_GH->2025_Field",
+  "mode": "A",
+  "tau": null
+ },
+ {
+  "task": "2025_Field->2025_GH",
+  "mode": "A",
+  "tau": null
+ },
+ {
+  "task": "LODO->2024_GH",
+  "mode": "A",
+  "tau": null
+ },
+ {
+  "task": "LODO->2024_Field",
+  "mode": "A",
+  "tau": null
+ },
+ {
+  "task": "LODO->2025_GH",
+  "mode": "A",
+  "tau": null
+ },
+ {
+  "task": "LODO->2025_Field",
+  "mode": "A",
+  "tau": null
+ },
+ {
+  "task": "2024->2025",
+  "mode": "A",
+  "tau": null
+ },
+ {
+  "task": "2025->2024",
+  "mode": "A",
+  "tau": null
+ },
+ {
+  "task": "GH->Field",
+  "mode": "A",
+  "tau": null
+ },
+ {
+  "task": "Field->GH",
+  "mode": "A",
+  "tau": null
+ },
+ {
+  "task": "2024_GH->2025_GH",
+  "mode": "B",
+  "tau": 1.0
+ },
+ {
+  "task": "2025_GH->2024_GH",
+  "mode": "B",
+  "tau": 0.1
+ },
+ {
+  "task": "2024_Field->2025_Field",
+  "mode": "B",
+  "tau": 0.1
+ },
+ {
+  "task": "2025_Field->2024_Field",
+  "mode": "B",
+  "tau": 0.1
+ },
+ {
+  "task": "2024_GH->2024_Field",
+  "mode": "B",
+  "tau": 0.1
+ },
+ {
+  "task": "2024_Field->2024_GH",
+  "mode": "B",
+  "tau": 0.1
+ },
+ {
+  "task": "2025_GH->2025_Field",
+  "mode": "B",
+  "tau": 1.0
+ },
+ {
+  "task": "2025_Field->2025_GH",
+  "mode": "B",
+  "tau": 10.0
+ },
+ {
+  "task": "LODO->2024_GH",
+  "mode": "B",
+  "tau": 0.1
+ },
+ {
+  "task": "LODO->2024_Field",
+  "mode": "B",
+  "tau": 0.1
+ },
+ {
+  "task": "LODO->2025_GH",
+  "mode": "B",
+  "tau": 0.1
+ },
+ {
+  "task": "LODO->2025_Field",
+  "mode": "B",
+  "tau": 0.1
+ },
+ {
+  "task": "2024->2025",
+  "mode": "B",
+  "tau": 0.1
+ },
+ {
+  "task": "2025->2024",
+  "mode": "B",
+  "tau": 10.0
+ },
+ {
+  "task": "GH->Field",
+  "mode": "B",
+  "tau": 0.1
+ },
+ {
+  "task": "Field->GH",
+  "mode": "B",
+  "tau": 10.0
+ }
+]

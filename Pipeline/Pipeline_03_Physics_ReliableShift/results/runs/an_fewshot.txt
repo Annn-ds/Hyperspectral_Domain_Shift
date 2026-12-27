@@ -1,0 +1,80 @@
+
+== value of transfer on identical features
+       transfer               control       tasks  mean_gain  worst_cell  best_cell  cells_below_minus_01  cells
+0  HTL-spectrum  target-only-spectrum  cross-year     -0.000      -0.005      0.007                     0     12
+1  HTL-spectrum  target-only-spectrum        LODO      0.004      -0.014      0.025                     1     12
+2    HTL-phys11           target-only  cross-year     -0.020      -0.077      0.019                     8     12
+3    HTL-phys11           target-only        LODO     -0.024      -0.068      0.025                     9     12
+
+== acc
+task                  2024_Field->2025_Field               2024_GH->2025_GH               2025_Field->2024_Field               2025_GH->2024_GH               LODO->2024_Field               LODO->2024_GH               LODO->2025_Field               LODO->2025_GH              
+k                                          2      4      6                2      4      6                      2      4      6                2      4      6                2      4      6             2      4      6                2      4      6             2      4      6
+model                                                                                                                                                                                                                                                                              
+DI-SpectralFormer-v3                   0.536  0.544  0.507            0.561  0.564  0.582                  0.616  0.638  0.667            0.600  0.600  0.633            0.623  0.650  0.661         0.820  0.835  0.836            0.619  0.619  0.607         0.634  0.642  0.635
+EPO/di-PLS-v3                          0.608  0.603  0.525            0.655  0.679  0.691                  0.559  0.662  0.744            0.530  0.738  0.806            0.716  0.878  0.850         0.730  0.795  0.806            0.622  0.666  0.689         0.601  0.674  0.699
+HTL-phys11                             0.656  0.662  0.686            0.499  0.613  0.640                  0.659  0.750  0.725            0.827  0.862  0.889            0.659  0.712  0.722         0.839  0.868  0.878            0.667  0.684  0.693         0.509  0.614  0.668
+HTL-spectrum                           0.581  0.631  0.646            0.609  0.732  0.746                  0.673  0.795  0.828            0.902  0.915  0.914            0.668  0.780  0.833         0.905  0.928  0.925            0.561  0.638  0.661         0.595  0.721  0.758
+MPS-TensorNet                          0.608  0.641  0.700            0.478  0.608  0.650                  0.573  0.720  0.733            0.793  0.885  0.903            0.595  0.662  0.714         0.864  0.878  0.892            0.700  0.691  0.700         0.502  0.605  0.669
+P02:CORAL-SVM-RBF                      0.533  0.528  0.568            0.539  0.546  0.560                  0.745  0.805  0.828            0.902  0.965  0.981              NaN    NaN    NaN           NaN    NaN    NaN              NaN    NaN    NaN           NaN    NaN    NaN
+P02:DI-SpectralFormer                  0.542  0.547  0.543            0.577  0.598  0.650                  0.511  0.528  0.506            0.639  0.753  0.769              NaN    NaN    NaN           NaN    NaN    NaN              NaN    NaN    NaN           NaN    NaN    NaN
+P02:MixStyle-ResNet1D                  0.706  0.688  0.707            0.535  0.549  0.579                  0.443  0.467  0.494            0.564  0.585  0.611              NaN    NaN    NaN           NaN    NaN    NaN              NaN    NaN    NaN           NaN    NaN    NaN
+P02:PQK-SVM                            0.531  0.547  0.571            0.539  0.548  0.562                  0.755  0.798  0.850            0.905  0.967  0.981              NaN    NaN    NaN           NaN    NaN    NaN              NaN    NaN    NaN           NaN    NaN    NaN
+P02:di-PLS-DA                          0.619  0.631  0.604            0.601  0.626  0.674                  0.655  0.650  0.706            0.723  0.825  0.831              NaN    NaN    NaN           NaN    NaN    NaN              NaN    NaN    NaN           NaN    NaN    NaN
+P02:target-only_sig                    0.481  0.450  0.518            0.561  0.656  0.678                  0.780  0.825  0.878            0.959  0.970  1.000              NaN    NaN    NaN           NaN    NaN    NaN              NaN    NaN    NaN           NaN    NaN    NaN
+Phys-ResNet1D                          0.558  0.644  0.671            0.474  0.587  0.646                  0.564  0.682  0.744            0.745  0.868  0.903            0.648  0.730  0.756         0.732  0.888  0.897            0.731  0.722  0.743         0.567  0.636  0.668
+SPORT/PORTO-PLS                        0.631  0.662  0.636            0.516  0.621  0.650                  0.623  0.718  0.697            0.807  0.888  0.897            0.689  0.755  0.753         0.902  0.912  0.897            0.653  0.684  0.721         0.525  0.617  0.654
+TabPFN-v2                              0.522  0.575  0.636            0.566  0.588  0.655                  0.643  0.700  0.772            0.823  0.845  0.844            0.789  0.855  0.847         0.886  0.882  0.883            0.678  0.678  0.668         0.567  0.600  0.634
+Trans-GLM                                NaN    NaN    NaN              NaN    NaN    NaN                    NaN    NaN    NaN              NaN    NaN    NaN            0.668  0.768  0.772         0.850  0.922  0.931            0.683  0.675  0.682         0.517  0.596  0.662
+UOT-GP-ARD                             0.597  0.647  0.693            0.483  0.619  0.654                  0.591  0.702  0.678            0.832  0.880  0.894            0.539  0.720  0.694         0.875  0.890  0.894            0.694  0.725  0.768         0.506  0.590  0.674
+target-only                            0.636  0.669  0.693            0.514  0.632  0.671                  0.645  0.762  0.761            0.905  0.910  0.906            0.648  0.762  0.772         0.907  0.905  0.900            0.642  0.675  0.732         0.528  0.631  0.694
+target-only-spectrum                   0.583  0.631  0.639            0.611  0.737  0.747                  0.673  0.795  0.825            0.902  0.915  0.914            0.664  0.775  0.833         0.905  0.928  0.925            0.550  0.612  0.646         0.593  0.736  0.752
+
+== delta vs target-only, k=6
+task                   2024_Field->2025_Field  2024_GH->2025_GH  2025_Field->2024_Field  2025_GH->2024_GH  LODO->2024_Field  LODO->2024_GH  LODO->2025_Field  LODO->2025_GH
+model                                                                                                                                                                      
+DI-SpectralFormer-v3                   -0.186            -0.089                  -0.094            -0.272            -0.111         -0.064            -0.125         -0.059
+EPO/di-PLS-v3                          -0.168             0.020                  -0.017            -0.100             0.078         -0.094            -0.043          0.005
+HTL-phys11                             -0.007            -0.031                  -0.036            -0.017            -0.050         -0.022            -0.039         -0.026
+HTL-spectrum                           -0.046             0.075                   0.067             0.008             0.061          0.025            -0.071          0.064
+MPS-TensorNet                           0.007            -0.021                  -0.028            -0.003            -0.058         -0.008            -0.032         -0.025
+P02:CORAL-SVM-RBF                      -0.125            -0.111                   0.067             0.075               NaN            NaN               NaN            NaN
+P02:DI-SpectralFormer                  -0.150            -0.021                  -0.256            -0.136               NaN            NaN               NaN            NaN
+P02:MixStyle-ResNet1D                   0.014            -0.092                  -0.267            -0.294               NaN            NaN               NaN            NaN
+P02:PQK-SVM                            -0.121            -0.109                   0.089             0.075               NaN            NaN               NaN            NaN
+P02:di-PLS-DA                          -0.089             0.002                  -0.056            -0.075               NaN            NaN               NaN            NaN
+P02:target-only_sig                    -0.175             0.006                   0.117             0.094               NaN            NaN               NaN            NaN
+Phys-ResNet1D                          -0.021            -0.025                  -0.017            -0.003            -0.017         -0.003             0.011         -0.026
+SPORT/PORTO-PLS                        -0.057            -0.021                  -0.064            -0.008            -0.019         -0.003            -0.011         -0.040
+TabPFN-v2                              -0.057            -0.016                   0.011            -0.061             0.075         -0.017            -0.064         -0.060
+Trans-GLM                                 NaN               NaN                     NaN               NaN             0.000          0.031            -0.050         -0.031
+UOT-GP-ARD                             -0.000            -0.017                  -0.083            -0.011            -0.078         -0.006             0.036         -0.020
+target-only                             0.000             0.000                   0.000             0.000             0.000          0.000             0.000          0.000
+target-only-spectrum                   -0.054             0.076                   0.064             0.008             0.061          0.025            -0.086          0.059
+
+== mean beta, HTL
+k                                 2                                                                                                                                             4                                                                                                                                             6                                                                                                                       
+task         2024_Field->2025_Field 2024_GH->2025_GH 2025_Field->2024_Field 2025_GH->2024_GH LODO->2024_Field LODO->2024_GH LODO->2025_Field LODO->2025_GH 2024_Field->2025_Field 2024_GH->2025_GH 2025_Field->2024_Field 2025_GH->2024_GH LODO->2024_Field LODO->2024_GH LODO->2025_Field LODO->2025_GH 2024_Field->2025_Field 2024_GH->2025_GH 2025_Field->2024_Field 2025_GH->2024_GH LODO->2024_Field LODO->2024_GH LODO->2025_Field LODO->2025_GH
+model                                                                                                                                                                                                                                                                                                                                                                                                                                                 
+HTL-phys11                     0.55             0.45                   0.75            0.785              0.8           0.9              0.9          0.45                  0.455            0.505                  0.675            0.465            0.565         0.475             0.72         0.195                   0.57            0.220                  0.445             0.13             0.47          0.19             0.56         0.080
+HTL-spectrum                   0.70             0.45                   0.80            0.950              0.8           1.0              0.8          0.45                  0.700            0.615                  1.000            0.450            0.900         0.550             0.95         0.650                   0.80            0.465                  0.600             0.50             0.60          0.70             1.00         0.485
+
+== cross-year: change vs target-only over 12 cells
+                        mean  worst  cells_below_minus_01   n
+model                                                        
+P02:MixStyle-ResNet1D -0.148 -0.341                     8  12
+DI-SpectralFormer-v3  -0.138 -0.310                    11  12
+P02:DI-SpectralFormer -0.129 -0.266                    11  12
+EPO/di-PLS-v3         -0.075 -0.375                     9  12
+Phys-ResNet1D         -0.051 -0.159                    11  12
+P02:di-PLS-DA         -0.047 -0.182                     8  12
+TabPFN-v2             -0.045 -0.114                     9  12
+UOT-GP-ARD            -0.036 -0.083                    11  12
+MPS-TensorNet         -0.034 -0.111                    10  12
+SPORT/PORTO-PLS       -0.030 -0.098                     8  12
+HTL-phys11            -0.020 -0.077                     8  12
+P02:CORAL-SVM-RBF     -0.017 -0.141                     5  12
+P02:PQK-SVM           -0.013 -0.122                     5  12
+target-only            0.000  0.000                     0  12
+P02:target-only_sig    0.004 -0.219                     3  12
+HTL-spectrum           0.022 -0.056                     3  12
+target-only-spectrum   0.022 -0.054                     3  12

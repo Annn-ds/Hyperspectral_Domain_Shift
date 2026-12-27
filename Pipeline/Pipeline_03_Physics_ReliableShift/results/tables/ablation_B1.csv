@@ -1,0 +1,353 @@
+model,splice,mode,variant,task,auc,kind
+SVM-RBF (8 ratios),no,A,p02,2024->2025,0.47566574839302106,year
+SVM-RBF (8 ratios),no,A,p02,2024_Field->2024_GH,1.0,env
+SVM-RBF (8 ratios),no,A,p02,2024_Field->2025_Field,0.58,year
+SVM-RBF (8 ratios),no,A,p02,2024_GH->2024_Field,0.9513888888888888,env
+SVM-RBF (8 ratios),no,A,p02,2024_GH->2025_GH,0.44990548204158787,year
+SVM-RBF (8 ratios),no,A,p02,2025->2024,0.748263888888889,year
+SVM-RBF (8 ratios),no,A,p02,2025_Field->2024_Field,0.8125,year
+SVM-RBF (8 ratios),no,A,p02,2025_Field->2025_GH,0.6030245746691871,env
+SVM-RBF (8 ratios),no,A,p02,2025_GH->2024_GH,0.7152777777777778,year
+SVM-RBF (8 ratios),no,A,p02,2025_GH->2025_Field,0.54,env
+SVM-RBF (8 ratios),no,A,p02,Field->GH,0.5346938775510204,env
+SVM-RBF (8 ratios),no,A,p02,GH->Field,0.7458677685950413,env
+SVM-RBF (8 ratios),no,A,p02,LODO->2024_Field,0.923611111111111,LODO
+SVM-RBF (8 ratios),no,A,p02,LODO->2024_GH,0.6527777777777778,LODO
+SVM-RBF (8 ratios),no,A,p02,LODO->2025_Field,0.74,LODO
+SVM-RBF (8 ratios),no,A,p02,LODO->2025_GH,0.7542533081285444,LODO
+SVM-RBF (8 ratios),no,B,coral+clip-after,2024->2025,0.47658402203856753,year
+SVM-RBF (8 ratios),no,B,coral+clip-after,2024_Field->2024_GH,1.0,env
+SVM-RBF (8 ratios),no,B,coral+clip-after,2024_Field->2025_Field,0.6900000000000001,year
+SVM-RBF (8 ratios),no,B,coral+clip-after,2024_GH->2024_Field,0.9652777777777778,env
+SVM-RBF (8 ratios),no,B,coral+clip-after,2024_GH->2025_GH,0.4593572778827977,year
+SVM-RBF (8 ratios),no,B,coral+clip-after,2025->2024,0.6059027777777778,year
+SVM-RBF (8 ratios),no,B,coral+clip-after,2025_Field->2024_Field,0.44444444444444453,year
+SVM-RBF (8 ratios),no,B,coral+clip-after,2025_Field->2025_GH,0.5274102079395084,env
+SVM-RBF (8 ratios),no,B,coral+clip-after,2025_GH->2024_GH,0.611111111111111,year
+SVM-RBF (8 ratios),no,B,coral+clip-after,2025_GH->2025_Field,0.5800000000000001,env
+SVM-RBF (8 ratios),no,B,coral+clip-after,Field->GH,0.4987755102040816,env
+SVM-RBF (8 ratios),no,B,coral+clip-after,GH->Field,0.6797520661157025,env
+SVM-RBF (8 ratios),no,B,coral+clip-after,LODO->2024_Field,0.7569444444444445,LODO
+SVM-RBF (8 ratios),no,B,coral+clip-after,LODO->2024_GH,0.7291666666666666,LODO
+SVM-RBF (8 ratios),no,B,coral+clip-after,LODO->2025_Field,0.67,LODO
+SVM-RBF (8 ratios),no,B,coral+clip-after,LODO->2025_GH,0.499054820415879,LODO
+SVM-RBF (8 ratios),no,B,coral-fixed,2024->2025,0.4701561065197429,year
+SVM-RBF (8 ratios),no,B,coral-fixed,2024_Field->2024_GH,1.0,env
+SVM-RBF (8 ratios),no,B,coral-fixed,2024_Field->2025_Field,0.65,year
+SVM-RBF (8 ratios),no,B,coral-fixed,2024_GH->2024_Field,0.9513888888888888,env
+SVM-RBF (8 ratios),no,B,coral-fixed,2024_GH->2025_GH,0.4499054820415879,year
+SVM-RBF (8 ratios),no,B,coral-fixed,2025->2024,0.6197916666666667,year
+SVM-RBF (8 ratios),no,B,coral-fixed,2025_Field->2024_Field,0.4027777777777778,year
+SVM-RBF (8 ratios),no,B,coral-fixed,2025_Field->2025_GH,0.4839319470699433,env
+SVM-RBF (8 ratios),no,B,coral-fixed,2025_GH->2024_GH,0.6944444444444445,year
+SVM-RBF (8 ratios),no,B,coral-fixed,2025_GH->2025_Field,0.59,env
+SVM-RBF (8 ratios),no,B,coral-fixed,Field->GH,0.483265306122449,env
+SVM-RBF (8 ratios),no,B,coral-fixed,GH->Field,0.6549586776859504,env
+SVM-RBF (8 ratios),no,B,coral-fixed,LODO->2024_Field,0.7430555555555556,LODO
+SVM-RBF (8 ratios),no,B,coral-fixed,LODO->2024_GH,0.7569444444444444,LODO
+SVM-RBF (8 ratios),no,B,coral-fixed,LODO->2025_Field,0.71,LODO
+SVM-RBF (8 ratios),no,B,coral-fixed,LODO->2025_GH,0.4858223062381853,LODO
+SVM-RBF (8 ratios),no,B,p02,2024->2025,0.47566574839302106,year
+SVM-RBF (8 ratios),no,B,p02,2024_Field->2024_GH,1.0,env
+SVM-RBF (8 ratios),no,B,p02,2024_Field->2025_Field,0.6400000000000001,year
+SVM-RBF (8 ratios),no,B,p02,2024_GH->2024_Field,0.9513888888888888,env
+SVM-RBF (8 ratios),no,B,p02,2024_GH->2025_GH,0.4366729678638941,year
+SVM-RBF (8 ratios),no,B,p02,2025->2024,0.748263888888889,year
+SVM-RBF (8 ratios),no,B,p02,2025_Field->2024_Field,0.2569444444444444,year
+SVM-RBF (8 ratios),no,B,p02,2025_Field->2025_GH,0.5274102079395085,env
+SVM-RBF (8 ratios),no,B,p02,2025_GH->2024_GH,0.6319444444444445,year
+SVM-RBF (8 ratios),no,B,p02,2025_GH->2025_Field,0.58,env
+SVM-RBF (8 ratios),no,B,p02,Field->GH,0.6253061224489797,env
+SVM-RBF (8 ratios),no,B,p02,GH->Field,0.7458677685950413,env
+SVM-RBF (8 ratios),no,B,p02,LODO->2024_Field,0.923611111111111,LODO
+SVM-RBF (8 ratios),no,B,p02,LODO->2024_GH,0.6527777777777778,LODO
+SVM-RBF (8 ratios),no,B,p02,LODO->2025_Field,0.74,LODO
+SVM-RBF (8 ratios),no,B,p02,LODO->2025_GH,0.39697542533081287,LODO
+SVM-RBF (8 ratios),no,B,uot,2024->2025,0.43985307621671255,year
+SVM-RBF (8 ratios),no,B,uot,2024_Field->2024_GH,1.0,env
+SVM-RBF (8 ratios),no,B,uot,2024_Field->2025_Field,0.67,year
+SVM-RBF (8 ratios),no,B,uot,2024_GH->2024_Field,0.9583333333333333,env
+SVM-RBF (8 ratios),no,B,uot,2024_GH->2025_GH,0.44612476370510395,year
+SVM-RBF (8 ratios),no,B,uot,2025->2024,0.623263888888889,year
+SVM-RBF (8 ratios),no,B,uot,2025_Field->2024_Field,0.5555555555555556,year
+SVM-RBF (8 ratios),no,B,uot,2025_Field->2025_GH,0.43478260869565216,env
+SVM-RBF (8 ratios),no,B,uot,2025_GH->2024_GH,0.5902777777777778,year
+SVM-RBF (8 ratios),no,B,uot,2025_GH->2025_Field,0.55,env
+SVM-RBF (8 ratios),no,B,uot,Field->GH,0.5371428571428571,env
+SVM-RBF (8 ratios),no,B,uot,GH->Field,0.7561983471074379,env
+SVM-RBF (8 ratios),no,B,uot,LODO->2024_Field,0.7222222222222222,LODO
+SVM-RBF (8 ratios),no,B,uot,LODO->2024_GH,0.7152777777777778,LODO
+SVM-RBF (8 ratios),no,B,uot,LODO->2025_Field,0.5800000000000001,LODO
+SVM-RBF (8 ratios),no,B,uot,LODO->2025_GH,0.4971644612476371,LODO
+SVM-RBF (8 ratios),yes,A,p02,2024->2025,0.47199265381083555,year
+SVM-RBF (8 ratios),yes,A,p02,2024_Field->2024_GH,0.9861111111111112,env
+SVM-RBF (8 ratios),yes,A,p02,2024_Field->2025_Field,0.5,year
+SVM-RBF (8 ratios),yes,A,p02,2024_GH->2024_Field,0.9583333333333334,env
+SVM-RBF (8 ratios),yes,A,p02,2024_GH->2025_GH,0.43856332703213613,year
+SVM-RBF (8 ratios),yes,A,p02,2025->2024,0.06423611111111112,year
+SVM-RBF (8 ratios),yes,A,p02,2025_Field->2024_Field,0.25,year
+SVM-RBF (8 ratios),yes,A,p02,2025_Field->2025_GH,0.6030245746691872,env
+SVM-RBF (8 ratios),yes,A,p02,2025_GH->2024_GH,0.7013888888888888,year
+SVM-RBF (8 ratios),yes,A,p02,2025_GH->2025_Field,0.54,env
+SVM-RBF (8 ratios),yes,A,p02,Field->GH,0.6228571428571428,env
+SVM-RBF (8 ratios),yes,A,p02,GH->Field,0.7913223140495868,env
+SVM-RBF (8 ratios),yes,A,p02,LODO->2024_Field,0.888888888888889,LODO
+SVM-RBF (8 ratios),yes,A,p02,LODO->2024_GH,0.4236111111111111,LODO
+SVM-RBF (8 ratios),yes,A,p02,LODO->2025_Field,0.52,LODO
+SVM-RBF (8 ratios),yes,A,p02,LODO->2025_GH,0.4158790170132325,LODO
+SVM-RBF (8 ratios),yes,B,coral+clip-after,2024->2025,0.49770431588613406,year
+SVM-RBF (8 ratios),yes,B,coral+clip-after,2024_Field->2024_GH,1.0,env
+SVM-RBF (8 ratios),yes,B,coral+clip-after,2024_Field->2025_Field,0.6900000000000001,year
+SVM-RBF (8 ratios),yes,B,coral+clip-after,2024_GH->2024_Field,0.9652777777777778,env
+SVM-RBF (8 ratios),yes,B,coral+clip-after,2024_GH->2025_GH,0.45935727788279773,year
+SVM-RBF (8 ratios),yes,B,coral+clip-after,2025->2024,0.5069444444444444,year
+SVM-RBF (8 ratios),yes,B,coral+clip-after,2025_Field->2024_Field,0.5694444444444444,year
+SVM-RBF (8 ratios),yes,B,coral+clip-after,2025_Field->2025_GH,0.775047258979206,env
+SVM-RBF (8 ratios),yes,B,coral+clip-after,2025_GH->2024_GH,0.513888888888889,year
+SVM-RBF (8 ratios),yes,B,coral+clip-after,2025_GH->2025_Field,0.67,env
+SVM-RBF (8 ratios),yes,B,coral+clip-after,Field->GH,0.6408163265306123,env
+SVM-RBF (8 ratios),yes,B,coral+clip-after,GH->Field,0.6694214876033059,env
+SVM-RBF (8 ratios),yes,B,coral+clip-after,LODO->2024_Field,0.8263888888888888,LODO
+SVM-RBF (8 ratios),yes,B,coral+clip-after,LODO->2024_GH,0.40277777777777785,LODO
+SVM-RBF (8 ratios),yes,B,coral+clip-after,LODO->2025_Field,0.71,LODO
+SVM-RBF (8 ratios),yes,B,coral+clip-after,LODO->2025_GH,0.4763705103969754,LODO
+SVM-RBF (8 ratios),yes,B,coral-fixed,2024->2025,0.5078053259871441,year
+SVM-RBF (8 ratios),yes,B,coral-fixed,2024_Field->2024_GH,1.0,env
+SVM-RBF (8 ratios),yes,B,coral-fixed,2024_Field->2025_Field,0.66,year
+SVM-RBF (8 ratios),yes,B,coral-fixed,2024_GH->2024_Field,0.9652777777777778,env
+SVM-RBF (8 ratios),yes,B,coral-fixed,2024_GH->2025_GH,0.46313799621928164,year
+SVM-RBF (8 ratios),yes,B,coral-fixed,2025->2024,0.5138888888888888,year
+SVM-RBF (8 ratios),yes,B,coral-fixed,2025_Field->2024_Field,0.5416666666666666,year
+SVM-RBF (8 ratios),yes,B,coral-fixed,2025_Field->2025_GH,0.7107750472589792,env
+SVM-RBF (8 ratios),yes,B,coral-fixed,2025_GH->2024_GH,0.4305555555555556,year
+SVM-RBF (8 ratios),yes,B,coral-fixed,2025_GH->2025_Field,0.67,env
+SVM-RBF (8 ratios),yes,B,coral-fixed,Field->GH,0.623673469387755,env
+SVM-RBF (8 ratios),yes,B,coral-fixed,GH->Field,0.6776859504132232,env
+SVM-RBF (8 ratios),yes,B,coral-fixed,LODO->2024_Field,0.826388888888889,LODO
+SVM-RBF (8 ratios),yes,B,coral-fixed,LODO->2024_GH,0.45833333333333337,LODO
+SVM-RBF (8 ratios),yes,B,coral-fixed,LODO->2025_Field,0.65,LODO
+SVM-RBF (8 ratios),yes,B,coral-fixed,LODO->2025_GH,0.41776937618147447,LODO
+SVM-RBF (8 ratios),yes,B,p02,2024->2025,0.43985307621671255,year
+SVM-RBF (8 ratios),yes,B,p02,2024_Field->2024_GH,1.0,env
+SVM-RBF (8 ratios),yes,B,p02,2024_Field->2025_Field,0.65,year
+SVM-RBF (8 ratios),yes,B,p02,2024_GH->2024_Field,0.9652777777777778,env
+SVM-RBF (8 ratios),yes,B,p02,2024_GH->2025_GH,0.42344045368620037,year
+SVM-RBF (8 ratios),yes,B,p02,2025->2024,0.592013888888889,year
+SVM-RBF (8 ratios),yes,B,p02,2025_Field->2024_Field,0.2569444444444445,year
+SVM-RBF (8 ratios),yes,B,p02,2025_Field->2025_GH,0.7032136105860113,env
+SVM-RBF (8 ratios),yes,B,p02,2025_GH->2024_GH,0.5277777777777777,year
+SVM-RBF (8 ratios),yes,B,p02,2025_GH->2025_Field,0.71,env
+SVM-RBF (8 ratios),yes,B,p02,Field->GH,0.6171428571428571,env
+SVM-RBF (8 ratios),yes,B,p02,GH->Field,0.6735537190082646,env
+SVM-RBF (8 ratios),yes,B,p02,LODO->2024_Field,0.888888888888889,LODO
+SVM-RBF (8 ratios),yes,B,p02,LODO->2024_GH,0.6875,LODO
+SVM-RBF (8 ratios),yes,B,p02,LODO->2025_Field,0.69,LODO
+SVM-RBF (8 ratios),yes,B,p02,LODO->2025_GH,0.4120982986767486,LODO
+SVM-RBF (8 ratios),yes,B,uot,2024->2025,0.49770431588613406,year
+SVM-RBF (8 ratios),yes,B,uot,2024_Field->2024_GH,1.0,env
+SVM-RBF (8 ratios),yes,B,uot,2024_Field->2025_Field,0.68,year
+SVM-RBF (8 ratios),yes,B,uot,2024_GH->2024_Field,0.9791666666666666,env
+SVM-RBF (8 ratios),yes,B,uot,2024_GH->2025_GH,0.45935727788279773,year
+SVM-RBF (8 ratios),yes,B,uot,2025->2024,0.4704861111111111,year
+SVM-RBF (8 ratios),yes,B,uot,2025_Field->2024_Field,0.5,year
+SVM-RBF (8 ratios),yes,B,uot,2025_Field->2025_GH,0.5954631379962193,env
+SVM-RBF (8 ratios),yes,B,uot,2025_GH->2024_GH,0.4583333333333333,year
+SVM-RBF (8 ratios),yes,B,uot,2025_GH->2025_Field,0.75,env
+SVM-RBF (8 ratios),yes,B,uot,Field->GH,0.590204081632653,env
+SVM-RBF (8 ratios),yes,B,uot,GH->Field,0.5971074380165289,env
+SVM-RBF (8 ratios),yes,B,uot,LODO->2024_Field,0.638888888888889,LODO
+SVM-RBF (8 ratios),yes,B,uot,LODO->2024_GH,0.5972222222222222,LODO
+SVM-RBF (8 ratios),yes,B,uot,LODO->2025_Field,0.67,LODO
+SVM-RBF (8 ratios),yes,B,uot,LODO->2025_GH,0.47258979206049145,LODO
+di-PLS (d1),no,A,none,2024->2025,0.5528007346189163,year
+di-PLS (d1),no,A,none,2024_Field->2024_GH,1.0,env
+di-PLS (d1),no,A,none,2024_Field->2025_Field,0.6200000000000001,year
+di-PLS (d1),no,A,none,2024_GH->2024_Field,0.8333333333333334,env
+di-PLS (d1),no,A,none,2024_GH->2025_GH,0.5860113421550095,year
+di-PLS (d1),no,A,none,2025->2024,0.8038194444444445,year
+di-PLS (d1),no,A,none,2025_Field->2024_Field,0.6527777777777778,year
+di-PLS (d1),no,A,none,2025_Field->2025_GH,0.833648393194707,env
+di-PLS (d1),no,A,none,2025_GH->2024_GH,0.3055555555555556,year
+di-PLS (d1),no,A,none,2025_GH->2025_Field,0.78,env
+di-PLS (d1),no,A,none,Field->GH,0.8171428571428571,env
+di-PLS (d1),no,A,none,GH->Field,0.6983471074380164,env
+di-PLS (d1),no,A,none,LODO->2024_Field,0.7291666666666666,LODO
+di-PLS (d1),no,A,none,LODO->2024_GH,0.923611111111111,LODO
+di-PLS (d1),no,A,none,LODO->2025_Field,0.8200000000000001,LODO
+di-PLS (d1),no,A,none,LODO->2025_GH,0.5954631379962193,LODO
+di-PLS (d1),no,B,lam 1se,2024->2025,0.5573921028466482,year
+di-PLS (d1),no,B,lam 1se,2024_Field->2024_GH,0.6944444444444444,env
+di-PLS (d1),no,B,lam 1se,2024_Field->2025_Field,0.54,year
+di-PLS (d1),no,B,lam 1se,2024_GH->2024_Field,0.798611111111111,env
+di-PLS (d1),no,B,lam 1se,2024_GH->2025_GH,0.5406427221172023,year
+di-PLS (d1),no,B,lam 1se,2025->2024,0.607638888888889,year
+di-PLS (d1),no,B,lam 1se,2025_Field->2024_Field,0.5486111111111112,year
+di-PLS (d1),no,B,lam 1se,2025_Field->2025_GH,0.6389413988657846,env
+di-PLS (d1),no,B,lam 1se,2025_GH->2024_GH,0.548611111111111,year
+di-PLS (d1),no,B,lam 1se,2025_GH->2025_Field,0.6299999999999999,env
+di-PLS (d1),no,B,lam 1se,Field->GH,0.8171428571428571,env
+di-PLS (d1),no,B,lam 1se,GH->Field,0.6983471074380164,env
+di-PLS (d1),no,B,lam 1se,LODO->2024_Field,0.625,LODO
+di-PLS (d1),no,B,lam 1se,LODO->2024_GH,0.9097222222222222,LODO
+di-PLS (d1),no,B,lam 1se,LODO->2025_Field,0.74,LODO
+di-PLS (d1),no,B,lam 1se,LODO->2025_GH,0.6181474480151229,LODO
+di-PLS (d1),no,B,lam dev,2024->2025,0.5573921028466482,year
+di-PLS (d1),no,B,lam dev,2024_Field->2024_GH,0.6944444444444444,env
+di-PLS (d1),no,B,lam dev,2024_Field->2025_Field,0.54,year
+di-PLS (d1),no,B,lam dev,2024_GH->2024_Field,0.8333333333333334,env
+di-PLS (d1),no,B,lam dev,2024_GH->2025_GH,0.5406427221172023,year
+di-PLS (d1),no,B,lam dev,2025->2024,0.607638888888889,year
+di-PLS (d1),no,B,lam dev,2025_Field->2024_Field,0.5694444444444444,year
+di-PLS (d1),no,B,lam dev,2025_Field->2025_GH,0.833648393194707,env
+di-PLS (d1),no,B,lam dev,2025_GH->2024_GH,0.3055555555555556,year
+di-PLS (d1),no,B,lam dev,2025_GH->2025_Field,0.78,env
+di-PLS (d1),no,B,lam dev,Field->GH,0.8171428571428571,env
+di-PLS (d1),no,B,lam dev,GH->Field,0.6983471074380164,env
+di-PLS (d1),no,B,lam dev,LODO->2024_Field,0.625,LODO
+di-PLS (d1),no,B,lam dev,LODO->2024_GH,0.9097222222222222,LODO
+di-PLS (d1),no,B,lam dev,LODO->2025_Field,0.74,LODO
+di-PLS (d1),no,B,lam dev,LODO->2025_GH,0.6181474480151229,LODO
+di-PLS (d1),yes,A,none,2024->2025,0.5573921028466483,year
+di-PLS (d1),yes,A,none,2024_Field->2024_GH,0.7916666666666666,env
+di-PLS (d1),yes,A,none,2024_Field->2025_Field,0.53,year
+di-PLS (d1),yes,A,none,2024_GH->2024_Field,0.8541666666666667,env
+di-PLS (d1),yes,A,none,2024_GH->2025_GH,0.6030245746691871,year
+di-PLS (d1),yes,A,none,2025->2024,0.4409722222222222,year
+di-PLS (d1),yes,A,none,2025_Field->2024_Field,0.6597222222222222,year
+di-PLS (d1),yes,A,none,2025_Field->2025_GH,0.831758034026465,env
+di-PLS (d1),yes,A,none,2025_GH->2024_GH,0.23611111111111113,year
+di-PLS (d1),yes,A,none,2025_GH->2025_Field,0.76,env
+di-PLS (d1),yes,A,none,Field->GH,0.8163265306122449,env
+di-PLS (d1),yes,A,none,GH->Field,0.683884297520661,env
+di-PLS (d1),yes,A,none,LODO->2024_Field,0.7291666666666666,LODO
+di-PLS (d1),yes,A,none,LODO->2024_GH,0.9305555555555556,LODO
+di-PLS (d1),yes,A,none,LODO->2025_Field,0.9199999999999999,LODO
+di-PLS (d1),yes,A,none,LODO->2025_GH,0.6748582230623817,LODO
+di-PLS (d1),yes,B,lam 1se,2024->2025,0.5371900826446281,year
+di-PLS (d1),yes,B,lam 1se,2024_Field->2024_GH,0.7152777777777778,env
+di-PLS (d1),yes,B,lam 1se,2024_Field->2025_Field,0.63,year
+di-PLS (d1),yes,B,lam 1se,2024_GH->2024_Field,0.8125,env
+di-PLS (d1),yes,B,lam 1se,2024_GH->2025_GH,0.5406427221172022,year
+di-PLS (d1),yes,B,lam 1se,2025->2024,0.5277777777777778,year
+di-PLS (d1),yes,B,lam 1se,2025_Field->2024_Field,0.5347222222222222,year
+di-PLS (d1),yes,B,lam 1se,2025_Field->2025_GH,0.831758034026465,env
+di-PLS (d1),yes,B,lam 1se,2025_GH->2024_GH,0.5833333333333333,year
+di-PLS (d1),yes,B,lam 1se,2025_GH->2025_Field,0.7000000000000001,env
+di-PLS (d1),yes,B,lam 1se,Field->GH,0.8163265306122449,env
+di-PLS (d1),yes,B,lam 1se,GH->Field,0.683884297520661,env
+di-PLS (d1),yes,B,lam 1se,LODO->2024_Field,0.6944444444444444,LODO
+di-PLS (d1),yes,B,lam 1se,LODO->2024_GH,0.9027777777777778,LODO
+di-PLS (d1),yes,B,lam 1se,LODO->2025_Field,0.77,LODO
+di-PLS (d1),yes,B,lam 1se,LODO->2025_GH,0.4971644612476371,LODO
+di-PLS (d1),yes,B,lam dev,2024->2025,0.5371900826446281,year
+di-PLS (d1),yes,B,lam dev,2024_Field->2024_GH,0.7152777777777778,env
+di-PLS (d1),yes,B,lam dev,2024_Field->2025_Field,0.63,year
+di-PLS (d1),yes,B,lam dev,2024_GH->2024_Field,0.8541666666666667,env
+di-PLS (d1),yes,B,lam dev,2024_GH->2025_GH,0.5463137996219283,year
+di-PLS (d1),yes,B,lam dev,2025->2024,0.5277777777777778,year
+di-PLS (d1),yes,B,lam dev,2025_Field->2024_Field,0.5069444444444444,year
+di-PLS (d1),yes,B,lam dev,2025_Field->2025_GH,0.831758034026465,env
+di-PLS (d1),yes,B,lam dev,2025_GH->2024_GH,0.5902777777777777,year
+di-PLS (d1),yes,B,lam dev,2025_GH->2025_Field,0.73,env
+di-PLS (d1),yes,B,lam dev,Field->GH,0.8163265306122449,env
+di-PLS (d1),yes,B,lam dev,GH->Field,0.683884297520661,env
+di-PLS (d1),yes,B,lam dev,LODO->2024_Field,0.6944444444444444,LODO
+di-PLS (d1),yes,B,lam dev,LODO->2024_GH,0.9027777777777778,LODO
+di-PLS (d1),yes,B,lam dev,LODO->2025_Field,0.77,LODO
+di-PLS (d1),yes,B,lam dev,LODO->2025_GH,0.4971644612476371,LODO
+di-PLS (paper_d1),no,A,none,2024->2025,0.5720844811753902,year
+di-PLS (paper_d1),no,A,none,2024_Field->2024_GH,1.0,env
+di-PLS (paper_d1),no,A,none,2024_Field->2025_Field,0.62,year
+di-PLS (paper_d1),no,A,none,2024_GH->2024_Field,0.8611111111111112,env
+di-PLS (paper_d1),no,A,none,2024_GH->2025_GH,0.555765595463138,year
+di-PLS (paper_d1),no,A,none,2025->2024,0.4357638888888889,year
+di-PLS (paper_d1),no,A,none,2025_Field->2024_Field,0.638888888888889,year
+di-PLS (paper_d1),no,A,none,2025_Field->2025_GH,0.776937618147448,env
+di-PLS (paper_d1),no,A,none,2025_GH->2024_GH,0.22222222222222224,year
+di-PLS (paper_d1),no,A,none,2025_GH->2025_Field,0.8200000000000001,env
+di-PLS (paper_d1),no,A,none,Field->GH,0.8122448979591836,env
+di-PLS (paper_d1),no,A,none,GH->Field,0.7107438016528925,env
+di-PLS (paper_d1),no,A,none,LODO->2024_Field,0.7708333333333334,LODO
+di-PLS (paper_d1),no,A,none,LODO->2024_GH,0.7847222222222222,LODO
+di-PLS (paper_d1),no,A,none,LODO->2025_Field,0.87,LODO
+di-PLS (paper_d1),no,A,none,LODO->2025_GH,0.6446124763705103,LODO
+di-PLS (paper_d1),no,B,lam 1se,2024->2025,0.450872359963269,year
+di-PLS (paper_d1),no,B,lam 1se,2024_Field->2024_GH,0.8125,env
+di-PLS (paper_d1),no,B,lam 1se,2024_Field->2025_Field,0.64,year
+di-PLS (paper_d1),no,B,lam 1se,2024_GH->2024_Field,0.8819444444444444,env
+di-PLS (paper_d1),no,B,lam 1se,2024_GH->2025_GH,0.5349716446124765,year
+di-PLS (paper_d1),no,B,lam 1se,2025->2024,0.5538194444444444,year
+di-PLS (paper_d1),no,B,lam 1se,2025_Field->2024_Field,0.6527777777777777,year
+di-PLS (paper_d1),no,B,lam 1se,2025_Field->2025_GH,0.776937618147448,env
+di-PLS (paper_d1),no,B,lam 1se,2025_GH->2024_GH,0.5972222222222223,year
+di-PLS (paper_d1),no,B,lam 1se,2025_GH->2025_Field,0.79,env
+di-PLS (paper_d1),no,B,lam 1se,Field->GH,0.8122448979591836,env
+di-PLS (paper_d1),no,B,lam 1se,GH->Field,0.7107438016528925,env
+di-PLS (paper_d1),no,B,lam 1se,LODO->2024_Field,0.6388888888888888,LODO
+di-PLS (paper_d1),no,B,lam 1se,LODO->2024_GH,0.8958333333333334,LODO
+di-PLS (paper_d1),no,B,lam 1se,LODO->2025_Field,0.7999999999999999,LODO
+di-PLS (paper_d1),no,B,lam 1se,LODO->2025_GH,0.720226843100189,LODO
+di-PLS (paper_d1),no,B,lam dev,2024->2025,0.450872359963269,year
+di-PLS (paper_d1),no,B,lam dev,2024_Field->2024_GH,0.8333333333333331,env
+di-PLS (paper_d1),no,B,lam dev,2024_Field->2025_Field,0.64,year
+di-PLS (paper_d1),no,B,lam dev,2024_GH->2024_Field,0.8958333333333334,env
+di-PLS (paper_d1),no,B,lam dev,2024_GH->2025_GH,0.5349716446124765,year
+di-PLS (paper_d1),no,B,lam dev,2025->2024,0.5538194444444444,year
+di-PLS (paper_d1),no,B,lam dev,2025_Field->2024_Field,0.638888888888889,year
+di-PLS (paper_d1),no,B,lam dev,2025_Field->2025_GH,0.776937618147448,env
+di-PLS (paper_d1),no,B,lam dev,2025_GH->2024_GH,0.22222222222222224,year
+di-PLS (paper_d1),no,B,lam dev,2025_GH->2025_Field,0.8200000000000001,env
+di-PLS (paper_d1),no,B,lam dev,Field->GH,0.8122448979591836,env
+di-PLS (paper_d1),no,B,lam dev,GH->Field,0.7107438016528925,env
+di-PLS (paper_d1),no,B,lam dev,LODO->2024_Field,0.6388888888888888,LODO
+di-PLS (paper_d1),no,B,lam dev,LODO->2024_GH,0.8958333333333334,LODO
+di-PLS (paper_d1),no,B,lam dev,LODO->2025_Field,0.7999999999999999,LODO
+di-PLS (paper_d1),no,B,lam dev,LODO->2025_GH,0.720226843100189,LODO
+di-PLS (paper_d1),yes,A,none,2024->2025,0.5766758494031221,year
+di-PLS (paper_d1),yes,A,none,2024_Field->2024_GH,1.0,env
+di-PLS (paper_d1),yes,A,none,2024_Field->2025_Field,0.65,year
+di-PLS (paper_d1),yes,A,none,2024_GH->2024_Field,0.8680555555555556,env
+di-PLS (paper_d1),yes,A,none,2024_GH->2025_GH,0.553875236294896,year
+di-PLS (paper_d1),yes,A,none,2025->2024,0.5434027777777778,year
+di-PLS (paper_d1),yes,A,none,2025_Field->2024_Field,0.6527777777777778,year
+di-PLS (paper_d1),yes,A,none,2025_Field->2025_GH,0.7901701323251418,env
+di-PLS (paper_d1),yes,A,none,2025_GH->2024_GH,0.2361111111111111,year
+di-PLS (paper_d1),yes,A,none,2025_GH->2025_Field,0.8599999999999999,env
+di-PLS (paper_d1),yes,A,none,Field->GH,0.8114285714285714,env
+di-PLS (paper_d1),yes,A,none,GH->Field,0.6921487603305785,env
+di-PLS (paper_d1),yes,A,none,LODO->2024_Field,0.7916666666666667,LODO
+di-PLS (paper_d1),yes,A,none,LODO->2024_GH,0.7361111111111112,LODO
+di-PLS (paper_d1),yes,A,none,LODO->2025_Field,0.89,LODO
+di-PLS (paper_d1),yes,A,none,LODO->2025_GH,0.6635160680529301,LODO
+di-PLS (paper_d1),yes,B,lam 1se,2024->2025,0.44995408631772266,year
+di-PLS (paper_d1),yes,B,lam 1se,2024_Field->2024_GH,0.826388888888889,env
+di-PLS (paper_d1),yes,B,lam 1se,2024_Field->2025_Field,0.63,year
+di-PLS (paper_d1),yes,B,lam 1se,2024_GH->2024_Field,0.8819444444444444,env
+di-PLS (paper_d1),yes,B,lam 1se,2024_GH->2025_GH,0.5368620037807184,year
+di-PLS (paper_d1),yes,B,lam 1se,2025->2024,0.5763888888888888,year
+di-PLS (paper_d1),yes,B,lam 1se,2025_Field->2024_Field,0.6458333333333333,year
+di-PLS (paper_d1),yes,B,lam 1se,2025_Field->2025_GH,0.7901701323251418,env
+di-PLS (paper_d1),yes,B,lam 1se,2025_GH->2024_GH,0.5833333333333334,year
+di-PLS (paper_d1),yes,B,lam 1se,2025_GH->2025_Field,0.81,env
+di-PLS (paper_d1),yes,B,lam 1se,Field->GH,0.8114285714285714,env
+di-PLS (paper_d1),yes,B,lam 1se,GH->Field,0.6921487603305785,env
+di-PLS (paper_d1),yes,B,lam 1se,LODO->2024_Field,0.6458333333333333,LODO
+di-PLS (paper_d1),yes,B,lam 1se,LODO->2024_GH,0.888888888888889,LODO
+di-PLS (paper_d1),yes,B,lam 1se,LODO->2025_Field,0.91,LODO
+di-PLS (paper_d1),yes,B,lam 1se,LODO->2025_GH,0.48771266540642716,LODO
+di-PLS (paper_d1),yes,B,lam dev,2024->2025,0.44995408631772266,year
+di-PLS (paper_d1),yes,B,lam dev,2024_Field->2024_GH,0.8263888888888888,env
+di-PLS (paper_d1),yes,B,lam dev,2024_Field->2025_Field,0.62,year
+di-PLS (paper_d1),yes,B,lam dev,2024_GH->2024_Field,0.8819444444444444,env
+di-PLS (paper_d1),yes,B,lam dev,2024_GH->2025_GH,0.5368620037807184,year
+di-PLS (paper_d1),yes,B,lam dev,2025->2024,0.5763888888888888,year
+di-PLS (paper_d1),yes,B,lam dev,2025_Field->2024_Field,0.6527777777777778,year
+di-PLS (paper_d1),yes,B,lam dev,2025_Field->2025_GH,0.7901701323251418,env
+di-PLS (paper_d1),yes,B,lam dev,2025_GH->2024_GH,0.2361111111111111,year
+di-PLS (paper_d1),yes,B,lam dev,2025_GH->2025_Field,0.8599999999999999,env
+di-PLS (paper_d1),yes,B,lam dev,Field->GH,0.8114285714285714,env
+di-PLS (paper_d1),yes,B,lam dev,GH->Field,0.6921487603305785,env
+di-PLS (paper_d1),yes,B,lam dev,LODO->2024_Field,0.6458333333333333,LODO
+di-PLS (paper_d1),yes,B,lam dev,LODO->2024_GH,0.888888888888889,LODO
+di-PLS (paper_d1),yes,B,lam dev,LODO->2025_Field,0.91,LODO
+di-PLS (paper_d1),yes,B,lam dev,LODO->2025_GH,0.48771266540642716,LODO

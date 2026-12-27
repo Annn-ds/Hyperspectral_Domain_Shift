@@ -1,0 +1,9 @@
+FAIL UOT plan == POT 
+Traceback (most recent call last):
+  File "d:\Hyperspectral sensing to identify Orobanche minor parasitism in red clover\Pipeline\Pipeline_03_Physics_ReliableShift\tests.py", line 39, in <module>
+    ok("UOT plan == POT", np.abs(_uot_plan(a, b, C, .05, 1.0, 5000) - ot.unbalanced.sinkhorn_unbalanced(a, b, C, .05, 1.0, reg_type="kl", method="sinkhorn_stabilized", numItermax=5000, stopThr=1e-12)).max() < 1e-5)
+  File "d:\Hyperspectral sensing to identify Orobanche minor parasitism in red clover\Pipeline\Pipeline_03_Physics_ReliableShift\tests.py", line 5, in <lambda>
+    ok = lambda n, c, v="": (print(("PASS " if c else "FAIL ") + n, v, flush=True), (_ for _ in ()).throw(AssertionError(n)) if not c else None)
+  File "d:\Hyperspectral sensing to identify Orobanche minor parasitism in red clover\Pipeline\Pipeline_03_Physics_ReliableShift\tests.py", line 5, in <genexpr>
+    ok = lambda n, c, v="": (print(("PASS " if c else "FAIL ") + n, v, flush=True), (_ for _ in ()).throw(AssertionError(n)) if not c else None)
+AssertionError: UOT plan == POT
