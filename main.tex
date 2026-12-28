@@ -32,7 +32,7 @@
 \renewcommand{\shortauthors}{Author names}
 
 \begin{abstract}
-Leaf reflectance separates red clover parasitized by small broomrape (\textit{Orobanche minor}) from healthy plants almost perfectly within one growing season, yet published models fall to chance level in another season. We ask whether two kinds of representation reduce this loss: physically based features that keep reflectance amplitude, and features produced by parameterized quantum circuits. On the public dataset of 114 leaf spectra (two years, greenhouse and field) we define 16 train--test tasks that never share a domain, and compare quantum models with classical controls that have the same number of parameters. First, with logistic regression, seven leaf traits retrieved with PROSPECT-PRO reach a cross-year ROC-AUC of 0.72 and raw reflectance 0.66, against 0.50--0.64 for representations that suppress amplitude; the advantage is not consistent for a kernel SVM. Second, quantum features are not retained across years: a hybrid quantum network drops from 0.90 in the source domain to 0.58, and an entangled projected-quantum map lowers the AUC of the PROSPECT traits from 0.72 to 0.53. Over repeated training runs, refitting only its readout on target labels raises the cross-year AUC from 0.60 to 0.77, so class information remains but its direction changes. Classical networks behave in the same way. Third, unlabelled target spectra improve transfer between greenhouse and field but not between years. We find no quantum advantage in this setting. With four domains and a single pair of years, these results should be read as exploratory; labelled data from further seasons are the main requirement for a deployable detector.
+Leaf reflectance separates red clover parasitized by small broomrape (\textit{Orobanche minor}) from healthy plants almost perfectly within one growing season, yet published models fall to chance level in another season. We test three hypotheses about this loss: that features which keep reflectance amplitude transfer better between years~(H1), that quantum features are retained better than classical ones~(H2), and that unlabelled target spectra compensate for a change of environment but not of year~(H3). On a public dataset of 114 leaf spectra we define 16 train--test tasks that never share a domain, and compare generic and shift-aware quantum circuits with matched classical controls and with strong machine learning and deep learning models. H1 is partly supported: amplitude raises the cross-year ROC-AUC for logistic regression, a tuned kernel SVM and two of four quantum designs, but not for boosted trees or neural networks. For H2, a generic entangled map lowers the AUC of PROSPECT leaf traits from 0.72 to 0.53; a redesigned encoding repairs this, but only to the level of its input. A spin-chain map reaches 0.79 and exceeds its predefined classical twin, but strongly regularized logistic regression on the traits performs as well (0.81 against 0.80 at the same setting). We find no quantum advantage. H3 depends on the representation: with derivative input, alignment raises the mean AUC across environments from 0.79 to 0.84 and lowers it across years from 0.62 to 0.57, although one transformer gains across years as well. With four domains and one pair of years, these results are exploratory; labelled data from further seasons remain the main requirement for a deployable detector.
 \end{abstract}
 
 %% Check these terms at https://dl.acm.org/ccs/ccs.cfm before submission.
@@ -82,6 +82,7 @@ Our contributions are as follows.
 \begin{itemize}
   \item A benchmark of 16 domain-shift tasks on public data. It reproduces the accuracies of the original study in all 16 published configurations before extending them.
   \item A controlled audit of quantum features, in which entanglement and the circuit itself are replaced one at a time while the parameter count stays at 480.
+  \item Quantum feature maps designed for domain shift, an exact analysis of why the generic map fails, and a comparison with eight strong classical models on the same inputs.
   \item A retention diagnostic that distinguishes loss of class information from a change in its direction.
   \item Negative results reported alongside positive ones, including cases that contradict our own hypotheses.
 \end{itemize}
@@ -98,7 +99,7 @@ Dataset shift can affect the inputs, the class prior or the relation between inp
 PROSPECT-PRO describes leaf optical properties through structure, pigments, water, protein and other carbon-based constituents~\cite{feret2021}. It can be inverted from reflectance alone, although prior information on leaf structure improves the result~\cite{spafford2021}. Derivatives, in contrast, remove additive baseline effects, and gave the best within-dataset accuracy in the original study~\cite{bhattarai2026}. That finding is the main argument against H1.
 
 \subsection{Quantum Models for Classical Data}
-\paragraph{Evidence in favour of H2.} Quantum circuits can act as feature maps for kernel classifiers~\cite{havlicek2019}, and data re-uploading makes a small circuit a universal classifier~\cite{perez2020}. Caro et al.~\cite{caro2022} show that the generalization error of a model with $T$ trainable gates scales at worst as $\sqrt{T/N}$ for $N$ training samples. For the task of learning quantum dynamics, generalization has even been proved for data from a different distribution than the training data~\cite{caro2023}. Quantum convolutional networks have been applied to classical data~\cite{hur2022}, hybrid networks to transfer learning~\cite{mari2020}, and variational circuits to domain adaptation~\cite{wu2025}.
+\paragraph{Evidence in favour of H2.} Quantum circuits can act as feature maps for kernel classifiers~\cite{havlicek2019}, and data re-uploading makes a small circuit a universal classifier~\cite{perez2020}. Caro et al.~\cite{caro2022} show that the generalization error of a model with $T$ trainable gates scales at worst as $\sqrt{T/N}$ for $N$ training samples. For the task of learning quantum dynamics, generalization has even been proved for data from a different distribution than the training data~\cite{caro2023}. Quantum convolutional networks have been applied to classical data~\cite{hur2022}, hybrid networks to transfer learning~\cite{mari2020}, and variational circuits to domain adaptation~\cite{wu2025}. Building known symmetries into a circuit can improve its generalization~\cite{meyer2023}, which motivates our shift-aware designs.
 
 \paragraph{Evidence against H2.} The bounds above concern in-distribution data or quantum dynamics, not biological shift. Gil-Fuster et al.~\cite{gilfuster2024} show that quantum networks can fit random labels, so uniform bounds may say little about them. Kernel values can concentrate exponentially~\cite{thanasilp2024}. Bandwidth tuning improves generalization~\cite{shaydulin2022}, but the tuned kernels closely resemble classical radial basis function (RBF) kernels~\cite{florezablan2025}. Classical learners can be competitive once data are available~\cite{huang2021}, and tensor networks can replace some variational models~\cite{shin2024}. In a benchmark on 160 datasets, Bowles et al.~\cite{bowles2024} found that classical models generally outperform quantum classifiers, and that removing entanglement often does not hurt.
 
@@ -112,11 +113,11 @@ Table~\ref{tab:hyp} contrasts this literature with our findings.
     \toprule
     Hypothesis & Supporting evidence & Contradicting evidence & Outcome here \\
     \midrule
-    H1: amplitude-preserving features transfer better between years & Trait-based leaf models~\cite{feret2021,spafford2021}; lower NIR reflectance in parasitized hosts~\cite{bhattarai2026} & Derivatives are more accurate within a dataset~\cite{bhattarai2026} & Partly supported: holds for logistic regression, not consistently for the SVM \\
+    H1: amplitude-preserving features transfer better between years & Trait-based leaf models~\cite{feret2021,spafford2021}; lower NIR reflectance in parasitized hosts~\cite{bhattarai2026} & Derivatives are more accurate within a dataset~\cite{bhattarai2026} & Partly supported: holds for logistic regression, tuned SVM, Gaussian process and two of four quantum designs; not for boosted trees or neural networks \\
     \addlinespace
-    H2: quantum features are retained better than classical ones & Few-sample bounds~\cite{caro2022}; out-of-distribution result for quantum dynamics~\cite{caro2023}; quantum domain adaptation~\cite{wu2025} & Classical models and circuits without entanglement do as well or better~\cite{bowles2024}; similarity to RBF kernels~\cite{florezablan2025} & Not supported \\
+    H2: quantum features are retained better than classical ones & Few-sample bounds~\cite{caro2022}; out-of-distribution result for quantum dynamics~\cite{caro2023}; quantum domain adaptation~\cite{wu2025} & Classical models and circuits without entanglement do as well or better~\cite{bowles2024}; similarity to RBF kernels~\cite{florezablan2025} & Gains over a classical twin exist, but none over regularized logistic regression on leaf traits \\
     \addlinespace
-    H3: unlabelled alignment helps across environments, not across years & Failure of invariance under conditional shift~\cite{zhao2019} & Alignment methods without target labels~\cite{sun2015,nikzad2018} & Supported on average, for one pair of years \\
+    H3: unlabelled alignment helps across environments, not across years & Failure of invariance under conditional shift~\cite{zhao2019} & Alignment methods without target labels~\cite{sun2015,nikzad2018} & Holds on average for derivative inputs; absent for amplitude inputs; one transformer is a counterexample \\
     \bottomrule
   \end{tabular}
 \end{table*}
@@ -175,6 +176,22 @@ where $E$ connects neighbouring features and adds up to two longer links. The fe
 
 \paragraph{Further baselines.} We report a PQK-SVM, a data re-uploading classifier (DR-VQC)~\cite{perez2020}, a quantum convolutional network (QCNN)~\cite{hur2022}, a trained quantum kernel (QKA-SVM), and a quantum-inspired but classical matrix product state (MPS)~\cite{stoudenmire2016}. Classical references are an RBF-SVM with correlation alignment~\cite{sun2015} and domain-invariant PLS (di-PLS)~\cite{nikzad2018}. Transformer~\cite{hong2022} and tabular foundation models~\cite{hollmann2025} were also evaluated.
 
+\subsection{Shift-Aware Quantum Maps}
+\label{sec:shiftaware}
+The generic circuits above ignore how the inputs shift. We therefore test designs that address this directly, each with a classical \emph{twin} built from the same encoded inputs and feature differences.
+\begin{description}
+  \item[Q1] encodes each trait monotonically, $R_Y\!\left(\tfrac{\pi}{2}\tanh(\alpha x_k)\right)$, and couples qubits through exchange (XY) and $ZZ$ gates whose angles depend on $\tanh((x_i-x_j)/2)$ instead of $x_ix_j$. We read $\langle X_k\rangle$ and the antisymmetric currents $\tfrac12\langle X_iY_j-Y_iX_j\rangle$.
+  \item[Q2] is exactly invariant to a common offset of all inputs, following the symmetry approach of~\cite{meyer2023}. An optional channel restores the mean amplitude.
+  \item[Q4a] takes the measured probabilities of a wavelet transform of the amplitude-encoded spectrum, with or without the norm of the spectrum. These equal classical wavelet energies, so Q4a informs H1 only.
+  \item[Q4b] evolves an eight-spin chain in which each spin receives the reflectance of one spectral window and neighbours are coupled by their difference. The control input removes offset and gain by the standard normal variate (SNV).
+  \item[Exchange-QNN] replaces the CNOT ring of the Dressed-QNN by such exchange gates; it keeps 480 parameters.
+\end{description}
+Settings ($\alpha=\beta=0.5$, logistic regression readout) were fixed before the results were seen. For the networks we compare the derivative input with an equally large amplitude input: 59 reflectance bins, the seven traits and mean NIR reflectance. In this second experiment both use detector-step correction and five seeds. For fixed maps, Mode~B transports the target features to the source with the Bures--Wasserstein map~\cite{bhatia2019}.
+
+\paragraph{Strong classical models.} On exactly the same inputs we train PLS-DA, SVM, random forest, XGBoost~\cite{chen2016}, a Gaussian process and TabPFN~\cite{hollmann2025}; the first four are tuned by cross-validation inside the source domains. A one-dimensional residual network (ResNet1D) and SpectralFormer~\cite{hong2022} receive 5-nm spectra, either reflectance or derivative.
+
+\paragraph{External check.} We repeat the comparison of fixed maps on 1,110 leaves of seven drought-stressed crop species~\cite{burnett2020}, transferring between species. The stress and the shift differ from ours, so this tests generality only.
+
 \subsection{Retention Diagnostic}
 A low target AUC can have two causes: the features no longer separate the classes, or they do so along a different direction. We separate the two by keeping the features fixed and comparing (i)~the \emph{trained readout} learned on the source with (ii)~a \emph{refitted readout}, a logistic regression evaluated by repeated four-fold cross-validation inside the target. The refitted readout uses target labels and is a reference, not a deployable model. We also report \emph{sign agreement}: among the half of the features that are strongest in the source, the share whose association with parasitism has the same sign in the target. Agreement of 50\% corresponds to random signs.
 
@@ -223,7 +240,17 @@ With logistic regression, PROSPECT traits reach a cross-year AUC of 0.716 ($p_\m
   \end{tabular}
 \end{table}
 
-Two results limit this conclusion. First, the ranking depends on the classifier (Figure~\ref{fig:rep}). With the SVM, raw reflectance is again among the best (0.718), but PROSPECT traits (0.621) do not differ from the first derivative (0.606; $p_\mathrm{H}=1.0$). Second, derivatives and wavelets are better across environments and in LODO tasks. Amplitude is therefore useful for the change of year specifically, not in general. H1 is partly supported.
+\paragraph{Amplitude inside quantum and strong classical models.} Changing only the amplitude within a fixed design gives the same picture (Figure~\ref{fig:p4}a). Among the four quantum contrasts, amplitude helps Q4b (0.787 against 0.603, $p_\mathrm{H}=0.001$) and Q2 (0.626 against 0.569, $p_\mathrm{H}=0.008$), but not significantly Q4a ($+0.032$) or the Dressed-QNN ($-0.012$). Among eight strong classical models, the gain is significant for the tuned SVM ($+0.170$, $p_\mathrm{H}=0.002$) and the Gaussian process ($+0.094$, $p_\mathrm{H}=0.044$), and close to zero or negative for XGBoost, ResNet1D and SpectralFormer.
+
+\begin{figure*}
+  \centering
+  \includegraphics[width=\textwidth]{figures/p4_differences}
+  \caption{Differences in cross-year AUC (Mode~A) with 95\% bootstrap intervals over plants. Filled markers: $p_\mathrm{H}<0.05$ within the family of comparisons. (a)~Input with amplitude minus input without. (b)~Quantum map minus its classical reference, or minus the same circuit without qubit coupling.}
+  \Description{Two forest plots. Left: amplitude gives clear gains for the spin chain, the invariant circuit, the SVM and the Gaussian process, and differences near zero for the neural networks. Right: Q1 and Q4b exceed their twins, but removing the coupling changes them little.}
+  \label{fig:p4}
+\end{figure*}
+
+Three results limit this conclusion. First, the ranking depends on the classifier (Figure~\ref{fig:rep}). With the SVM, raw reflectance is again among the best (0.718), but PROSPECT traits (0.621) do not differ from the first derivative (0.606; $p_\mathrm{H}=1.0$). Second, derivatives and wavelets are better across environments and in LODO tasks. Third, amplitude gives no advantage in the external drought data, where every representation transfers poorly between species (AUC at most 0.58). Amplitude is therefore useful for the change of year in this dataset, not in general. H1 is partly supported.
 
 \begin{figure*}
   \centering
@@ -296,10 +323,67 @@ The traits also allow a biological reading. Leaf structure, chlorophyll, caroten
   \end{tabular}
 \end{table}
 
-One result points the other way. For the first eight principal components of raw reflectance, the PQK map has a higher cross-year AUC than its input (0.650 against 0.559). The difference is not significant (unadjusted $p=0.18$), and the product map is higher still (0.692). Taken together, H2 is not supported.
+One result points the other way. For the first eight principal components of raw reflectance, the PQK map has a higher cross-year AUC than its input (0.650 against 0.559). The difference is not significant (unadjusted $p=0.18$), and the product map is higher still (0.692).
+
+\paragraph{Shift-aware maps.} Repairing the encoding step by step shows what fails in the generic map. Monotone encoding raises the cross-year AUC from 0.534 to 0.608, and replacing products by differences raises it to 0.731. The full Q1 map reaches 0.727 with a sign agreement of 90\%. This is a clear gain over the generic map ($+0.193$, $p_\mathrm{H}=0.001$) but not over the traits it encodes ($+0.011$, unadjusted $p=0.67$). The exactly invariant Q2 is worse than its input ($-0.090$, $p_\mathrm{H}=0.022$), because the common offset that it removes also carries the signal.
+
+\paragraph{Does any gain require a quantum circuit?} Q1 and Q4b exceed their predefined twins by 0.094 and 0.157 (both $p_\mathrm{H}=0.012$), and Q4b (0.787) also exceeds its input (0.647, $p_\mathrm{H}=0.022$). By our predefined criterion this would support H2. We therefore tried to refute it with analyses added afterwards. Without coupling between the spins, Q4b still reaches 0.771 (difference 0.016, unadjusted $p=0.17$). This version consists of independent rotations and products of single-spin expectations, and is a classical computation with linear cost. The result depends on the readout: with stronger regularization ($C=0.01$) the coupled chain is better (0.802 against 0.739, $p_\mathrm{H}=0.002$), so coupling may contribute, but it then only equals logistic regression on the traits (0.807; Section~\ref{sec:prep}). With an SVM readout, Q4b falls to 0.661, below an SVM on the eight windows themselves (0.742). Over all 16 tasks, no circuit differs significantly from its twin, and on the drought data all three maps are slightly below their twins. The gain over the twin is therefore real for this map, but it is not an advantage over simple classical models.
+
+\paragraph{Strong classical models.} On the traits, the six machine learning models reach cross-year AUCs of 0.61--0.68, below simple logistic regression (0.716). Q1 is higher than each of them, but no difference is significant after correction (smallest $p_\mathrm{H}=0.054$, XGBoost). On the amplitude input the two entangled networks (0.623 and 0.650) lie within the range of the classical models (0.548--0.697), and the Exchange-QNN is significantly below the SVM ($-0.074$, $p_\mathrm{H}=0.012$). In this second experiment the Dressed-QNN with derivative input reaches 0.663 instead of 0.576, which again shows how strongly the networks depend on training details. Taken together, we find no quantum advantage, and H2 is not supported beyond the comparison with the twins.
+
+\paragraph{Shape of the features.} Figure~\ref{fig:shapes} shows what the maps do to the signal. The effect of parasitism keeps its sign in all four domains for five of seven traits, but for only 3 of 21 features of the generic map, 6 of 16 of Q1 and 8 of 30 of Q4b. The stable features of Q4b are mainly the currents between neighbouring NIR and shortwave-infrared windows.
+
+\begin{figure*}
+  \centering
+  \includegraphics[width=0.9\textwidth]{figures/p4_feature_shapes}
+  \caption{Shape of the computed features. (a,\,b)~Class means per year. (c--g)~Standardized effect of parasitism on each feature in the four domains; a stable feature has one colour across its row. $J$ and $S$ denote antisymmetric and symmetric correlations of two qubits.}
+  \Description{Two line plots of spectra and five heat maps. Rows of the PROSPECT heat map are mostly uniform in colour, whereas rows of the quantum maps often change colour between domains.}
+  \label{fig:shapes}
+\end{figure*}
 
 \subsection{H3: Unlabelled Alignment}
-Averaged over the nine main models of our first benchmark, access to unlabelled target spectra raises the cross-environment AUC from 0.70 to 0.78, but the cross-year AUC only from 0.54 to 0.55. A second set of seven models shows the same pattern (0.73 to 0.79 and 0.56 to 0.59). For LODO tasks alignment gives no gain (0.74 to 0.72 in both sets). This agrees with a change in the relation between spectra and labels, which alignment of the inputs cannot correct~\cite{zhao2019}, and supports H3 on average.
+Averaged over the nine main models of our first benchmark, access to unlabelled target spectra raises the cross-environment AUC from 0.70 to 0.78, but the cross-year AUC only from 0.54 to 0.55. A second set of seven models shows the same pattern (0.73 to 0.79 and 0.56 to 0.59). For LODO tasks alignment gives no gain (0.74 to 0.72 in both sets). This agrees with a change in the relation between spectra and labels, which alignment of the inputs cannot correct~\cite{zhao2019}.
+
+The second experiment, with 13 trained models on two inputs, shows that H3 depends on the representation (Figure~\ref{fig:align}). With derivative input, the mean AUC rises across environments (0.79 to 0.84) and falls across years (0.62 to 0.57); the difference between the two gains is significant for five models after correction (post-hoc analysis). With amplitude input, unlabelled spectra change little (0.80 to 0.80 and 0.65 to 0.64). For the fixed maps, optimal transport brings no reliable gain across environments. Of the five predefined tests of H3, only that for Q4b is significant ($p_\mathrm{H}=0.014$), and it reflects a loss across years rather than a gain across environments.
+
+\paragraph{A counterexample.} SpectralFormer with derivative input improves across years from 0.673 to 0.826, the highest cross-year value in this study. The result is stable over ten seeds (0.77--0.85), and flipping the target labels leaves its predictions unchanged, so no label information leaks. Most of the gain comes from the alignment losses: they alone give 0.825, whereas standardizing each domain alone gives 0.737. With only 20\% parasitized plants in the unlabelled batch the value drops to 0.778. This is the best of 26 combinations of model and input and was not predicted; a variant with other input channels showed no such gain (0.659 to 0.613). It needs confirmation in a new season, but it shows that a change of year is not beyond the reach of unlabelled data in principle.
+
+\begin{figure*}
+  \centering
+  \includegraphics[width=0.94\textwidth]{figures/p4_alignment}
+  \caption{Effect of unlabelled target spectra on 13 trained models. Arrows lead from Mode~A to Mode~B.}
+  \Description{Two arrow plots. With derivative input most cross-environment arrows point to higher values and most cross-year arrows to lower values, except for SpectralFormer. With amplitude input the arrows are short.}
+  \label{fig:align}
+\end{figure*}
+
+\subsection{Preprocessing and Regularization}
+\label{sec:prep}
+We checked whether the inputs were suitable before the features were computed. The spectra contain no missing or implausible values, no trait lies at a bound of the inversion, and altering the target spectra leaves the source features unchanged. After standardization on the source, spectra from the other year are offset by about one standard deviation (Figure~\ref{fig:prep}a). Clipping at three standard deviations affects 3\% of the trait values and 13\% of the network inputs in the target, but removing it changes the AUC of the maps by at most 0.01.
+
+The strength of regularization matters more (Figure~\ref{fig:prep}c). In a post-hoc analysis over seven values of $C$, stronger regularization raises the cross-year AUC of nearly every representation: from 0.716 at $C=1$ to 0.807 at $C=0.01$ for the traits, and from 0.575 to 0.698 for the first derivative. At $C=0.01$ the traits still exceed all four amplitude-suppressing representations (by 0.10--0.17, $p_\mathrm{H}\le0.003$), but raw reflectance no longer clearly exceeds the derivative ($+0.023$). Part of the advantage of raw reflectance in Table~\ref{tab:rep} is therefore due to weak regularization. The best $C$ cannot be found reliably from the source: cross-validation inside the source domains yields 0.757 for the traits.
+
+\begin{figure*}
+  \centering
+  \includegraphics[width=0.94\textwidth]{figures/p4_preprocessing}
+  \caption{Input checks. (a)~Mean offset between years after scaling with 2024 statistics. (b)~Share of target values beyond three source standard deviations. (c)~Cross-year AUC over the regularization parameter; the dashed line marks the setting used elsewhere.}
+  \Description{Left: reflectance is offset by about minus one standard deviation, the derivative fluctuates between minus three and plus three. Middle: bars between two and thirteen per cent. Right: all curves except the generic map fall as regularization weakens.}
+  \label{fig:prep}
+\end{figure*}
+
+\subsection{Geometry of the Representation Spaces}
+The analyses so far depend on a trained readout. As an independent view we ask whether a target plant lies close to source plants of its own class. Its score is the distance-weighted share of parasitized plants among its five nearest source plants, and the tests were fixed in advance.
+
+For H1, all five contrasts favour amplitude, but only raw reflectance against the derivative is significant (0.714 against 0.596, $p_\mathrm{H}=0.032$). For H2, only Q2 exceeds its twin ($+0.146$, $p_\mathrm{H}=0.005$); the differences for Q1, Q4b, Q4b without coupling and the Dressed-QNN are not significant. For H3, alignment moves the latent space of the Dressed-QNN with derivative input closer to the correct classes across environments ($+0.166$) but not across years ($-0.041$; $p_\mathrm{H}=0.009$ for the difference).
+
+Figure~\ref{fig:manifold} shows why SpectralFormer is an exception. Alignment reduces the distance between domains for every representation, but usually without bringing equal classes together. In the transformer, the ratio of same-class to other-class distances between years falls from 0.88 to 0.55, compared with 0.97 and 0.98 for the Dressed-QNN. These geometric results reuse the same 16 tasks. They show that the conclusions do not hinge on the readout, but are not new evidence.
+
+\begin{figure*}
+  \centering
+  \includegraphics[width=\textwidth]{figures/p4_manifold}
+  \caption{Representation spaces for transfer from 2024 to 2025. Top: projection on the direction between the source class means and on the main remaining direction; the dashed line lies midway between the source classes. Bottom: unsupervised Isomap embedding.}
+  \Description{Twelve scatter plots in two rows. For the first derivative and the generic map, target classes overlap along the source axis. For the spin chain and the aligned transformer, most target plants lie on the side of their own class.}
+  \label{fig:manifold}
+\end{figure*}
 
 \subsection{Implications for Practical Use}
 \paragraph{Few labelled leaves.} With six labelled target leaves, a classifier trained on these leaves alone reaches a mean cross-year accuracy of 0.78 over the four tasks that stay within one environment. A transfer method that also uses the previous season obtains the same value. Old data thus add no measurable benefit once a few new labels exist.
@@ -310,7 +394,14 @@ Averaged over the nine main models of our first benchmark, access to unlabelled 
 
 \section{Discussion}
 
-\paragraph{Why the encoding does not help.} An entangled map mixes features multiplicatively. If the domains differ in the mean or scale of some inputs, the products $x_ix_j$ can change sign even when each input keeps a stable association with the label. This would explain why the PROSPECT traits lose their sign agreement after the PQK map and why the damage grows with bandwidth. We did not test this mechanism directly. The observation agrees with reports that well-tuned quantum kernels approach classical RBF kernels~\cite{florezablan2025} and that entanglement is often dispensable for classical data~\cite{bowles2024}. It does not contradict the few-sample bounds of Caro et al.~\cite{caro2022}: our quantum models do generalize within the source domains. What fails is the assumption that the target follows the same distribution.
+\paragraph{Why the encoding does not help.} An entangled map mixes features multiplicatively. If the domains differ in the mean or scale of some inputs, the products $x_ix_j$ can change sign even when each input keeps a stable association with the label. For Eq.~(1) this can be made exact: with $\theta_k=\alpha x_k$ and the neighbours $\mathcal{N}(k)$ of qubit $k$,
+\begin{equation}
+\begin{split}
+  \langle X_k\rangle+\mathrm{i}\langle Y_k\rangle={}&\big(\sin\theta_k-\tfrac{\mathrm{i}}{2}\sin2\theta_k\big)\\
+  &\prod_{j\in\mathcal{N}(k)}\!\big(\cos2\theta_k\theta_j+\mathrm{i}\cos^2\!\theta_j\,\sin2\theta_k\theta_j\big),
+\end{split}
+\end{equation}
+and $\langle Z_k\rangle=\cos^2\theta_k$, which does not even retain the sign of $x_k$. An offset of a neighbouring feature therefore rotates $\langle X_k\rangle$ into $\langle Y_k\rangle$. We tested this by adding two standard deviations to all traits of held-out plants within each domain: the AUC of the generic map falls from 0.84 to 0.37, whereas logistic regression on the traits changes from 0.91 to 0.88. The observation agrees with reports that well-tuned quantum kernels approach classical RBF kernels~\cite{florezablan2025} and that entanglement is often dispensable for classical data~\cite{bowles2024}. It does not contradict the few-sample bounds of Caro et al.~\cite{caro2022}: our quantum models do generalize within the source domains. What fails is the assumption that the target follows the same distribution.
 
 \paragraph{Relation to the original study.} Our results confirm its two main findings, high accuracy within a domain and poor transfer between years, and add a possible explanation. First derivatives were more accurate than raw spectra within every dataset, but discard the amplitude of the NIR decrease, the most consistent signal across years. Moreover, a wavelength with high importance in every dataset need not act in the same direction in each: only one of the eight band ratios built around such regions keeps its sign in all four domains.
 
@@ -318,13 +409,13 @@ Averaged over the nine main models of our first benchmark, access to unlabelled 
 \begin{itemize}
   \item There are only four independent domains and one pair of years. The 16 tasks reuse these domains and are not independent evidence. A test domain of 20 plants can only resolve AUC differences of about 0.26.
   \item In the field, parasitized plants came from a single patch and healthy plants from about 10\,m away~\cite{bhattarai2026}. Differences in NIR amplitude may partly reflect location.
-  \item The advantage of PROSPECT traits was recognized after the target results had been seen, and needs confirmation on new data.
+  \item The advantage of PROSPECT traits was recognized after the target results had been seen, and needs confirmation on new data. The same holds for the effect of regularization, the uncoupled spin chain and the cross-year gain of SpectralFormer. The classical twins were specified in advance but proved to be weak references.
   \item Spectra were taken after emergence of the parasite. Neither early detection nor discrimination from drought or other stresses in red clover was tested.
   \item Circuits had six to eight qubits, were simulated without noise and used fixed training settings. Our conclusion concerns these models and this dataset, not quantum learning in general.
 \end{itemize}
 
 \section{Conclusion}
-We examined whether physically based and quantum representations make the spectral detection of \Om{} in red clover robust to a change of season. Features that preserve reflectance amplitude improve cross-year transfer with a linear classifier, but an AUC of about 0.7 is not sufficient for use in the field. Quantum features are not retained across years: they still carry class information, but the learned direction no longer applies, as is the case for classical networks of equal size. Between greenhouse and field, unlabelled alignment restores much of the performance of quantum and classical models alike. We recommend logistic regression on raw reflectance or PROSPECT traits as the baseline that more complex models should exceed. Progress will depend mainly on data from more seasons and fields, with healthy and parasitized plants sampled at several locations, and on controls for other stresses.
+We examined whether physically based and quantum representations make the spectral detection of \Om{} in red clover robust to a change of season. Features that preserve reflectance amplitude improve cross-year transfer for several classifiers, though not for all, and an AUC of 0.7--0.8 is not sufficient for use in the field. Quantum maps designed for the shift avoid the collapse of generic ones, but none exceeded regularized logistic regression on leaf traits. Unlabelled spectra help between greenhouse and field when the input is a derivative, and usually not between years; one transformer is a promising exception. We recommend strongly regularized logistic regression on PROSPECT traits as the baseline that more complex models should exceed. Progress will depend mainly on data from more seasons and fields, with healthy and parasitized plants sampled at several locations, and on controls for other stresses.
 
 \section*{Data and Code Availability}
 The spectra are available from Mendeley Data (\url{https://doi.org/10.17632/4kmm7j3kfz.1}). Code, stored predictions and result tables are available at \url{https://github.com/Annn-ds/Hyperspectral_Domain_Shift}. % Remove this link for double-anonymous review.
