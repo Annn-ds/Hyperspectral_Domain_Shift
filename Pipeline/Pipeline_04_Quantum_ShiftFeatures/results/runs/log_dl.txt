@@ -1,0 +1,5 @@
+amplitude ResNet1D
+amplitude SpectralFormer
+derivative ResNet1D
+derivative SpectralFormer
+dl done in 111 s

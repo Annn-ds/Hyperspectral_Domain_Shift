@@ -1,0 +1,43 @@
+variant,task,auc
+B,2024_GH->2025_GH,0.8638941398865785
+B,2025_GH->2024_GH,0.9027777777777777
+B,2024_Field->2025_Field,0.78
+B,2025_Field->2024_Field,0.875
+B,2024->2025,0.8659320477502296
+B,2025->2024,0.7256944444444444
+per-domain standardisation only,2024_GH->2025_GH,0.7504725897920606
+per-domain standardisation only,2025_GH->2024_GH,0.8541666666666666
+per-domain standardisation only,2024_Field->2025_Field,0.75
+per-domain standardisation only,2025_Field->2024_Field,0.7777777777777778
+per-domain standardisation only,2024->2025,0.8007346189164372
+per-domain standardisation only,2025->2024,0.4913194444444444
+alignment losses only,2024_GH->2025_GH,0.8393194706994329
+alignment losses only,2025_GH->2024_GH,1.0
+alignment losses only,2024_Field->2025_Field,0.85
+alignment losses only,2025_Field->2024_Field,0.6736111111111112
+alignment losses only,2024->2025,0.8539944903581268
+alignment losses only,2025->2024,0.7326388888888888
+A,2024_GH->2025_GH,0.7523629489603024
+A,2025_GH->2024_GH,0.7777777777777778
+A,2024_Field->2025_Field,0.7900000000000001
+A,2025_Field->2024_Field,0.5833333333333334
+A,2024->2025,0.8025711662075299
+A,2025->2024,0.5190972222222223
+"B, unlabelled batch 20 % parasitised",2024_GH->2025_GH,0.8241965973534972
+"B, unlabelled batch 20 % parasitised",2025_GH->2024_GH,0.888888888888889
+"B, unlabelled batch 20 % parasitised",2024_Field->2025_Field,0.76
+"B, unlabelled batch 20 % parasitised",2025_Field->2024_Field,0.7708333333333334
+"B, unlabelled batch 20 % parasitised",2024->2025,0.8494031221303948
+"B, unlabelled batch 20 % parasitised",2025->2024,0.5260416666666667
+"B, unlabelled batch 20 % parasitised",2024_GH->2025_GH,0.824196597353497
+"B, unlabelled batch 20 % parasitised",2025_GH->2024_GH,0.9722222222222223
+"B, unlabelled batch 20 % parasitised",2024_Field->2025_Field,0.7000000000000001
+"B, unlabelled batch 20 % parasitised",2025_Field->2024_Field,0.6944444444444445
+"B, unlabelled batch 20 % parasitised",2024->2025,0.830119375573921
+"B, unlabelled batch 20 % parasitised",2025->2024,0.6267361111111112
+"B, unlabelled batch 20 % parasitised",2024_GH->2025_GH,0.8355387523629489
+"B, unlabelled batch 20 % parasitised",2025_GH->2024_GH,0.9444444444444445
+"B, unlabelled batch 20 % parasitised",2024_Field->2025_Field,0.73
+"B, unlabelled batch 20 % parasitised",2025_Field->2024_Field,0.8125
+"B, unlabelled batch 20 % parasitised",2024->2025,0.8337924701561065
+"B, unlabelled batch 20 % parasitised",2025->2024,0.5833333333333333

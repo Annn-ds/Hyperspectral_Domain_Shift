@@ -1,0 +1,32 @@
+shape (114, 2151) | missing 0 | duplicates 0 | kept channels 1641 min 0.0315 max 0.7217 | channels < 0: 0 > 1: 0
+
+== raw spectra by domain and class
+       domain  label   n  mean_NIR  step_1000  step_1800  noise_1e4  max_angle_deg  outliers
+0     2024_GH      0  12     0.688      0.003      0.002      0.768          3.529         0
+1     2024_GH      1  12     0.601      0.002      0.002      0.757          3.727         0
+2  2024_Field      0  12     0.650      0.002      0.001      0.713          3.575         0
+3  2024_Field      1  12     0.634      0.001      0.001      0.617          3.145         0
+4     2025_GH      0  23     0.631      0.007      0.005      1.618          3.376         0
+5     2025_GH      1  23     0.571      0.006      0.003      1.252          5.986         0
+6  2025_Field      0  10     0.627      0.005      0.001      1.119          2.651         0
+7  2025_Field      1  10     0.575      0.004      0.002      0.972          4.795         0
+traits at a bound (within 1 %): {'N_struct': 0, 'Cab': 0, 'Car': 0, 'Canth': 0, 'Cw': 0, 'Cp': 0, 'CBC': 0}
+source features unchanged when target spectra are altered: True
+
+== inputs after source standardisation
+       input  kind  raw_scale_ratio  src_mean  src_sd  src_skew  target_mean_shift  target_sd  clipped_src  clipped_tgt  no_leak
+0        hyb  LODO        74089.033       0.0     0.0     0.488              0.800      0.781        0.004        0.040      1.0
+1        hyb   env       112188.503       0.0     0.0     0.492              1.152      1.107        0.004        0.107      1.0
+2        hyb  year       115725.935       0.0     0.0     0.496              1.271      1.092        0.003        0.134      1.0
+3   paper_d1  LODO           81.335       0.0     0.0     0.414              0.738      0.808        0.004        0.029      1.0
+4   paper_d1   env          124.604       0.0     0.0     0.436              1.000      1.075        0.003        0.079      1.0
+5   paper_d1  year          121.999       0.0     0.0     0.434              1.105      1.075        0.002        0.099      1.0
+6        raw  LODO            7.523       0.0     0.0     0.420              0.630      0.864        0.003        0.009      1.0
+7        raw   env            9.708       0.0     0.0     0.463              0.413      1.054        0.002        0.018      1.0
+8        raw  year            8.861       0.0     0.0     0.470              1.081      1.039        0.001        0.065      1.0
+9      trait  LODO            2.959       0.0     0.0     0.297              0.549      0.906        0.003        0.005      1.0
+10     trait   env            2.893       0.0     0.0     0.366              0.715      1.109        0.002        0.055      1.0
+11     trait  year            3.040       0.0     0.0     0.405              0.644      1.059        0.002        0.026      1.0
+12       win  LODO            6.742       0.0     0.0     0.460              0.616      0.849        0.003        0.009      1.0
+13       win   env            7.468       0.0     0.0     0.491              0.504      1.057        0.002        0.024      1.0
+14       win  year            7.137       0.0     0.0     0.502              1.070      1.046        0.001        0.078      1.0

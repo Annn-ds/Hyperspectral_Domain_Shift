@@ -1,0 +1,1201 @@
+domain,rep,shift,map,auc
+2024_Field,0,S1 common +2,"L1 mono, products",0.4305555555555556
+2024_Field,0,S1 common +2,"L2 mono, differences",0.6666666666666666
+2024_Field,0,S1 common +2,PQK,0.673611111111111
+2024_Field,0,S1 common +2,Product,0.6458333333333334
+2024_Field,0,S1 common +2,Q1,0.6388888888888888
+2024_Field,0,S1 common +2,Q1 twin,0.8194444444444444
+2024_Field,0,S1 common +2,Q2,0.7986111111111112
+2024_Field,0,S1 common +2,Q2 inv,0.7986111111111112
+2024_Field,0,S1 common +2,Q2 twin,0.8541666666666666
+2024_Field,0,S1 common +2,traits,0.861111111111111
+2024_Field,0,"S2 random mean, SD 1","L1 mono, products",0.8611111111111112
+2024_Field,0,"S2 random mean, SD 1","L2 mono, differences",0.7222222222222223
+2024_Field,0,"S2 random mean, SD 1",PQK,0.8472222222222222
+2024_Field,0,"S2 random mean, SD 1",Product,0.8819444444444444
+2024_Field,0,"S2 random mean, SD 1",Q1,0.8125
+2024_Field,0,"S2 random mean, SD 1",Q1 twin,0.8194444444444444
+2024_Field,0,"S2 random mean, SD 1",Q2,0.7500000000000001
+2024_Field,0,"S2 random mean, SD 1",Q2 inv,0.6875000000000001
+2024_Field,0,"S2 random mean, SD 1",Q2 twin,0.8055555555555556
+2024_Field,0,"S2 random mean, SD 1",traits,0.826388888888889
+2024_Field,0,S3 scale x1.8,"L1 mono, products",0.7916666666666667
+2024_Field,0,S3 scale x1.8,"L2 mono, differences",0.701388888888889
+2024_Field,0,S3 scale x1.8,PQK,0.9375000000000001
+2024_Field,0,S3 scale x1.8,Product,0.8472222222222222
+2024_Field,0,S3 scale x1.8,Q1,0.9305555555555556
+2024_Field,0,S3 scale x1.8,Q1 twin,0.9305555555555556
+2024_Field,0,S3 scale x1.8,Q2,0.7708333333333333
+2024_Field,0,S3 scale x1.8,Q2 inv,0.75
+2024_Field,0,S3 scale x1.8,Q2 twin,0.8472222222222222
+2024_Field,0,S3 scale x1.8,traits,0.8958333333333334
+2024_Field,0,S4 tilt -1..+1,"L1 mono, products",0.8888888888888888
+2024_Field,0,S4 tilt -1..+1,"L2 mono, differences",0.6180555555555556
+2024_Field,0,S4 tilt -1..+1,PQK,0.8680555555555556
+2024_Field,0,S4 tilt -1..+1,Product,0.8402777777777779
+2024_Field,0,S4 tilt -1..+1,Q1,0.8472222222222222
+2024_Field,0,S4 tilt -1..+1,Q1 twin,0.8958333333333335
+2024_Field,0,S4 tilt -1..+1,Q2,0.6458333333333334
+2024_Field,0,S4 tilt -1..+1,Q2 inv,0.6041666666666667
+2024_Field,0,S4 tilt -1..+1,Q2 twin,0.75
+2024_Field,0,S4 tilt -1..+1,traits,0.8749999999999999
+2024_Field,0,S5 rotation 60 deg,"L1 mono, products",0.7430555555555556
+2024_Field,0,S5 rotation 60 deg,"L2 mono, differences",0.6458333333333333
+2024_Field,0,S5 rotation 60 deg,PQK,0.7361111111111112
+2024_Field,0,S5 rotation 60 deg,Product,0.6875
+2024_Field,0,S5 rotation 60 deg,Q1,0.5763888888888888
+2024_Field,0,S5 rotation 60 deg,Q1 twin,0.5972222222222222
+2024_Field,0,S5 rotation 60 deg,Q2,0.6458333333333333
+2024_Field,0,S5 rotation 60 deg,Q2 inv,0.6180555555555556
+2024_Field,0,S5 rotation 60 deg,Q2 twin,0.5208333333333334
+2024_Field,0,S5 rotation 60 deg,traits,0.6180555555555556
+2024_Field,0,none,"L1 mono, products",0.875
+2024_Field,0,none,"L2 mono, differences",0.7430555555555556
+2024_Field,0,none,PQK,0.8680555555555556
+2024_Field,0,none,Product,0.875
+2024_Field,0,none,Q1,0.9305555555555555
+2024_Field,0,none,Q1 twin,0.9027777777777779
+2024_Field,0,none,Q2,0.8680555555555555
+2024_Field,0,none,Q2 inv,0.7986111111111112
+2024_Field,0,none,Q2 twin,0.8958333333333335
+2024_Field,0,none,traits,0.8958333333333334
+2024_Field,1,S1 common +2,"L1 mono, products",0.4930555555555556
+2024_Field,1,S1 common +2,"L2 mono, differences",0.7222222222222222
+2024_Field,1,S1 common +2,PQK,0.6736111111111112
+2024_Field,1,S1 common +2,Product,0.7152777777777777
+2024_Field,1,S1 common +2,Q1,0.7152777777777777
+2024_Field,1,S1 common +2,Q1 twin,0.8680555555555556
+2024_Field,1,S1 common +2,Q2,0.8680555555555556
+2024_Field,1,S1 common +2,Q2 inv,0.8333333333333334
+2024_Field,1,S1 common +2,Q2 twin,0.9027777777777777
+2024_Field,1,S1 common +2,traits,0.9027777777777779
+2024_Field,1,"S2 random mean, SD 1","L1 mono, products",0.6666666666666666
+2024_Field,1,"S2 random mean, SD 1","L2 mono, differences",0.7638888888888888
+2024_Field,1,"S2 random mean, SD 1",PQK,0.6180555555555556
+2024_Field,1,"S2 random mean, SD 1",Product,0.7361111111111112
+2024_Field,1,"S2 random mean, SD 1",Q1,0.6111111111111112
+2024_Field,1,"S2 random mean, SD 1",Q1 twin,0.8125
+2024_Field,1,"S2 random mean, SD 1",Q2,0.7152777777777778
+2024_Field,1,"S2 random mean, SD 1",Q2 inv,0.6597222222222222
+2024_Field,1,"S2 random mean, SD 1",Q2 twin,0.6319444444444444
+2024_Field,1,"S2 random mean, SD 1",traits,0.8541666666666667
+2024_Field,1,S3 scale x1.8,"L1 mono, products",0.6666666666666666
+2024_Field,1,S3 scale x1.8,"L2 mono, differences",0.6666666666666666
+2024_Field,1,S3 scale x1.8,PQK,0.8125
+2024_Field,1,S3 scale x1.8,Product,0.7708333333333333
+2024_Field,1,S3 scale x1.8,Q1,0.8680555555555555
+2024_Field,1,S3 scale x1.8,Q1 twin,0.951388888888889
+2024_Field,1,S3 scale x1.8,Q2,0.8333333333333334
+2024_Field,1,S3 scale x1.8,Q2 inv,0.6805555555555555
+2024_Field,1,S3 scale x1.8,Q2 twin,0.9027777777777778
+2024_Field,1,S3 scale x1.8,traits,0.923611111111111
+2024_Field,1,S4 tilt -1..+1,"L1 mono, products",0.7569444444444444
+2024_Field,1,S4 tilt -1..+1,"L2 mono, differences",0.5972222222222222
+2024_Field,1,S4 tilt -1..+1,PQK,0.625
+2024_Field,1,S4 tilt -1..+1,Product,0.8125
+2024_Field,1,S4 tilt -1..+1,Q1,0.8680555555555555
+2024_Field,1,S4 tilt -1..+1,Q1 twin,0.9444444444444444
+2024_Field,1,S4 tilt -1..+1,Q2,0.7083333333333334
+2024_Field,1,S4 tilt -1..+1,Q2 inv,0.6111111111111112
+2024_Field,1,S4 tilt -1..+1,Q2 twin,0.7847222222222222
+2024_Field,1,S4 tilt -1..+1,traits,0.9166666666666666
+2024_Field,1,S5 rotation 60 deg,"L1 mono, products",0.8541666666666666
+2024_Field,1,S5 rotation 60 deg,"L2 mono, differences",0.75
+2024_Field,1,S5 rotation 60 deg,PQK,0.8263888888888888
+2024_Field,1,S5 rotation 60 deg,Product,0.7916666666666667
+2024_Field,1,S5 rotation 60 deg,Q1,0.7152777777777777
+2024_Field,1,S5 rotation 60 deg,Q1 twin,0.6736111111111112
+2024_Field,1,S5 rotation 60 deg,Q2,0.5625
+2024_Field,1,S5 rotation 60 deg,Q2 inv,0.5
+2024_Field,1,S5 rotation 60 deg,Q2 twin,0.5416666666666667
+2024_Field,1,S5 rotation 60 deg,traits,0.736111111111111
+2024_Field,1,none,"L1 mono, products",0.8472222222222222
+2024_Field,1,none,"L2 mono, differences",0.7152777777777778
+2024_Field,1,none,PQK,0.8055555555555556
+2024_Field,1,none,Product,0.8402777777777778
+2024_Field,1,none,Q1,0.9027777777777779
+2024_Field,1,none,Q1 twin,0.9375
+2024_Field,1,none,Q2,0.951388888888889
+2024_Field,1,none,Q2 inv,0.8333333333333334
+2024_Field,1,none,Q2 twin,0.9583333333333334
+2024_Field,1,none,traits,0.923611111111111
+2024_Field,2,S1 common +2,"L1 mono, products",0.40277777777777773
+2024_Field,2,S1 common +2,"L2 mono, differences",0.736111111111111
+2024_Field,2,S1 common +2,PQK,0.5277777777777778
+2024_Field,2,S1 common +2,Product,0.6666666666666667
+2024_Field,2,S1 common +2,Q1,0.7083333333333334
+2024_Field,2,S1 common +2,Q1 twin,0.8055555555555556
+2024_Field,2,S1 common +2,Q2,0.9166666666666667
+2024_Field,2,S1 common +2,Q2 inv,0.8819444444444444
+2024_Field,2,S1 common +2,Q2 twin,0.9166666666666666
+2024_Field,2,S1 common +2,traits,0.8541666666666667
+2024_Field,2,"S2 random mean, SD 1","L1 mono, products",0.7152777777777778
+2024_Field,2,"S2 random mean, SD 1","L2 mono, differences",0.8055555555555556
+2024_Field,2,"S2 random mean, SD 1",PQK,0.6458333333333334
+2024_Field,2,"S2 random mean, SD 1",Product,0.8472222222222221
+2024_Field,2,"S2 random mean, SD 1",Q1,0.7569444444444445
+2024_Field,2,"S2 random mean, SD 1",Q1 twin,0.8055555555555556
+2024_Field,2,"S2 random mean, SD 1",Q2,0.8125
+2024_Field,2,"S2 random mean, SD 1",Q2 inv,0.7291666666666667
+2024_Field,2,"S2 random mean, SD 1",Q2 twin,0.7430555555555555
+2024_Field,2,"S2 random mean, SD 1",traits,0.8541666666666666
+2024_Field,2,S3 scale x1.8,"L1 mono, products",0.7777777777777778
+2024_Field,2,S3 scale x1.8,"L2 mono, differences",0.798611111111111
+2024_Field,2,S3 scale x1.8,PQK,0.7847222222222222
+2024_Field,2,S3 scale x1.8,Product,0.8333333333333333
+2024_Field,2,S3 scale x1.8,Q1,0.8472222222222222
+2024_Field,2,S3 scale x1.8,Q1 twin,0.9375
+2024_Field,2,S3 scale x1.8,Q2,0.8194444444444443
+2024_Field,2,S3 scale x1.8,Q2 inv,0.7986111111111112
+2024_Field,2,S3 scale x1.8,Q2 twin,0.8958333333333333
+2024_Field,2,S3 scale x1.8,traits,0.8958333333333333
+2024_Field,2,S4 tilt -1..+1,"L1 mono, products",0.861111111111111
+2024_Field,2,S4 tilt -1..+1,"L2 mono, differences",0.7430555555555556
+2024_Field,2,S4 tilt -1..+1,PQK,0.7916666666666666
+2024_Field,2,S4 tilt -1..+1,Product,0.8472222222222223
+2024_Field,2,S4 tilt -1..+1,Q1,0.8125
+2024_Field,2,S4 tilt -1..+1,Q1 twin,0.9027777777777777
+2024_Field,2,S4 tilt -1..+1,Q2,0.7152777777777778
+2024_Field,2,S4 tilt -1..+1,Q2 inv,0.6250000000000001
+2024_Field,2,S4 tilt -1..+1,Q2 twin,0.75
+2024_Field,2,S4 tilt -1..+1,traits,0.8888888888888888
+2024_Field,2,S5 rotation 60 deg,"L1 mono, products",0.8194444444444445
+2024_Field,2,S5 rotation 60 deg,"L2 mono, differences",0.6736111111111112
+2024_Field,2,S5 rotation 60 deg,PQK,0.8125
+2024_Field,2,S5 rotation 60 deg,Product,0.7847222222222223
+2024_Field,2,S5 rotation 60 deg,Q1,0.5
+2024_Field,2,S5 rotation 60 deg,Q1 twin,0.7569444444444444
+2024_Field,2,S5 rotation 60 deg,Q2,0.6388888888888888
+2024_Field,2,S5 rotation 60 deg,Q2 inv,0.5833333333333334
+2024_Field,2,S5 rotation 60 deg,Q2 twin,0.7222222222222222
+2024_Field,2,S5 rotation 60 deg,traits,0.6805555555555556
+2024_Field,2,none,"L1 mono, products",0.8958333333333334
+2024_Field,2,none,"L2 mono, differences",0.8055555555555555
+2024_Field,2,none,PQK,0.8472222222222222
+2024_Field,2,none,Product,0.8472222222222223
+2024_Field,2,none,Q1,0.8819444444444444
+2024_Field,2,none,Q1 twin,0.9027777777777777
+2024_Field,2,none,Q2,0.9652777777777778
+2024_Field,2,none,Q2 inv,0.8819444444444444
+2024_Field,2,none,Q2 twin,0.951388888888889
+2024_Field,2,none,traits,0.8958333333333333
+2024_Field,3,S1 common +2,"L1 mono, products",0.4444444444444445
+2024_Field,3,S1 common +2,"L2 mono, differences",0.7222222222222222
+2024_Field,3,S1 common +2,PQK,0.45138888888888884
+2024_Field,3,S1 common +2,Product,0.638888888888889
+2024_Field,3,S1 common +2,Q1,0.6666666666666666
+2024_Field,3,S1 common +2,Q1 twin,0.8472222222222222
+2024_Field,3,S1 common +2,Q2,0.8819444444444444
+2024_Field,3,S1 common +2,Q2 inv,0.8541666666666666
+2024_Field,3,S1 common +2,Q2 twin,0.875
+2024_Field,3,S1 common +2,traits,0.8888888888888888
+2024_Field,3,"S2 random mean, SD 1","L1 mono, products",0.8194444444444444
+2024_Field,3,"S2 random mean, SD 1","L2 mono, differences",0.7361111111111112
+2024_Field,3,"S2 random mean, SD 1",PQK,0.7986111111111112
+2024_Field,3,"S2 random mean, SD 1",Product,0.7777777777777777
+2024_Field,3,"S2 random mean, SD 1",Q1,0.7569444444444444
+2024_Field,3,"S2 random mean, SD 1",Q1 twin,0.888888888888889
+2024_Field,3,"S2 random mean, SD 1",Q2,0.6944444444444444
+2024_Field,3,"S2 random mean, SD 1",Q2 inv,0.6180555555555556
+2024_Field,3,"S2 random mean, SD 1",Q2 twin,0.7152777777777778
+2024_Field,3,"S2 random mean, SD 1",traits,0.7777777777777777
+2024_Field,3,S3 scale x1.8,"L1 mono, products",0.8055555555555555
+2024_Field,3,S3 scale x1.8,"L2 mono, differences",0.8055555555555556
+2024_Field,3,S3 scale x1.8,PQK,0.8402777777777778
+2024_Field,3,S3 scale x1.8,Product,0.8472222222222221
+2024_Field,3,S3 scale x1.8,Q1,0.8402777777777777
+2024_Field,3,S3 scale x1.8,Q1 twin,0.9236111111111112
+2024_Field,3,S3 scale x1.8,Q2,0.7847222222222222
+2024_Field,3,S3 scale x1.8,Q2 inv,0.7361111111111112
+2024_Field,3,S3 scale x1.8,Q2 twin,0.8402777777777779
+2024_Field,3,S3 scale x1.8,traits,0.8888888888888888
+2024_Field,3,S4 tilt -1..+1,"L1 mono, products",0.8958333333333334
+2024_Field,3,S4 tilt -1..+1,"L2 mono, differences",0.7569444444444444
+2024_Field,3,S4 tilt -1..+1,PQK,0.8611111111111112
+2024_Field,3,S4 tilt -1..+1,Product,0.8402777777777779
+2024_Field,3,S4 tilt -1..+1,Q1,0.7847222222222221
+2024_Field,3,S4 tilt -1..+1,Q1 twin,0.8888888888888888
+2024_Field,3,S4 tilt -1..+1,Q2,0.6944444444444445
+2024_Field,3,S4 tilt -1..+1,Q2 inv,0.6319444444444444
+2024_Field,3,S4 tilt -1..+1,Q2 twin,0.7569444444444444
+2024_Field,3,S4 tilt -1..+1,traits,0.8819444444444444
+2024_Field,3,S5 rotation 60 deg,"L1 mono, products",0.7361111111111112
+2024_Field,3,S5 rotation 60 deg,"L2 mono, differences",0.5972222222222222
+2024_Field,3,S5 rotation 60 deg,PQK,0.7361111111111112
+2024_Field,3,S5 rotation 60 deg,Product,0.7222222222222221
+2024_Field,3,S5 rotation 60 deg,Q1,0.5902777777777778
+2024_Field,3,S5 rotation 60 deg,Q1 twin,0.7847222222222221
+2024_Field,3,S5 rotation 60 deg,Q2,0.6736111111111112
+2024_Field,3,S5 rotation 60 deg,Q2 inv,0.6388888888888888
+2024_Field,3,S5 rotation 60 deg,Q2 twin,0.6736111111111112
+2024_Field,3,S5 rotation 60 deg,traits,0.7569444444444444
+2024_Field,3,none,"L1 mono, products",0.9166666666666665
+2024_Field,3,none,"L2 mono, differences",0.8194444444444444
+2024_Field,3,none,PQK,0.8819444444444445
+2024_Field,3,none,Product,0.8472222222222223
+2024_Field,3,none,Q1,0.875
+2024_Field,3,none,Q1 twin,0.8888888888888888
+2024_Field,3,none,Q2,0.9097222222222222
+2024_Field,3,none,Q2 inv,0.8541666666666666
+2024_Field,3,none,Q2 twin,0.9097222222222222
+2024_Field,3,none,traits,0.8888888888888888
+2024_Field,4,S1 common +2,"L1 mono, products",0.4375
+2024_Field,4,S1 common +2,"L2 mono, differences",0.7222222222222223
+2024_Field,4,S1 common +2,PQK,0.5694444444444444
+2024_Field,4,S1 common +2,Product,0.6527777777777778
+2024_Field,4,S1 common +2,Q1,0.7152777777777779
+2024_Field,4,S1 common +2,Q1 twin,0.8541666666666666
+2024_Field,4,S1 common +2,Q2,0.9166666666666667
+2024_Field,4,S1 common +2,Q2 inv,0.9027777777777779
+2024_Field,4,S1 common +2,Q2 twin,0.9305555555555556
+2024_Field,4,S1 common +2,traits,0.8958333333333335
+2024_Field,4,"S2 random mean, SD 1","L1 mono, products",0.9236111111111112
+2024_Field,4,"S2 random mean, SD 1","L2 mono, differences",0.798611111111111
+2024_Field,4,"S2 random mean, SD 1",PQK,0.8125
+2024_Field,4,"S2 random mean, SD 1",Product,0.8333333333333333
+2024_Field,4,"S2 random mean, SD 1",Q1,0.7847222222222222
+2024_Field,4,"S2 random mean, SD 1",Q1 twin,0.8611111111111112
+2024_Field,4,"S2 random mean, SD 1",Q2,0.888888888888889
+2024_Field,4,"S2 random mean, SD 1",Q2 inv,0.8472222222222222
+2024_Field,4,"S2 random mean, SD 1",Q2 twin,0.8125
+2024_Field,4,"S2 random mean, SD 1",traits,0.888888888888889
+2024_Field,4,S3 scale x1.8,"L1 mono, products",0.7291666666666665
+2024_Field,4,S3 scale x1.8,"L2 mono, differences",0.7569444444444445
+2024_Field,4,S3 scale x1.8,PQK,0.7986111111111112
+2024_Field,4,S3 scale x1.8,Product,0.8333333333333334
+2024_Field,4,S3 scale x1.8,Q1,0.8958333333333333
+2024_Field,4,S3 scale x1.8,Q1 twin,0.951388888888889
+2024_Field,4,S3 scale x1.8,Q2,0.9236111111111112
+2024_Field,4,S3 scale x1.8,Q2 inv,0.8194444444444444
+2024_Field,4,S3 scale x1.8,Q2 twin,0.888888888888889
+2024_Field,4,S3 scale x1.8,traits,0.8958333333333334
+2024_Field,4,S4 tilt -1..+1,"L1 mono, products",0.8680555555555556
+2024_Field,4,S4 tilt -1..+1,"L2 mono, differences",0.7083333333333334
+2024_Field,4,S4 tilt -1..+1,PQK,0.8541666666666667
+2024_Field,4,S4 tilt -1..+1,Product,0.8472222222222223
+2024_Field,4,S4 tilt -1..+1,Q1,0.8680555555555556
+2024_Field,4,S4 tilt -1..+1,Q1 twin,0.9236111111111112
+2024_Field,4,S4 tilt -1..+1,Q2,0.7152777777777778
+2024_Field,4,S4 tilt -1..+1,Q2 inv,0.6527777777777778
+2024_Field,4,S4 tilt -1..+1,Q2 twin,0.736111111111111
+2024_Field,4,S4 tilt -1..+1,traits,0.8958333333333334
+2024_Field,4,S5 rotation 60 deg,"L1 mono, products",0.7152777777777778
+2024_Field,4,S5 rotation 60 deg,"L2 mono, differences",0.6944444444444444
+2024_Field,4,S5 rotation 60 deg,PQK,0.7569444444444445
+2024_Field,4,S5 rotation 60 deg,Product,0.6944444444444445
+2024_Field,4,S5 rotation 60 deg,Q1,0.6666666666666667
+2024_Field,4,S5 rotation 60 deg,Q1 twin,0.625
+2024_Field,4,S5 rotation 60 deg,Q2,0.7500000000000001
+2024_Field,4,S5 rotation 60 deg,Q2 inv,0.6944444444444445
+2024_Field,4,S5 rotation 60 deg,Q2 twin,0.7569444444444444
+2024_Field,4,S5 rotation 60 deg,traits,0.7152777777777778
+2024_Field,4,none,"L1 mono, products",0.8402777777777777
+2024_Field,4,none,"L2 mono, differences",0.8194444444444444
+2024_Field,4,none,PQK,0.8819444444444444
+2024_Field,4,none,Product,0.8680555555555556
+2024_Field,4,none,Q1,0.9097222222222223
+2024_Field,4,none,Q1 twin,0.9166666666666667
+2024_Field,4,none,Q2,0.9444444444444444
+2024_Field,4,none,Q2 inv,0.9027777777777779
+2024_Field,4,none,Q2 twin,0.9652777777777778
+2024_Field,4,none,traits,0.8958333333333334
+2024_GH,0,S1 common +2,"L1 mono, products",0.0625
+2024_GH,0,S1 common +2,"L2 mono, differences",0.8541666666666666
+2024_GH,0,S1 common +2,PQK,0.09722222222222221
+2024_GH,0,S1 common +2,Product,0.736111111111111
+2024_GH,0,S1 common +2,Q1,0.7986111111111112
+2024_GH,0,S1 common +2,Q1 twin,1.0
+2024_GH,0,S1 common +2,Q2,0.9791666666666666
+2024_GH,0,S1 common +2,Q2 inv,1.0
+2024_GH,0,S1 common +2,Q2 twin,1.0
+2024_GH,0,S1 common +2,traits,0.9722222222222223
+2024_GH,0,"S2 random mean, SD 1","L1 mono, products",0.9236111111111112
+2024_GH,0,"S2 random mean, SD 1","L2 mono, differences",1.0
+2024_GH,0,"S2 random mean, SD 1",PQK,0.7638888888888888
+2024_GH,0,"S2 random mean, SD 1",Product,1.0
+2024_GH,0,"S2 random mean, SD 1",Q1,1.0
+2024_GH,0,"S2 random mean, SD 1",Q1 twin,1.0
+2024_GH,0,"S2 random mean, SD 1",Q2,0.8402777777777779
+2024_GH,0,"S2 random mean, SD 1",Q2 inv,0.7291666666666666
+2024_GH,0,"S2 random mean, SD 1",Q2 twin,0.7361111111111112
+2024_GH,0,"S2 random mean, SD 1",traits,1.0
+2024_GH,0,S3 scale x1.8,"L1 mono, products",0.6111111111111112
+2024_GH,0,S3 scale x1.8,"L2 mono, differences",0.9722222222222223
+2024_GH,0,S3 scale x1.8,PQK,0.6319444444444444
+2024_GH,0,S3 scale x1.8,Product,0.986111111111111
+2024_GH,0,S3 scale x1.8,Q1,0.986111111111111
+2024_GH,0,S3 scale x1.8,Q1 twin,1.0
+2024_GH,0,S3 scale x1.8,Q2,0.9583333333333333
+2024_GH,0,S3 scale x1.8,Q2 inv,0.9236111111111112
+2024_GH,0,S3 scale x1.8,Q2 twin,1.0
+2024_GH,0,S3 scale x1.8,traits,0.986111111111111
+2024_GH,0,S4 tilt -1..+1,"L1 mono, products",0.9652777777777778
+2024_GH,0,S4 tilt -1..+1,"L2 mono, differences",0.888888888888889
+2024_GH,0,S4 tilt -1..+1,PQK,0.9305555555555556
+2024_GH,0,S4 tilt -1..+1,Product,0.986111111111111
+2024_GH,0,S4 tilt -1..+1,Q1,0.986111111111111
+2024_GH,0,S4 tilt -1..+1,Q1 twin,1.0
+2024_GH,0,S4 tilt -1..+1,Q2,0.9722222222222222
+2024_GH,0,S4 tilt -1..+1,Q2 inv,0.9305555555555556
+2024_GH,0,S4 tilt -1..+1,Q2 twin,0.9930555555555555
+2024_GH,0,S4 tilt -1..+1,traits,0.986111111111111
+2024_GH,0,S5 rotation 60 deg,"L1 mono, products",0.9097222222222223
+2024_GH,0,S5 rotation 60 deg,"L2 mono, differences",0.8958333333333334
+2024_GH,0,S5 rotation 60 deg,PQK,0.7430555555555557
+2024_GH,0,S5 rotation 60 deg,Product,0.9305555555555556
+2024_GH,0,S5 rotation 60 deg,Q1,0.8888888888888888
+2024_GH,0,S5 rotation 60 deg,Q1 twin,0.8541666666666666
+2024_GH,0,S5 rotation 60 deg,Q2,0.7569444444444445
+2024_GH,0,S5 rotation 60 deg,Q2 inv,0.6666666666666667
+2024_GH,0,S5 rotation 60 deg,Q2 twin,0.4652777777777778
+2024_GH,0,S5 rotation 60 deg,traits,0.951388888888889
+2024_GH,0,none,"L1 mono, products",0.9722222222222223
+2024_GH,0,none,"L2 mono, differences",0.9791666666666667
+2024_GH,0,none,PQK,0.9722222222222223
+2024_GH,0,none,Product,0.986111111111111
+2024_GH,0,none,Q1,0.986111111111111
+2024_GH,0,none,Q1 twin,1.0
+2024_GH,0,none,Q2,1.0
+2024_GH,0,none,Q2 inv,1.0
+2024_GH,0,none,Q2 twin,1.0
+2024_GH,0,none,traits,0.986111111111111
+2024_GH,1,S1 common +2,"L1 mono, products",0.09027777777777778
+2024_GH,1,S1 common +2,"L2 mono, differences",0.9027777777777778
+2024_GH,1,S1 common +2,PQK,0.09722222222222221
+2024_GH,1,S1 common +2,Product,0.7083333333333334
+2024_GH,1,S1 common +2,Q1,0.8541666666666666
+2024_GH,1,S1 common +2,Q1 twin,0.9861111111111112
+2024_GH,1,S1 common +2,Q2,0.9930555555555555
+2024_GH,1,S1 common +2,Q2 inv,1.0
+2024_GH,1,S1 common +2,Q2 twin,0.9583333333333333
+2024_GH,1,S1 common +2,traits,1.0
+2024_GH,1,"S2 random mean, SD 1","L1 mono, products",0.8680555555555556
+2024_GH,1,"S2 random mean, SD 1","L2 mono, differences",0.9861111111111112
+2024_GH,1,"S2 random mean, SD 1",PQK,0.8402777777777777
+2024_GH,1,"S2 random mean, SD 1",Product,1.0
+2024_GH,1,"S2 random mean, SD 1",Q1,0.9305555555555556
+2024_GH,1,"S2 random mean, SD 1",Q1 twin,0.8888888888888888
+2024_GH,1,"S2 random mean, SD 1",Q2,0.7083333333333334
+2024_GH,1,"S2 random mean, SD 1",Q2 inv,0.6180555555555556
+2024_GH,1,"S2 random mean, SD 1",Q2 twin,0.6875
+2024_GH,1,"S2 random mean, SD 1",traits,1.0
+2024_GH,1,S3 scale x1.8,"L1 mono, products",0.7847222222222222
+2024_GH,1,S3 scale x1.8,"L2 mono, differences",1.0
+2024_GH,1,S3 scale x1.8,PQK,0.798611111111111
+2024_GH,1,S3 scale x1.8,Product,0.9930555555555555
+2024_GH,1,S3 scale x1.8,Q1,0.986111111111111
+2024_GH,1,S3 scale x1.8,Q1 twin,1.0
+2024_GH,1,S3 scale x1.8,Q2,0.9513888888888888
+2024_GH,1,S3 scale x1.8,Q2 inv,0.9305555555555555
+2024_GH,1,S3 scale x1.8,Q2 twin,0.9444444444444444
+2024_GH,1,S3 scale x1.8,traits,0.9930555555555555
+2024_GH,1,S4 tilt -1..+1,"L1 mono, products",0.9722222222222223
+2024_GH,1,S4 tilt -1..+1,"L2 mono, differences",0.9791666666666666
+2024_GH,1,S4 tilt -1..+1,PQK,0.9444444444444444
+2024_GH,1,S4 tilt -1..+1,Product,0.9930555555555555
+2024_GH,1,S4 tilt -1..+1,Q1,0.9930555555555555
+2024_GH,1,S4 tilt -1..+1,Q1 twin,1.0
+2024_GH,1,S4 tilt -1..+1,Q2,0.9375
+2024_GH,1,S4 tilt -1..+1,Q2 inv,0.8888888888888888
+2024_GH,1,S4 tilt -1..+1,Q2 twin,0.8888888888888888
+2024_GH,1,S4 tilt -1..+1,traits,0.9930555555555555
+2024_GH,1,S5 rotation 60 deg,"L1 mono, products",0.9305555555555556
+2024_GH,1,S5 rotation 60 deg,"L2 mono, differences",0.8958333333333334
+2024_GH,1,S5 rotation 60 deg,PQK,0.8333333333333333
+2024_GH,1,S5 rotation 60 deg,Product,0.951388888888889
+2024_GH,1,S5 rotation 60 deg,Q1,0.9722222222222223
+2024_GH,1,S5 rotation 60 deg,Q1 twin,0.9930555555555555
+2024_GH,1,S5 rotation 60 deg,Q2,0.7083333333333333
+2024_GH,1,S5 rotation 60 deg,Q2 inv,0.6736111111111112
+2024_GH,1,S5 rotation 60 deg,Q2 twin,0.8333333333333333
+2024_GH,1,S5 rotation 60 deg,traits,0.9444444444444445
+2024_GH,1,none,"L1 mono, products",0.9861111111111112
+2024_GH,1,none,"L2 mono, differences",1.0
+2024_GH,1,none,PQK,0.9861111111111112
+2024_GH,1,none,Product,0.9930555555555555
+2024_GH,1,none,Q1,0.986111111111111
+2024_GH,1,none,Q1 twin,1.0
+2024_GH,1,none,Q2,1.0
+2024_GH,1,none,Q2 inv,1.0
+2024_GH,1,none,Q2 twin,0.9791666666666666
+2024_GH,1,none,traits,0.9930555555555555
+2024_GH,2,S1 common +2,"L1 mono, products",0.10416666666666666
+2024_GH,2,S1 common +2,"L2 mono, differences",0.9097222222222221
+2024_GH,2,S1 common +2,PQK,0.18055555555555555
+2024_GH,2,S1 common +2,Product,0.7361111111111112
+2024_GH,2,S1 common +2,Q1,0.8680555555555556
+2024_GH,2,S1 common +2,Q1 twin,1.0
+2024_GH,2,S1 common +2,Q2,0.9791666666666666
+2024_GH,2,S1 common +2,Q2 inv,0.9930555555555555
+2024_GH,2,S1 common +2,Q2 twin,0.9652777777777778
+2024_GH,2,S1 common +2,traits,1.0
+2024_GH,2,"S2 random mean, SD 1","L1 mono, products",0.8333333333333334
+2024_GH,2,"S2 random mean, SD 1","L2 mono, differences",0.9652777777777778
+2024_GH,2,"S2 random mean, SD 1",PQK,0.7291666666666667
+2024_GH,2,"S2 random mean, SD 1",Product,0.9583333333333334
+2024_GH,2,"S2 random mean, SD 1",Q1,0.951388888888889
+2024_GH,2,"S2 random mean, SD 1",Q1 twin,0.9444444444444444
+2024_GH,2,"S2 random mean, SD 1",Q2,0.75
+2024_GH,2,"S2 random mean, SD 1",Q2 inv,0.6111111111111112
+2024_GH,2,"S2 random mean, SD 1",Q2 twin,0.5694444444444444
+2024_GH,2,"S2 random mean, SD 1",traits,0.9791666666666666
+2024_GH,2,S3 scale x1.8,"L1 mono, products",0.7777777777777778
+2024_GH,2,S3 scale x1.8,"L2 mono, differences",1.0
+2024_GH,2,S3 scale x1.8,PQK,0.7916666666666666
+2024_GH,2,S3 scale x1.8,Product,0.9930555555555555
+2024_GH,2,S3 scale x1.8,Q1,0.9930555555555555
+2024_GH,2,S3 scale x1.8,Q1 twin,1.0
+2024_GH,2,S3 scale x1.8,Q2,0.9652777777777778
+2024_GH,2,S3 scale x1.8,Q2 inv,0.9236111111111112
+2024_GH,2,S3 scale x1.8,Q2 twin,0.9583333333333333
+2024_GH,2,S3 scale x1.8,traits,1.0
+2024_GH,2,S4 tilt -1..+1,"L1 mono, products",0.9444444444444444
+2024_GH,2,S4 tilt -1..+1,"L2 mono, differences",0.951388888888889
+2024_GH,2,S4 tilt -1..+1,PQK,0.9375
+2024_GH,2,S4 tilt -1..+1,Product,0.9930555555555555
+2024_GH,2,S4 tilt -1..+1,Q1,1.0
+2024_GH,2,S4 tilt -1..+1,Q1 twin,1.0
+2024_GH,2,S4 tilt -1..+1,Q2,0.9652777777777779
+2024_GH,2,S4 tilt -1..+1,Q2 inv,0.9583333333333334
+2024_GH,2,S4 tilt -1..+1,Q2 twin,0.9722222222222223
+2024_GH,2,S4 tilt -1..+1,traits,1.0
+2024_GH,2,S5 rotation 60 deg,"L1 mono, products",0.9444444444444444
+2024_GH,2,S5 rotation 60 deg,"L2 mono, differences",0.875
+2024_GH,2,S5 rotation 60 deg,PQK,0.9583333333333334
+2024_GH,2,S5 rotation 60 deg,Product,0.9513888888888888
+2024_GH,2,S5 rotation 60 deg,Q1,0.9652777777777778
+2024_GH,2,S5 rotation 60 deg,Q1 twin,0.986111111111111
+2024_GH,2,S5 rotation 60 deg,Q2,0.7569444444444444
+2024_GH,2,S5 rotation 60 deg,Q2 inv,0.6527777777777778
+2024_GH,2,S5 rotation 60 deg,Q2 twin,0.6041666666666667
+2024_GH,2,S5 rotation 60 deg,traits,0.9652777777777778
+2024_GH,2,none,"L1 mono, products",0.9583333333333334
+2024_GH,2,none,"L2 mono, differences",1.0
+2024_GH,2,none,PQK,0.9583333333333334
+2024_GH,2,none,Product,0.9930555555555555
+2024_GH,2,none,Q1,0.9930555555555555
+2024_GH,2,none,Q1 twin,1.0
+2024_GH,2,none,Q2,1.0
+2024_GH,2,none,Q2 inv,0.9930555555555555
+2024_GH,2,none,Q2 twin,0.986111111111111
+2024_GH,2,none,traits,0.9930555555555555
+2024_GH,3,S1 common +2,"L1 mono, products",0.08333333333333333
+2024_GH,3,S1 common +2,"L2 mono, differences",0.8124999999999999
+2024_GH,3,S1 common +2,PQK,0.07638888888888888
+2024_GH,3,S1 common +2,Product,0.7291666666666666
+2024_GH,3,S1 common +2,Q1,0.7916666666666665
+2024_GH,3,S1 common +2,Q1 twin,1.0
+2024_GH,3,S1 common +2,Q2,0.9583333333333333
+2024_GH,3,S1 common +2,Q2 inv,0.9583333333333334
+2024_GH,3,S1 common +2,Q2 twin,0.9513888888888888
+2024_GH,3,S1 common +2,traits,1.0
+2024_GH,3,"S2 random mean, SD 1","L1 mono, products",0.8124999999999999
+2024_GH,3,"S2 random mean, SD 1","L2 mono, differences",0.8888888888888888
+2024_GH,3,"S2 random mean, SD 1",PQK,0.7916666666666666
+2024_GH,3,"S2 random mean, SD 1",Product,0.9444444444444444
+2024_GH,3,"S2 random mean, SD 1",Q1,0.8472222222222222
+2024_GH,3,"S2 random mean, SD 1",Q1 twin,0.8333333333333333
+2024_GH,3,"S2 random mean, SD 1",Q2,0.7777777777777779
+2024_GH,3,"S2 random mean, SD 1",Q2 inv,0.6944444444444444
+2024_GH,3,"S2 random mean, SD 1",Q2 twin,0.7569444444444445
+2024_GH,3,"S2 random mean, SD 1",traits,0.9444444444444444
+2024_GH,3,S3 scale x1.8,"L1 mono, products",0.8333333333333334
+2024_GH,3,S3 scale x1.8,"L2 mono, differences",1.0
+2024_GH,3,S3 scale x1.8,PQK,0.7083333333333334
+2024_GH,3,S3 scale x1.8,Product,1.0
+2024_GH,3,S3 scale x1.8,Q1,1.0
+2024_GH,3,S3 scale x1.8,Q1 twin,1.0
+2024_GH,3,S3 scale x1.8,Q2,0.9305555555555556
+2024_GH,3,S3 scale x1.8,Q2 inv,0.8611111111111112
+2024_GH,3,S3 scale x1.8,Q2 twin,0.9375
+2024_GH,3,S3 scale x1.8,traits,1.0
+2024_GH,3,S4 tilt -1..+1,"L1 mono, products",0.9930555555555555
+2024_GH,3,S4 tilt -1..+1,"L2 mono, differences",0.8958333333333333
+2024_GH,3,S4 tilt -1..+1,PQK,0.9791666666666667
+2024_GH,3,S4 tilt -1..+1,Product,0.9930555555555555
+2024_GH,3,S4 tilt -1..+1,Q1,1.0
+2024_GH,3,S4 tilt -1..+1,Q1 twin,1.0
+2024_GH,3,S4 tilt -1..+1,Q2,0.9513888888888888
+2024_GH,3,S4 tilt -1..+1,Q2 inv,0.8888888888888888
+2024_GH,3,S4 tilt -1..+1,Q2 twin,0.9930555555555555
+2024_GH,3,S4 tilt -1..+1,traits,1.0
+2024_GH,3,S5 rotation 60 deg,"L1 mono, products",0.9305555555555556
+2024_GH,3,S5 rotation 60 deg,"L2 mono, differences",0.8819444444444444
+2024_GH,3,S5 rotation 60 deg,PQK,0.7777777777777778
+2024_GH,3,S5 rotation 60 deg,Product,0.9930555555555555
+2024_GH,3,S5 rotation 60 deg,Q1,0.7986111111111112
+2024_GH,3,S5 rotation 60 deg,Q1 twin,0.8541666666666666
+2024_GH,3,S5 rotation 60 deg,Q2,0.7291666666666666
+2024_GH,3,S5 rotation 60 deg,Q2 inv,0.6666666666666666
+2024_GH,3,S5 rotation 60 deg,Q2 twin,0.4513888888888889
+2024_GH,3,S5 rotation 60 deg,traits,1.0
+2024_GH,3,none,"L1 mono, products",0.9861111111111112
+2024_GH,3,none,"L2 mono, differences",1.0
+2024_GH,3,none,PQK,0.9861111111111112
+2024_GH,3,none,Product,0.9930555555555555
+2024_GH,3,none,Q1,0.9930555555555555
+2024_GH,3,none,Q1 twin,1.0
+2024_GH,3,none,Q2,0.9930555555555555
+2024_GH,3,none,Q2 inv,0.9583333333333334
+2024_GH,3,none,Q2 twin,0.9583333333333333
+2024_GH,3,none,traits,0.9930555555555555
+2024_GH,4,S1 common +2,"L1 mono, products",0.0763888888888889
+2024_GH,4,S1 common +2,"L2 mono, differences",0.923611111111111
+2024_GH,4,S1 common +2,PQK,0.08333333333333333
+2024_GH,4,S1 common +2,Product,0.7222222222222222
+2024_GH,4,S1 common +2,Q1,0.8611111111111112
+2024_GH,4,S1 common +2,Q1 twin,1.0
+2024_GH,4,S1 common +2,Q2,0.9444444444444444
+2024_GH,4,S1 common +2,Q2 inv,0.9375
+2024_GH,4,S1 common +2,Q2 twin,0.9236111111111112
+2024_GH,4,S1 common +2,traits,0.986111111111111
+2024_GH,4,"S2 random mean, SD 1","L1 mono, products",0.5694444444444444
+2024_GH,4,"S2 random mean, SD 1","L2 mono, differences",0.9722222222222223
+2024_GH,4,"S2 random mean, SD 1",PQK,0.625
+2024_GH,4,"S2 random mean, SD 1",Product,1.0
+2024_GH,4,"S2 random mean, SD 1",Q1,0.8055555555555556
+2024_GH,4,"S2 random mean, SD 1",Q1 twin,0.8958333333333333
+2024_GH,4,"S2 random mean, SD 1",Q2,0.5555555555555556
+2024_GH,4,"S2 random mean, SD 1",Q2 inv,0.4930555555555556
+2024_GH,4,"S2 random mean, SD 1",Q2 twin,0.5138888888888888
+2024_GH,4,"S2 random mean, SD 1",traits,1.0
+2024_GH,4,S3 scale x1.8,"L1 mono, products",0.8055555555555556
+2024_GH,4,S3 scale x1.8,"L2 mono, differences",1.0
+2024_GH,4,S3 scale x1.8,PQK,0.701388888888889
+2024_GH,4,S3 scale x1.8,Product,0.9930555555555555
+2024_GH,4,S3 scale x1.8,Q1,0.986111111111111
+2024_GH,4,S3 scale x1.8,Q1 twin,1.0
+2024_GH,4,S3 scale x1.8,Q2,0.9513888888888888
+2024_GH,4,S3 scale x1.8,Q2 inv,0.875
+2024_GH,4,S3 scale x1.8,Q2 twin,0.8472222222222221
+2024_GH,4,S3 scale x1.8,traits,0.9930555555555555
+2024_GH,4,S4 tilt -1..+1,"L1 mono, products",0.9583333333333334
+2024_GH,4,S4 tilt -1..+1,"L2 mono, differences",0.8958333333333334
+2024_GH,4,S4 tilt -1..+1,PQK,0.9513888888888888
+2024_GH,4,S4 tilt -1..+1,Product,0.986111111111111
+2024_GH,4,S4 tilt -1..+1,Q1,0.986111111111111
+2024_GH,4,S4 tilt -1..+1,Q1 twin,1.0
+2024_GH,4,S4 tilt -1..+1,Q2,0.9027777777777778
+2024_GH,4,S4 tilt -1..+1,Q2 inv,0.8680555555555556
+2024_GH,4,S4 tilt -1..+1,Q2 twin,0.7916666666666666
+2024_GH,4,S4 tilt -1..+1,traits,0.986111111111111
+2024_GH,4,S5 rotation 60 deg,"L1 mono, products",0.9375
+2024_GH,4,S5 rotation 60 deg,"L2 mono, differences",0.826388888888889
+2024_GH,4,S5 rotation 60 deg,PQK,0.9166666666666666
+2024_GH,4,S5 rotation 60 deg,Product,0.9930555555555555
+2024_GH,4,S5 rotation 60 deg,Q1,0.9930555555555555
+2024_GH,4,S5 rotation 60 deg,Q1 twin,0.8819444444444445
+2024_GH,4,S5 rotation 60 deg,Q2,0.5486111111111112
+2024_GH,4,S5 rotation 60 deg,Q2 inv,0.45138888888888884
+2024_GH,4,S5 rotation 60 deg,Q2 twin,0.5625
+2024_GH,4,S5 rotation 60 deg,traits,0.9930555555555555
+2024_GH,4,none,"L1 mono, products",0.9861111111111112
+2024_GH,4,none,"L2 mono, differences",1.0
+2024_GH,4,none,PQK,0.9861111111111112
+2024_GH,4,none,Product,0.986111111111111
+2024_GH,4,none,Q1,0.986111111111111
+2024_GH,4,none,Q1 twin,1.0
+2024_GH,4,none,Q2,0.986111111111111
+2024_GH,4,none,Q2 inv,0.9375
+2024_GH,4,none,Q2 twin,0.9513888888888888
+2024_GH,4,none,traits,0.9930555555555555
+2025_Field,0,S1 common +2,"L1 mono, products",0.52
+2025_Field,0,S1 common +2,"L2 mono, differences",0.8200000000000001
+2025_Field,0,S1 common +2,PQK,0.43
+2025_Field,0,S1 common +2,Product,0.6499999999999999
+2025_Field,0,S1 common +2,Q1,0.51
+2025_Field,0,S1 common +2,Q1 twin,0.7599999999999999
+2025_Field,0,S1 common +2,Q2,0.65
+2025_Field,0,S1 common +2,Q2 inv,0.6599999999999999
+2025_Field,0,S1 common +2,Q2 twin,0.45
+2025_Field,0,S1 common +2,traits,0.87
+2025_Field,0,"S2 random mean, SD 1","L1 mono, products",0.75
+2025_Field,0,"S2 random mean, SD 1","L2 mono, differences",0.9400000000000001
+2025_Field,0,"S2 random mean, SD 1",PQK,0.75
+2025_Field,0,"S2 random mean, SD 1",Product,0.8300000000000001
+2025_Field,0,"S2 random mean, SD 1",Q1,0.8300000000000002
+2025_Field,0,"S2 random mean, SD 1",Q1 twin,0.8300000000000001
+2025_Field,0,"S2 random mean, SD 1",Q2,0.91
+2025_Field,0,"S2 random mean, SD 1",Q2 inv,0.79
+2025_Field,0,"S2 random mean, SD 1",Q2 twin,0.81
+2025_Field,0,"S2 random mean, SD 1",traits,0.8800000000000001
+2025_Field,0,S3 scale x1.8,"L1 mono, products",0.33
+2025_Field,0,S3 scale x1.8,"L2 mono, differences",0.9400000000000001
+2025_Field,0,S3 scale x1.8,PQK,0.26
+2025_Field,0,S3 scale x1.8,Product,0.73
+2025_Field,0,S3 scale x1.8,Q1,0.77
+2025_Field,0,S3 scale x1.8,Q1 twin,0.8300000000000002
+2025_Field,0,S3 scale x1.8,Q2,0.67
+2025_Field,0,S3 scale x1.8,Q2 inv,0.55
+2025_Field,0,S3 scale x1.8,Q2 twin,0.6
+2025_Field,0,S3 scale x1.8,traits,0.9199999999999999
+2025_Field,0,S4 tilt -1..+1,"L1 mono, products",0.74
+2025_Field,0,S4 tilt -1..+1,"L2 mono, differences",0.87
+2025_Field,0,S4 tilt -1..+1,PQK,0.65
+2025_Field,0,S4 tilt -1..+1,Product,0.81
+2025_Field,0,S4 tilt -1..+1,Q1,0.8200000000000001
+2025_Field,0,S4 tilt -1..+1,Q1 twin,0.84
+2025_Field,0,S4 tilt -1..+1,Q2,0.58
+2025_Field,0,S4 tilt -1..+1,Q2 inv,0.48
+2025_Field,0,S4 tilt -1..+1,Q2 twin,0.5900000000000001
+2025_Field,0,S4 tilt -1..+1,traits,0.9299999999999999
+2025_Field,0,S5 rotation 60 deg,"L1 mono, products",0.63
+2025_Field,0,S5 rotation 60 deg,"L2 mono, differences",0.9
+2025_Field,0,S5 rotation 60 deg,PQK,0.5599999999999999
+2025_Field,0,S5 rotation 60 deg,Product,0.9
+2025_Field,0,S5 rotation 60 deg,Q1,0.68
+2025_Field,0,S5 rotation 60 deg,Q1 twin,0.59
+2025_Field,0,S5 rotation 60 deg,Q2,0.66
+2025_Field,0,S5 rotation 60 deg,Q2 inv,0.5
+2025_Field,0,S5 rotation 60 deg,Q2 twin,0.45999999999999996
+2025_Field,0,S5 rotation 60 deg,traits,0.89
+2025_Field,0,none,"L1 mono, products",0.6799999999999999
+2025_Field,0,none,"L2 mono, differences",0.91
+2025_Field,0,none,PQK,0.71
+2025_Field,0,none,Product,0.88
+2025_Field,0,none,Q1,0.8200000000000001
+2025_Field,0,none,Q1 twin,0.85
+2025_Field,0,none,Q2,0.78
+2025_Field,0,none,Q2 inv,0.6599999999999999
+2025_Field,0,none,Q2 twin,0.69
+2025_Field,0,none,traits,0.91
+2025_Field,1,S1 common +2,"L1 mono, products",0.41999999999999993
+2025_Field,1,S1 common +2,"L2 mono, differences",0.8200000000000001
+2025_Field,1,S1 common +2,PQK,0.47000000000000003
+2025_Field,1,S1 common +2,Product,0.66
+2025_Field,1,S1 common +2,Q1,0.63
+2025_Field,1,S1 common +2,Q1 twin,0.8400000000000001
+2025_Field,1,S1 common +2,Q2,0.6299999999999999
+2025_Field,1,S1 common +2,Q2 inv,0.62
+2025_Field,1,S1 common +2,Q2 twin,0.51
+2025_Field,1,S1 common +2,traits,0.88
+2025_Field,1,"S2 random mean, SD 1","L1 mono, products",0.78
+2025_Field,1,"S2 random mean, SD 1","L2 mono, differences",0.81
+2025_Field,1,"S2 random mean, SD 1",PQK,0.6599999999999999
+2025_Field,1,"S2 random mean, SD 1",Product,0.79
+2025_Field,1,"S2 random mean, SD 1",Q1,0.7899999999999999
+2025_Field,1,"S2 random mean, SD 1",Q1 twin,0.8
+2025_Field,1,"S2 random mean, SD 1",Q2,0.5800000000000001
+2025_Field,1,"S2 random mean, SD 1",Q2 inv,0.51
+2025_Field,1,"S2 random mean, SD 1",Q2 twin,0.49
+2025_Field,1,"S2 random mean, SD 1",traits,0.85
+2025_Field,1,S3 scale x1.8,"L1 mono, products",0.44
+2025_Field,1,S3 scale x1.8,"L2 mono, differences",0.93
+2025_Field,1,S3 scale x1.8,PQK,0.28
+2025_Field,1,S3 scale x1.8,Product,0.8200000000000001
+2025_Field,1,S3 scale x1.8,Q1,0.85
+2025_Field,1,S3 scale x1.8,Q1 twin,0.8599999999999999
+2025_Field,1,S3 scale x1.8,Q2,0.6400000000000001
+2025_Field,1,S3 scale x1.8,Q2 inv,0.54
+2025_Field,1,S3 scale x1.8,Q2 twin,0.55
+2025_Field,1,S3 scale x1.8,traits,0.9299999999999999
+2025_Field,1,S4 tilt -1..+1,"L1 mono, products",0.7500000000000001
+2025_Field,1,S4 tilt -1..+1,"L2 mono, differences",0.9099999999999999
+2025_Field,1,S4 tilt -1..+1,PQK,0.7000000000000001
+2025_Field,1,S4 tilt -1..+1,Product,0.8200000000000001
+2025_Field,1,S4 tilt -1..+1,Q1,0.8699999999999999
+2025_Field,1,S4 tilt -1..+1,Q1 twin,0.89
+2025_Field,1,S4 tilt -1..+1,Q2,0.64
+2025_Field,1,S4 tilt -1..+1,Q2 inv,0.56
+2025_Field,1,S4 tilt -1..+1,Q2 twin,0.6
+2025_Field,1,S4 tilt -1..+1,traits,0.91
+2025_Field,1,S5 rotation 60 deg,"L1 mono, products",0.54
+2025_Field,1,S5 rotation 60 deg,"L2 mono, differences",0.7000000000000001
+2025_Field,1,S5 rotation 60 deg,PQK,0.7
+2025_Field,1,S5 rotation 60 deg,Product,0.59
+2025_Field,1,S5 rotation 60 deg,Q1,0.58
+2025_Field,1,S5 rotation 60 deg,Q1 twin,0.81
+2025_Field,1,S5 rotation 60 deg,Q2,0.52
+2025_Field,1,S5 rotation 60 deg,Q2 inv,0.44999999999999996
+2025_Field,1,S5 rotation 60 deg,Q2 twin,0.62
+2025_Field,1,S5 rotation 60 deg,traits,0.8799999999999999
+2025_Field,1,none,"L1 mono, products",0.75
+2025_Field,1,none,"L2 mono, differences",0.9400000000000001
+2025_Field,1,none,PQK,0.77
+2025_Field,1,none,Product,0.9199999999999999
+2025_Field,1,none,Q1,0.9
+2025_Field,1,none,Q1 twin,0.91
+2025_Field,1,none,Q2,0.75
+2025_Field,1,none,Q2 inv,0.62
+2025_Field,1,none,Q2 twin,0.6900000000000001
+2025_Field,1,none,traits,0.9199999999999999
+2025_Field,2,S1 common +2,"L1 mono, products",0.41000000000000003
+2025_Field,2,S1 common +2,"L2 mono, differences",0.79
+2025_Field,2,S1 common +2,PQK,0.44
+2025_Field,2,S1 common +2,Product,0.5800000000000001
+2025_Field,2,S1 common +2,Q1,0.61
+2025_Field,2,S1 common +2,Q1 twin,0.71
+2025_Field,2,S1 common +2,Q2,0.55
+2025_Field,2,S1 common +2,Q2 inv,0.6
+2025_Field,2,S1 common +2,Q2 twin,0.53
+2025_Field,2,S1 common +2,traits,0.8200000000000001
+2025_Field,2,"S2 random mean, SD 1","L1 mono, products",0.48
+2025_Field,2,"S2 random mean, SD 1","L2 mono, differences",0.77
+2025_Field,2,"S2 random mean, SD 1",PQK,0.48000000000000004
+2025_Field,2,"S2 random mean, SD 1",Product,0.77
+2025_Field,2,"S2 random mean, SD 1",Q1,0.7
+2025_Field,2,"S2 random mean, SD 1",Q1 twin,0.74
+2025_Field,2,"S2 random mean, SD 1",Q2,0.47
+2025_Field,2,"S2 random mean, SD 1",Q2 inv,0.43000000000000005
+2025_Field,2,"S2 random mean, SD 1",Q2 twin,0.51
+2025_Field,2,"S2 random mean, SD 1",traits,0.81
+2025_Field,2,S3 scale x1.8,"L1 mono, products",0.61
+2025_Field,2,S3 scale x1.8,"L2 mono, differences",0.8799999999999999
+2025_Field,2,S3 scale x1.8,PQK,0.45000000000000007
+2025_Field,2,S3 scale x1.8,Product,0.81
+2025_Field,2,S3 scale x1.8,Q1,0.8600000000000001
+2025_Field,2,S3 scale x1.8,Q1 twin,0.79
+2025_Field,2,S3 scale x1.8,Q2,0.58
+2025_Field,2,S3 scale x1.8,Q2 inv,0.47
+2025_Field,2,S3 scale x1.8,Q2 twin,0.59
+2025_Field,2,S3 scale x1.8,traits,0.86
+2025_Field,2,S4 tilt -1..+1,"L1 mono, products",0.76
+2025_Field,2,S4 tilt -1..+1,"L2 mono, differences",0.9099999999999999
+2025_Field,2,S4 tilt -1..+1,PQK,0.64
+2025_Field,2,S4 tilt -1..+1,Product,0.8200000000000001
+2025_Field,2,S4 tilt -1..+1,Q1,0.8
+2025_Field,2,S4 tilt -1..+1,Q1 twin,0.8
+2025_Field,2,S4 tilt -1..+1,Q2,0.63
+2025_Field,2,S4 tilt -1..+1,Q2 inv,0.58
+2025_Field,2,S4 tilt -1..+1,Q2 twin,0.73
+2025_Field,2,S4 tilt -1..+1,traits,0.85
+2025_Field,2,S5 rotation 60 deg,"L1 mono, products",0.5800000000000001
+2025_Field,2,S5 rotation 60 deg,"L2 mono, differences",0.68
+2025_Field,2,S5 rotation 60 deg,PQK,0.67
+2025_Field,2,S5 rotation 60 deg,Product,0.63
+2025_Field,2,S5 rotation 60 deg,Q1,0.6799999999999999
+2025_Field,2,S5 rotation 60 deg,Q1 twin,0.53
+2025_Field,2,S5 rotation 60 deg,Q2,0.49
+2025_Field,2,S5 rotation 60 deg,Q2 inv,0.4
+2025_Field,2,S5 rotation 60 deg,Q2 twin,0.49
+2025_Field,2,S5 rotation 60 deg,traits,0.76
+2025_Field,2,none,"L1 mono, products",0.75
+2025_Field,2,none,"L2 mono, differences",0.91
+2025_Field,2,none,PQK,0.74
+2025_Field,2,none,Product,0.85
+2025_Field,2,none,Q1,0.87
+2025_Field,2,none,Q1 twin,0.82
+2025_Field,2,none,Q2,0.7100000000000001
+2025_Field,2,none,Q2 inv,0.6
+2025_Field,2,none,Q2 twin,0.68
+2025_Field,2,none,traits,0.86
+2025_Field,3,S1 common +2,"L1 mono, products",0.51
+2025_Field,3,S1 common +2,"L2 mono, differences",0.74
+2025_Field,3,S1 common +2,PQK,0.52
+2025_Field,3,S1 common +2,Product,0.5800000000000001
+2025_Field,3,S1 common +2,Q1,0.5599999999999999
+2025_Field,3,S1 common +2,Q1 twin,0.53
+2025_Field,3,S1 common +2,Q2,0.41
+2025_Field,3,S1 common +2,Q2 inv,0.47
+2025_Field,3,S1 common +2,Q2 twin,0.4
+2025_Field,3,S1 common +2,traits,0.8
+2025_Field,3,"S2 random mean, SD 1","L1 mono, products",0.28
+2025_Field,3,"S2 random mean, SD 1","L2 mono, differences",0.6900000000000001
+2025_Field,3,"S2 random mean, SD 1",PQK,0.26999999999999996
+2025_Field,3,"S2 random mean, SD 1",Product,0.64
+2025_Field,3,"S2 random mean, SD 1",Q1,0.59
+2025_Field,3,"S2 random mean, SD 1",Q1 twin,0.66
+2025_Field,3,"S2 random mean, SD 1",Q2,0.56
+2025_Field,3,"S2 random mean, SD 1",Q2 inv,0.53
+2025_Field,3,"S2 random mean, SD 1",Q2 twin,0.43000000000000005
+2025_Field,3,"S2 random mean, SD 1",traits,0.7100000000000001
+2025_Field,3,S3 scale x1.8,"L1 mono, products",0.42000000000000004
+2025_Field,3,S3 scale x1.8,"L2 mono, differences",0.72
+2025_Field,3,S3 scale x1.8,PQK,0.38
+2025_Field,3,S3 scale x1.8,Product,0.6699999999999999
+2025_Field,3,S3 scale x1.8,Q1,0.72
+2025_Field,3,S3 scale x1.8,Q1 twin,0.63
+2025_Field,3,S3 scale x1.8,Q2,0.51
+2025_Field,3,S3 scale x1.8,Q2 inv,0.42000000000000004
+2025_Field,3,S3 scale x1.8,Q2 twin,0.5
+2025_Field,3,S3 scale x1.8,traits,0.79
+2025_Field,3,S4 tilt -1..+1,"L1 mono, products",0.77
+2025_Field,3,S4 tilt -1..+1,"L2 mono, differences",0.81
+2025_Field,3,S4 tilt -1..+1,PQK,0.61
+2025_Field,3,S4 tilt -1..+1,Product,0.69
+2025_Field,3,S4 tilt -1..+1,Q1,0.76
+2025_Field,3,S4 tilt -1..+1,Q1 twin,0.6900000000000001
+2025_Field,3,S4 tilt -1..+1,Q2,0.52
+2025_Field,3,S4 tilt -1..+1,Q2 inv,0.44999999999999996
+2025_Field,3,S4 tilt -1..+1,Q2 twin,0.56
+2025_Field,3,S4 tilt -1..+1,traits,0.8300000000000001
+2025_Field,3,S5 rotation 60 deg,"L1 mono, products",0.65
+2025_Field,3,S5 rotation 60 deg,"L2 mono, differences",0.6799999999999999
+2025_Field,3,S5 rotation 60 deg,PQK,0.6
+2025_Field,3,S5 rotation 60 deg,Product,0.62
+2025_Field,3,S5 rotation 60 deg,Q1,0.4
+2025_Field,3,S5 rotation 60 deg,Q1 twin,0.65
+2025_Field,3,S5 rotation 60 deg,Q2,0.65
+2025_Field,3,S5 rotation 60 deg,Q2 inv,0.6499999999999999
+2025_Field,3,S5 rotation 60 deg,Q2 twin,0.65
+2025_Field,3,S5 rotation 60 deg,traits,0.53
+2025_Field,3,none,"L1 mono, products",0.72
+2025_Field,3,none,"L2 mono, differences",0.76
+2025_Field,3,none,PQK,0.67
+2025_Field,3,none,Product,0.72
+2025_Field,3,none,Q1,0.74
+2025_Field,3,none,Q1 twin,0.6599999999999999
+2025_Field,3,none,Q2,0.59
+2025_Field,3,none,Q2 inv,0.47
+2025_Field,3,none,Q2 twin,0.52
+2025_Field,3,none,traits,0.79
+2025_Field,4,S1 common +2,"L1 mono, products",0.48
+2025_Field,4,S1 common +2,"L2 mono, differences",0.76
+2025_Field,4,S1 common +2,PQK,0.47
+2025_Field,4,S1 common +2,Product,0.6599999999999999
+2025_Field,4,S1 common +2,Q1,0.5399999999999999
+2025_Field,4,S1 common +2,Q1 twin,0.7
+2025_Field,4,S1 common +2,Q2,0.6699999999999999
+2025_Field,4,S1 common +2,Q2 inv,0.6699999999999999
+2025_Field,4,S1 common +2,Q2 twin,0.63
+2025_Field,4,S1 common +2,traits,0.86
+2025_Field,4,"S2 random mean, SD 1","L1 mono, products",0.5
+2025_Field,4,"S2 random mean, SD 1","L2 mono, differences",0.72
+2025_Field,4,"S2 random mean, SD 1",PQK,0.35
+2025_Field,4,"S2 random mean, SD 1",Product,0.69
+2025_Field,4,"S2 random mean, SD 1",Q1,0.7000000000000001
+2025_Field,4,"S2 random mean, SD 1",Q1 twin,0.65
+2025_Field,4,"S2 random mean, SD 1",Q2,0.56
+2025_Field,4,"S2 random mean, SD 1",Q2 inv,0.49
+2025_Field,4,"S2 random mean, SD 1",Q2 twin,0.68
+2025_Field,4,"S2 random mean, SD 1",traits,0.75
+2025_Field,4,S3 scale x1.8,"L1 mono, products",0.5900000000000001
+2025_Field,4,S3 scale x1.8,"L2 mono, differences",0.91
+2025_Field,4,S3 scale x1.8,PQK,0.48
+2025_Field,4,S3 scale x1.8,Product,0.7100000000000001
+2025_Field,4,S3 scale x1.8,Q1,0.81
+2025_Field,4,S3 scale x1.8,Q1 twin,0.77
+2025_Field,4,S3 scale x1.8,Q2,0.7000000000000001
+2025_Field,4,S3 scale x1.8,Q2 inv,0.56
+2025_Field,4,S3 scale x1.8,Q2 twin,0.63
+2025_Field,4,S3 scale x1.8,traits,0.9
+2025_Field,4,S4 tilt -1..+1,"L1 mono, products",0.73
+2025_Field,4,S4 tilt -1..+1,"L2 mono, differences",0.88
+2025_Field,4,S4 tilt -1..+1,PQK,0.6499999999999999
+2025_Field,4,S4 tilt -1..+1,Product,0.8300000000000001
+2025_Field,4,S4 tilt -1..+1,Q1,0.8
+2025_Field,4,S4 tilt -1..+1,Q1 twin,0.76
+2025_Field,4,S4 tilt -1..+1,Q2,0.62
+2025_Field,4,S4 tilt -1..+1,Q2 inv,0.55
+2025_Field,4,S4 tilt -1..+1,Q2 twin,0.69
+2025_Field,4,S4 tilt -1..+1,traits,0.89
+2025_Field,4,S5 rotation 60 deg,"L1 mono, products",0.63
+2025_Field,4,S5 rotation 60 deg,"L2 mono, differences",0.5700000000000001
+2025_Field,4,S5 rotation 60 deg,PQK,0.49000000000000005
+2025_Field,4,S5 rotation 60 deg,Product,0.6699999999999999
+2025_Field,4,S5 rotation 60 deg,Q1,0.65
+2025_Field,4,S5 rotation 60 deg,Q1 twin,0.8
+2025_Field,4,S5 rotation 60 deg,Q2,0.6699999999999999
+2025_Field,4,S5 rotation 60 deg,Q2 inv,0.64
+2025_Field,4,S5 rotation 60 deg,Q2 twin,0.64
+2025_Field,4,S5 rotation 60 deg,traits,0.78
+2025_Field,4,none,"L1 mono, products",0.7
+2025_Field,4,none,"L2 mono, differences",0.9400000000000001
+2025_Field,4,none,PQK,0.67
+2025_Field,4,none,Product,0.87
+2025_Field,4,none,Q1,0.85
+2025_Field,4,none,Q1 twin,0.81
+2025_Field,4,none,Q2,0.75
+2025_Field,4,none,Q2 inv,0.6699999999999999
+2025_Field,4,none,Q2 twin,0.72
+2025_Field,4,none,traits,0.9
+2025_GH,0,S1 common +2,"L1 mono, products",0.36862003780718333
+2025_GH,0,S1 common +2,"L2 mono, differences",0.4120982986767486
+2025_GH,0,S1 common +2,PQK,0.34593572778827975
+2025_GH,0,S1 common +2,Product,0.3724007561436673
+2025_GH,0,S1 common +2,Q1,0.6408317580340264
+2025_GH,0,S1 common +2,Q1 twin,0.888468809073724
+2025_GH,0,S1 common +2,Q2,0.8412098298676749
+2025_GH,0,S1 common +2,Q2 inv,0.8374291115311909
+2025_GH,0,S1 common +2,Q2 twin,0.8733459357277883
+2025_GH,0,S1 common +2,traits,0.8393194706994329
+2025_GH,0,"S2 random mean, SD 1","L1 mono, products",0.7013232514177693
+2025_GH,0,"S2 random mean, SD 1","L2 mono, differences",0.6559546313799621
+2025_GH,0,"S2 random mean, SD 1",PQK,0.7485822306238185
+2025_GH,0,"S2 random mean, SD 1",Product,0.8638941398865784
+2025_GH,0,"S2 random mean, SD 1",Q1,0.7429111531190926
+2025_GH,0,"S2 random mean, SD 1",Q1 twin,0.7051039697542534
+2025_GH,0,"S2 random mean, SD 1",Q2,0.44612476370510395
+2025_GH,0,"S2 random mean, SD 1",Q2 inv,0.43100189035916825
+2025_GH,0,"S2 random mean, SD 1",Q2 twin,0.5935727788279773
+2025_GH,0,"S2 random mean, SD 1",traits,0.7277882797731569
+2025_GH,0,S3 scale x1.8,"L1 mono, products",0.7296786389413988
+2025_GH,0,S3 scale x1.8,"L2 mono, differences",0.7939508506616256
+2025_GH,0,S3 scale x1.8,PQK,0.6786389413988658
+2025_GH,0,S3 scale x1.8,Product,0.8374291115311909
+2025_GH,0,S3 scale x1.8,Q1,0.7996219281663516
+2025_GH,0,S3 scale x1.8,Q1 twin,0.8582230623818525
+2025_GH,0,S3 scale x1.8,Q2,0.7655954631379962
+2025_GH,0,S3 scale x1.8,Q2 inv,0.7580340264650284
+2025_GH,0,S3 scale x1.8,Q2 twin,0.835538752362949
+2025_GH,0,S3 scale x1.8,traits,0.8449905482041588
+2025_GH,0,S4 tilt -1..+1,"L1 mono, products",0.6805293005671077
+2025_GH,0,S4 tilt -1..+1,"L2 mono, differences",0.5897920604914935
+2025_GH,0,S4 tilt -1..+1,PQK,0.6370510396975426
+2025_GH,0,S4 tilt -1..+1,Product,0.8695652173913043
+2025_GH,0,S4 tilt -1..+1,Q1,0.6086956521739131
+2025_GH,0,S4 tilt -1..+1,Q1 twin,0.8166351606805293
+2025_GH,0,S4 tilt -1..+1,Q2,0.3270321361058601
+2025_GH,0,S4 tilt -1..+1,Q2 inv,0.32703213610586007
+2025_GH,0,S4 tilt -1..+1,Q2 twin,0.6578449905482041
+2025_GH,0,S4 tilt -1..+1,traits,0.8185255198487712
+2025_GH,0,S5 rotation 60 deg,"L1 mono, products",0.6805293005671078
+2025_GH,0,S5 rotation 60 deg,"L2 mono, differences",0.6389413988657844
+2025_GH,0,S5 rotation 60 deg,PQK,0.7051039697542533
+2025_GH,0,S5 rotation 60 deg,Product,0.6654064272211719
+2025_GH,0,S5 rotation 60 deg,Q1,0.6616257088846881
+2025_GH,0,S5 rotation 60 deg,Q1 twin,0.6049149338374291
+2025_GH,0,S5 rotation 60 deg,Q2,0.6219281663516067
+2025_GH,0,S5 rotation 60 deg,Q2 inv,0.6238185255198487
+2025_GH,0,S5 rotation 60 deg,Q2 twin,0.6502835538752362
+2025_GH,0,S5 rotation 60 deg,traits,0.5368620037807184
+2025_GH,0,none,"L1 mono, products",0.829867674858223
+2025_GH,0,none,"L2 mono, differences",0.8393194706994328
+2025_GH,0,none,PQK,0.8052930056710775
+2025_GH,0,none,Product,0.8998109640831758
+2025_GH,0,none,Q1,0.8109640831758034
+2025_GH,0,none,Q1 twin,0.8563327032136105
+2025_GH,0,none,Q2,0.8412098298676749
+2025_GH,0,none,Q2 inv,0.8374291115311909
+2025_GH,0,none,Q2 twin,0.8582230623818525
+2025_GH,0,none,traits,0.8431001890359169
+2025_GH,1,S1 common +2,"L1 mono, products",0.39886578449905485
+2025_GH,1,S1 common +2,"L2 mono, differences",0.45935727788279773
+2025_GH,1,S1 common +2,PQK,0.3610586011342155
+2025_GH,1,S1 common +2,Product,0.3686200378071834
+2025_GH,1,S1 common +2,Q1,0.5860113421550095
+2025_GH,1,S1 common +2,Q1 twin,0.829867674858223
+2025_GH,1,S1 common +2,Q2,0.8166351606805293
+2025_GH,1,S1 common +2,Q2 inv,0.831758034026465
+2025_GH,1,S1 common +2,Q2 twin,0.8468809073724008
+2025_GH,1,S1 common +2,traits,0.7372400756143667
+2025_GH,1,"S2 random mean, SD 1","L1 mono, products",0.5841209829867675
+2025_GH,1,"S2 random mean, SD 1","L2 mono, differences",0.5765595463137996
+2025_GH,1,"S2 random mean, SD 1",PQK,0.5822306238185255
+2025_GH,1,"S2 random mean, SD 1",Product,0.7126654064272211
+2025_GH,1,"S2 random mean, SD 1",Q1,0.6408317580340266
+2025_GH,1,"S2 random mean, SD 1",Q1 twin,0.6994328922495274
+2025_GH,1,"S2 random mean, SD 1",Q2,0.34782608695652173
+2025_GH,1,"S2 random mean, SD 1",Q2 inv,0.3383742911153119
+2025_GH,1,"S2 random mean, SD 1",Q2 twin,0.500945179584121
+2025_GH,1,"S2 random mean, SD 1",traits,0.7372400756143668
+2025_GH,1,S3 scale x1.8,"L1 mono, products",0.7485822306238186
+2025_GH,1,S3 scale x1.8,"L2 mono, differences",0.8052930056710775
+2025_GH,1,S3 scale x1.8,PQK,0.6862003780718335
+2025_GH,1,S3 scale x1.8,Product,0.8241965973534972
+2025_GH,1,S3 scale x1.8,Q1,0.720226843100189
+2025_GH,1,S3 scale x1.8,Q1 twin,0.8601134215500945
+2025_GH,1,S3 scale x1.8,Q2,0.6597353497164461
+2025_GH,1,S3 scale x1.8,Q2 inv,0.667296786389414
+2025_GH,1,S3 scale x1.8,Q2 twin,0.8223062381852553
+2025_GH,1,S3 scale x1.8,traits,0.8090737240075614
+2025_GH,1,S4 tilt -1..+1,"L1 mono, products",0.7977315689981096
+2025_GH,1,S4 tilt -1..+1,"L2 mono, differences",0.5349716446124764
+2025_GH,1,S4 tilt -1..+1,PQK,0.6824196597353497
+2025_GH,1,S4 tilt -1..+1,Product,0.8374291115311909
+2025_GH,1,S4 tilt -1..+1,Q1,0.5198487712665406
+2025_GH,1,S4 tilt -1..+1,Q1 twin,0.7882797731568998
+2025_GH,1,S4 tilt -1..+1,Q2,0.3667296786389414
+2025_GH,1,S4 tilt -1..+1,Q2 inv,0.33081285444234404
+2025_GH,1,S4 tilt -1..+1,Q2 twin,0.6011342155009453
+2025_GH,1,S4 tilt -1..+1,traits,0.7580340264650284
+2025_GH,1,S5 rotation 60 deg,"L1 mono, products",0.6975425330812854
+2025_GH,1,S5 rotation 60 deg,"L2 mono, differences",0.6332703213610585
+2025_GH,1,S5 rotation 60 deg,PQK,0.7051039697542533
+2025_GH,1,S5 rotation 60 deg,Product,0.7013232514177694
+2025_GH,1,S5 rotation 60 deg,Q1,0.5708884688090737
+2025_GH,1,S5 rotation 60 deg,Q1 twin,0.5671077504725898
+2025_GH,1,S5 rotation 60 deg,Q2,0.5482041587901701
+2025_GH,1,S5 rotation 60 deg,Q2 inv,0.5274102079395084
+2025_GH,1,S5 rotation 60 deg,Q2 twin,0.7164461247637051
+2025_GH,1,S5 rotation 60 deg,traits,0.4801512287334594
+2025_GH,1,none,"L1 mono, products",0.8525519848771267
+2025_GH,1,none,"L2 mono, differences",0.8525519848771267
+2025_GH,1,none,PQK,0.827977315689981
+2025_GH,1,none,Product,0.888468809073724
+2025_GH,1,none,Q1,0.776937618147448
+2025_GH,1,none,Q1 twin,0.8582230623818525
+2025_GH,1,none,Q2,0.8166351606805293
+2025_GH,1,none,Q2 inv,0.831758034026465
+2025_GH,1,none,Q2 twin,0.8468809073724007
+2025_GH,1,none,traits,0.8147448015122873
+2025_GH,2,S1 common +2,"L1 mono, products",0.3516068052930057
+2025_GH,2,S1 common +2,"L2 mono, differences",0.44045368620037806
+2025_GH,2,S1 common +2,PQK,0.33081285444234404
+2025_GH,2,S1 common +2,Product,0.3610586011342155
+2025_GH,2,S1 common +2,Q1,0.6200378071833648
+2025_GH,2,S1 common +2,Q1 twin,0.9073724007561437
+2025_GH,2,S1 common +2,Q2,0.8733459357277883
+2025_GH,2,S1 common +2,Q2 inv,0.8922495274102079
+2025_GH,2,S1 common +2,Q2 twin,0.8960302457466919
+2025_GH,2,S1 common +2,traits,0.8260869565217391
+2025_GH,2,"S2 random mean, SD 1","L1 mono, products",0.6408317580340264
+2025_GH,2,"S2 random mean, SD 1","L2 mono, differences",0.6408317580340264
+2025_GH,2,"S2 random mean, SD 1",PQK,0.5973534971644612
+2025_GH,2,"S2 random mean, SD 1",Product,0.8185255198487712
+2025_GH,2,"S2 random mean, SD 1",Q1,0.6086956521739131
+2025_GH,2,"S2 random mean, SD 1",Q1 twin,0.6238185255198487
+2025_GH,2,"S2 random mean, SD 1",Q2,0.5879017013232514
+2025_GH,2,"S2 random mean, SD 1",Q2 inv,0.5916824196597353
+2025_GH,2,"S2 random mean, SD 1",Q2 twin,0.5633270321361059
+2025_GH,2,"S2 random mean, SD 1",traits,0.8128544423440454
+2025_GH,2,S3 scale x1.8,"L1 mono, products",0.7164461247637051
+2025_GH,2,S3 scale x1.8,"L2 mono, differences",0.8015122873345937
+2025_GH,2,S3 scale x1.8,PQK,0.7051039697542533
+2025_GH,2,S3 scale x1.8,Product,0.8525519848771267
+2025_GH,2,S3 scale x1.8,Q1,0.7618147448015122
+2025_GH,2,S3 scale x1.8,Q1 twin,0.8865784499054821
+2025_GH,2,S3 scale x1.8,Q2,0.7069943289224953
+2025_GH,2,S3 scale x1.8,Q2 inv,0.724007561436673
+2025_GH,2,S3 scale x1.8,Q2 twin,0.8374291115311909
+2025_GH,2,S3 scale x1.8,traits,0.8620037807183365
+2025_GH,2,S4 tilt -1..+1,"L1 mono, products",0.6880907372400756
+2025_GH,2,S4 tilt -1..+1,"L2 mono, differences",0.5803402646502835
+2025_GH,2,S4 tilt -1..+1,PQK,0.6143667296786389
+2025_GH,2,S4 tilt -1..+1,Product,0.8544423440453687
+2025_GH,2,S4 tilt -1..+1,Q1,0.6767485822306237
+2025_GH,2,S4 tilt -1..+1,Q1 twin,0.8601134215500944
+2025_GH,2,S4 tilt -1..+1,Q2,0.4045368620037808
+2025_GH,2,S4 tilt -1..+1,Q2 inv,0.4120982986767485
+2025_GH,2,S4 tilt -1..+1,Q2 twin,0.7334593572778828
+2025_GH,2,S4 tilt -1..+1,traits,0.8733459357277882
+2025_GH,2,S5 rotation 60 deg,"L1 mono, products",0.8809073724007562
+2025_GH,2,S5 rotation 60 deg,"L2 mono, differences",0.7655954631379962
+2025_GH,2,S5 rotation 60 deg,PQK,0.8752362948960303
+2025_GH,2,S5 rotation 60 deg,Product,0.8771266540642721
+2025_GH,2,S5 rotation 60 deg,Q1,0.6710775047258979
+2025_GH,2,S5 rotation 60 deg,Q1 twin,0.7013232514177694
+2025_GH,2,S5 rotation 60 deg,Q2,0.6805293005671077
+2025_GH,2,S5 rotation 60 deg,Q2 inv,0.6880907372400754
+2025_GH,2,S5 rotation 60 deg,Q2 twin,0.6918714555765595
+2025_GH,2,S5 rotation 60 deg,traits,0.7107750472589792
+2025_GH,2,none,"L1 mono, products",0.8468809073724007
+2025_GH,2,none,"L2 mono, differences",0.8582230623818524
+2025_GH,2,none,PQK,0.8109640831758034
+2025_GH,2,none,Product,0.8979206049149339
+2025_GH,2,none,Q1,0.8223062381852552
+2025_GH,2,none,Q1 twin,0.890359168241966
+2025_GH,2,none,Q2,0.8620037807183365
+2025_GH,2,none,Q2 inv,0.8922495274102079
+2025_GH,2,none,Q2 twin,0.8865784499054821
+2025_GH,2,none,traits,0.8638941398865785
+2025_GH,3,S1 common +2,"L1 mono, products",0.3705103969754253
+2025_GH,3,S1 common +2,"L2 mono, differences",0.3988657844990548
+2025_GH,3,S1 common +2,PQK,0.34782608695652173
+2025_GH,3,S1 common +2,Product,0.33648393194706994
+2025_GH,3,S1 common +2,Q1,0.5916824196597353
+2025_GH,3,S1 common +2,Q1 twin,0.9149338374291115
+2025_GH,3,S1 common +2,Q2,0.8525519848771267
+2025_GH,3,S1 common +2,Q2 inv,0.8431001890359169
+2025_GH,3,S1 common +2,Q2 twin,0.8827977315689981
+2025_GH,3,S1 common +2,traits,0.8260869565217391
+2025_GH,3,"S2 random mean, SD 1","L1 mono, products",0.6880907372400756
+2025_GH,3,"S2 random mean, SD 1","L2 mono, differences",0.8052930056710774
+2025_GH,3,"S2 random mean, SD 1",PQK,0.6465028355387523
+2025_GH,3,"S2 random mean, SD 1",Product,0.8809073724007561
+2025_GH,3,"S2 random mean, SD 1",Q1,0.6257088846880907
+2025_GH,3,"S2 random mean, SD 1",Q1 twin,0.6313799621928167
+2025_GH,3,"S2 random mean, SD 1",Q2,0.603024574669187
+2025_GH,3,"S2 random mean, SD 1",Q2 inv,0.5822306238185254
+2025_GH,3,"S2 random mean, SD 1",Q2 twin,0.6011342155009451
+2025_GH,3,"S2 random mean, SD 1",traits,0.7485822306238186
+2025_GH,3,S3 scale x1.8,"L1 mono, products",0.7693761814744803
+2025_GH,3,S3 scale x1.8,"L2 mono, differences",0.8109640831758033
+2025_GH,3,S3 scale x1.8,PQK,0.7580340264650284
+2025_GH,3,S3 scale x1.8,Product,0.8676748582230623
+2025_GH,3,S3 scale x1.8,Q1,0.8015122873345936
+2025_GH,3,S3 scale x1.8,Q1 twin,0.8903591682419659
+2025_GH,3,S3 scale x1.8,Q2,0.6937618147448015
+2025_GH,3,S3 scale x1.8,Q2 inv,0.6918714555765596
+2025_GH,3,S3 scale x1.8,Q2 twin,0.8185255198487712
+2025_GH,3,S3 scale x1.8,traits,0.8714555765595463
+2025_GH,3,S4 tilt -1..+1,"L1 mono, products",0.722117202268431
+2025_GH,3,S4 tilt -1..+1,"L2 mono, differences",0.5368620037807184
+2025_GH,3,S4 tilt -1..+1,PQK,0.6994328922495274
+2025_GH,3,S4 tilt -1..+1,Product,0.8809073724007562
+2025_GH,3,S4 tilt -1..+1,Q1,0.5293005671077505
+2025_GH,3,S4 tilt -1..+1,Q1 twin,0.8449905482041588
+2025_GH,3,S4 tilt -1..+1,Q2,0.34782608695652173
+2025_GH,3,S4 tilt -1..+1,Q2 inv,0.338374291115312
+2025_GH,3,S4 tilt -1..+1,Q2 twin,0.7164461247637051
+2025_GH,3,S4 tilt -1..+1,traits,0.8733459357277883
+2025_GH,3,S5 rotation 60 deg,"L1 mono, products",0.6918714555765595
+2025_GH,3,S5 rotation 60 deg,"L2 mono, differences",0.7882797731568998
+2025_GH,3,S5 rotation 60 deg,PQK,0.6257088846880907
+2025_GH,3,S5 rotation 60 deg,Product,0.7448015122873346
+2025_GH,3,S5 rotation 60 deg,Q1,0.6313799621928167
+2025_GH,3,S5 rotation 60 deg,Q1 twin,0.3931947069943289
+2025_GH,3,S5 rotation 60 deg,Q2,0.551984877126654
+2025_GH,3,S5 rotation 60 deg,Q2 inv,0.5330812854442344
+2025_GH,3,S5 rotation 60 deg,Q2 twin,0.5784499054820416
+2025_GH,3,S5 rotation 60 deg,traits,0.6975425330812853
+2025_GH,3,none,"L1 mono, products",0.8733459357277883
+2025_GH,3,none,"L2 mono, differences",0.8638941398865784
+2025_GH,3,none,PQK,0.831758034026465
+2025_GH,3,none,Product,0.8998109640831757
+2025_GH,3,none,Q1,0.829867674858223
+2025_GH,3,none,Q1 twin,0.8979206049149339
+2025_GH,3,none,Q2,0.8317580340264651
+2025_GH,3,none,Q2 inv,0.8431001890359169
+2025_GH,3,none,Q2 twin,0.8733459357277883
+2025_GH,3,none,traits,0.8695652173913043
+2025_GH,4,S1 common +2,"L1 mono, products",0.3648393194706994
+2025_GH,4,S1 common +2,"L2 mono, differences",0.4385633270321361
+2025_GH,4,S1 common +2,PQK,0.3421550094517958
+2025_GH,4,S1 common +2,Product,0.4064272211720227
+2025_GH,4,S1 common +2,Q1,0.5160680529300568
+2025_GH,4,S1 common +2,Q1 twin,0.8827977315689981
+2025_GH,4,S1 common +2,Q2,0.8752362948960303
+2025_GH,4,S1 common +2,Q2 inv,0.8771266540642723
+2025_GH,4,S1 common +2,Q2 twin,0.8960302457466919
+2025_GH,4,S1 common +2,traits,0.8506616257088847
+2025_GH,4,"S2 random mean, SD 1","L1 mono, products",0.6068052930056711
+2025_GH,4,"S2 random mean, SD 1","L2 mono, differences",0.7466918714555766
+2025_GH,4,"S2 random mean, SD 1",PQK,0.6540642722117201
+2025_GH,4,"S2 random mean, SD 1",Product,0.7844990548204158
+2025_GH,4,"S2 random mean, SD 1",Q1,0.7013232514177694
+2025_GH,4,"S2 random mean, SD 1",Q1 twin,0.6540642722117201
+2025_GH,4,"S2 random mean, SD 1",Q2,0.6238185255198487
+2025_GH,4,"S2 random mean, SD 1",Q2 inv,0.6200378071833648
+2025_GH,4,"S2 random mean, SD 1",Q2 twin,0.5746691871455576
+2025_GH,4,"S2 random mean, SD 1",traits,0.8204158790170132
+2025_GH,4,S3 scale x1.8,"L1 mono, products",0.7599243856332704
+2025_GH,4,S3 scale x1.8,"L2 mono, differences",0.8601134215500945
+2025_GH,4,S3 scale x1.8,PQK,0.7107750472589792
+2025_GH,4,S3 scale x1.8,Product,0.8431001890359167
+2025_GH,4,S3 scale x1.8,Q1,0.7542533081285444
+2025_GH,4,S3 scale x1.8,Q1 twin,0.8846880907372401
+2025_GH,4,S3 scale x1.8,Q2,0.7391304347826086
+2025_GH,4,S3 scale x1.8,Q2 inv,0.7410207939508506
+2025_GH,4,S3 scale x1.8,Q2 twin,0.8865784499054821
+2025_GH,4,S3 scale x1.8,traits,0.890359168241966
+2025_GH,4,S4 tilt -1..+1,"L1 mono, products",0.7032136105860113
+2025_GH,4,S4 tilt -1..+1,"L2 mono, differences",0.5841209829867675
+2025_GH,4,S4 tilt -1..+1,PQK,0.6238185255198488
+2025_GH,4,S4 tilt -1..+1,Product,0.8620037807183365
+2025_GH,4,S4 tilt -1..+1,Q1,0.5387523629489603
+2025_GH,4,S4 tilt -1..+1,Q1 twin,0.8147448015122873
+2025_GH,4,S4 tilt -1..+1,Q2,0.4820415879017013
+2025_GH,4,S4 tilt -1..+1,Q2 inv,0.4517958412098299
+2025_GH,4,S4 tilt -1..+1,Q2 twin,0.7088846880907371
+2025_GH,4,S4 tilt -1..+1,traits,0.8676748582230623
+2025_GH,4,S5 rotation 60 deg,"L1 mono, products",0.7126654064272212
+2025_GH,4,S5 rotation 60 deg,"L2 mono, differences",0.6975425330812854
+2025_GH,4,S5 rotation 60 deg,PQK,0.7561436672967864
+2025_GH,4,S5 rotation 60 deg,Product,0.7523629489603025
+2025_GH,4,S5 rotation 60 deg,Q1,0.7069943289224953
+2025_GH,4,S5 rotation 60 deg,Q1 twin,0.6294896030245747
+2025_GH,4,S5 rotation 60 deg,Q2,0.6162570888468809
+2025_GH,4,S5 rotation 60 deg,Q2 inv,0.6068052930056711
+2025_GH,4,S5 rotation 60 deg,Q2 twin,0.6030245746691871
+2025_GH,4,S5 rotation 60 deg,traits,0.5803402646502835
+2025_GH,4,none,"L1 mono, products",0.8601134215500945
+2025_GH,4,none,"L2 mono, differences",0.8903591682419659
+2025_GH,4,none,PQK,0.831758034026465
+2025_GH,4,none,Product,0.8998109640831756
+2025_GH,4,none,Q1,0.7977315689981096
+2025_GH,4,none,Q1 twin,0.8865784499054821
+2025_GH,4,none,Q2,0.8695652173913043
+2025_GH,4,none,Q2 inv,0.8771266540642723
+2025_GH,4,none,Q2 twin,0.8979206049149339
+2025_GH,4,none,traits,0.8846880907372401

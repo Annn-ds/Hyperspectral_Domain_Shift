@@ -1,0 +1,721 @@
+part,variant,model,auc,task,kind
+spectrum,as published,logistic regression,0.6049149338374291,2024_GH->2025_GH,year
+spectrum,splice corrected,logistic regression,0.6049149338374291,2024_GH->2025_GH,year
+spectrum,splice + smoothing,logistic regression,0.6049149338374291,2024_GH->2025_GH,year
+spectrum,splice + absorbance log(1/R),logistic regression,0.5860113421550095,2024_GH->2025_GH,year
+spectrum,splice + vector norm,logistic regression,0.5406427221172023,2024_GH->2025_GH,year
+spectrum,splice + SNV,logistic regression,0.5973534971644612,2024_GH->2025_GH,year
+spectrum,splice + EMSC,logistic regression,0.5217391304347826,2024_GH->2025_GH,year
+spectrum,splice + first derivative,logistic regression,0.497164461247637,2024_GH->2025_GH,year
+spectrum,splice + smoothed derivative,logistic regression,0.5179584120982986,2024_GH->2025_GH,year
+scaler,none (centred),raw + LR,0.8090737240075614,2024_GH->2025_GH,year
+scaler,none (centred),PROSPECT + LR,0.6162570888468809,2024_GH->2025_GH,year
+scaler,none (centred),Q1,0.4820415879017014,2024_GH->2025_GH,year
+scaler,none (centred),PQK,0.5841209829867675,2024_GH->2025_GH,year
+scaler,none (centred),Q4b,0.7353497164461247,2024_GH->2025_GH,year
+scaler,none (centred),Q4b no coupling,0.720226843100189,2024_GH->2025_GH,year
+scaler,one global SD,raw + LR,0.7844990548204158,2024_GH->2025_GH,year
+scaler,one global SD,PROSPECT + LR,0.6408317580340265,2024_GH->2025_GH,year
+scaler,one global SD,Q1,0.500945179584121,2024_GH->2025_GH,year
+scaler,one global SD,PQK,0.5992438563327032,2024_GH->2025_GH,year
+scaler,one global SD,Q4b,0.7334593572778828,2024_GH->2025_GH,year
+scaler,one global SD,Q4b no coupling,0.720226843100189,2024_GH->2025_GH,year
+scaler,z-score,raw + LR,0.6049149338374291,2024_GH->2025_GH,year
+scaler,z-score,PROSPECT + LR,0.5935727788279773,2024_GH->2025_GH,year
+scaler,z-score,Q1,0.5160680529300568,2024_GH->2025_GH,year
+scaler,z-score,PQK,0.5103969754253308,2024_GH->2025_GH,year
+scaler,z-score,Q4b,0.7334593572778828,2024_GH->2025_GH,year
+scaler,z-score,Q4b no coupling,0.7051039697542534,2024_GH->2025_GH,year
+scaler,"z-score, clip 3",raw + LR,0.6049149338374291,2024_GH->2025_GH,year
+scaler,"z-score, clip 3",PROSPECT + LR,0.5860113421550095,2024_GH->2025_GH,year
+scaler,"z-score, clip 3",Q1,0.5141776937618148,2024_GH->2025_GH,year
+scaler,"z-score, clip 3",PQK,0.5141776937618148,2024_GH->2025_GH,year
+scaler,"z-score, clip 3",Q4b,0.7334593572778828,2024_GH->2025_GH,year
+scaler,"z-score, clip 3",Q4b no coupling,0.7032136105860114,2024_GH->2025_GH,year
+scaler,"robust (median, IQR), clip 3",raw + LR,0.5633270321361059,2024_GH->2025_GH,year
+scaler,"robust (median, IQR), clip 3",PROSPECT + LR,0.6294896030245748,2024_GH->2025_GH,year
+scaler,"robust (median, IQR), clip 3",Q1,0.5255198487712665,2024_GH->2025_GH,year
+scaler,"robust (median, IQR), clip 3",PQK,0.5103969754253308,2024_GH->2025_GH,year
+scaler,"robust (median, IQR), clip 3",Q4b,0.6521739130434783,2024_GH->2025_GH,year
+scaler,"robust (median, IQR), clip 3",Q4b no coupling,0.6521739130434783,2024_GH->2025_GH,year
+scaler,min-max,raw + LR,0.6578449905482041,2024_GH->2025_GH,year
+scaler,min-max,PROSPECT + LR,0.5916824196597354,2024_GH->2025_GH,year
+scaler,min-max,Q1,0.6427221172022685,2024_GH->2025_GH,year
+scaler,min-max,PQK,0.48960302457466925,2024_GH->2025_GH,year
+scaler,min-max,Q4b,0.6862003780718335,2024_GH->2025_GH,year
+scaler,min-max,Q4b no coupling,0.6540642722117203,2024_GH->2025_GH,year
+spectrum,as published,logistic regression,0.7152777777777777,2025_GH->2024_GH,year
+spectrum,splice corrected,logistic regression,0.7152777777777777,2025_GH->2024_GH,year
+spectrum,splice + smoothing,logistic regression,0.7152777777777777,2025_GH->2024_GH,year
+spectrum,splice + absorbance log(1/R),logistic regression,0.7152777777777777,2025_GH->2024_GH,year
+spectrum,splice + vector norm,logistic regression,0.5972222222222223,2025_GH->2024_GH,year
+spectrum,splice + SNV,logistic regression,0.6041666666666667,2025_GH->2024_GH,year
+spectrum,splice + EMSC,logistic regression,0.5555555555555556,2025_GH->2024_GH,year
+spectrum,splice + first derivative,logistic regression,0.3680555555555556,2025_GH->2024_GH,year
+spectrum,splice + smoothed derivative,logistic regression,0.2847222222222222,2025_GH->2024_GH,year
+scaler,none (centred),raw + LR,0.7638888888888888,2025_GH->2024_GH,year
+scaler,none (centred),PROSPECT + LR,0.9444444444444445,2025_GH->2024_GH,year
+scaler,none (centred),Q1,0.8402777777777778,2025_GH->2024_GH,year
+scaler,none (centred),PQK,0.6111111111111112,2025_GH->2024_GH,year
+scaler,none (centred),Q4b,0.826388888888889,2025_GH->2024_GH,year
+scaler,none (centred),Q4b no coupling,0.8125,2025_GH->2024_GH,year
+scaler,one global SD,raw + LR,0.75,2025_GH->2024_GH,year
+scaler,one global SD,PROSPECT + LR,0.986111111111111,2025_GH->2024_GH,year
+scaler,one global SD,Q1,0.6944444444444445,2025_GH->2024_GH,year
+scaler,one global SD,PQK,0.5069444444444444,2025_GH->2024_GH,year
+scaler,one global SD,Q4b,0.826388888888889,2025_GH->2024_GH,year
+scaler,one global SD,Q4b no coupling,0.8125,2025_GH->2024_GH,year
+scaler,z-score,raw + LR,0.7152777777777777,2025_GH->2024_GH,year
+scaler,z-score,PROSPECT + LR,0.8333333333333334,2025_GH->2024_GH,year
+scaler,z-score,Q1,0.986111111111111,2025_GH->2024_GH,year
+scaler,z-score,PQK,0.19444444444444442,2025_GH->2024_GH,year
+scaler,z-score,Q4b,0.8194444444444444,2025_GH->2024_GH,year
+scaler,z-score,Q4b no coupling,0.7708333333333333,2025_GH->2024_GH,year
+scaler,"z-score, clip 3",raw + LR,0.7152777777777777,2025_GH->2024_GH,year
+scaler,"z-score, clip 3",PROSPECT + LR,0.8541666666666666,2025_GH->2024_GH,year
+scaler,"z-score, clip 3",Q1,0.986111111111111,2025_GH->2024_GH,year
+scaler,"z-score, clip 3",PQK,0.19444444444444442,2025_GH->2024_GH,year
+scaler,"z-score, clip 3",Q4b,0.7916666666666665,2025_GH->2024_GH,year
+scaler,"z-score, clip 3",Q4b no coupling,0.7638888888888888,2025_GH->2024_GH,year
+scaler,"robust (median, IQR), clip 3",raw + LR,0.7222222222222222,2025_GH->2024_GH,year
+scaler,"robust (median, IQR), clip 3",PROSPECT + LR,0.8194444444444445,2025_GH->2024_GH,year
+scaler,"robust (median, IQR), clip 3",Q1,0.8541666666666667,2025_GH->2024_GH,year
+scaler,"robust (median, IQR), clip 3",PQK,0.19444444444444445,2025_GH->2024_GH,year
+scaler,"robust (median, IQR), clip 3",Q4b,0.8402777777777778,2025_GH->2024_GH,year
+scaler,"robust (median, IQR), clip 3",Q4b no coupling,0.8194444444444443,2025_GH->2024_GH,year
+scaler,min-max,raw + LR,0.7083333333333333,2025_GH->2024_GH,year
+scaler,min-max,PROSPECT + LR,0.9166666666666667,2025_GH->2024_GH,year
+scaler,min-max,Q1,0.875,2025_GH->2024_GH,year
+scaler,min-max,PQK,0.6041666666666667,2025_GH->2024_GH,year
+scaler,min-max,Q4b,0.8333333333333334,2025_GH->2024_GH,year
+scaler,min-max,Q4b no coupling,0.8194444444444444,2025_GH->2024_GH,year
+spectrum,as published,logistic regression,0.8200000000000001,2024_Field->2025_Field,year
+spectrum,splice corrected,logistic regression,0.8200000000000001,2024_Field->2025_Field,year
+spectrum,splice + smoothing,logistic regression,0.8200000000000001,2024_Field->2025_Field,year
+spectrum,splice + absorbance log(1/R),logistic regression,0.8099999999999999,2024_Field->2025_Field,year
+spectrum,splice + vector norm,logistic regression,0.53,2024_Field->2025_Field,year
+spectrum,splice + SNV,logistic regression,0.6,2024_Field->2025_Field,year
+spectrum,splice + EMSC,logistic regression,0.6399999999999999,2024_Field->2025_Field,year
+spectrum,splice + first derivative,logistic regression,0.72,2024_Field->2025_Field,year
+spectrum,splice + smoothed derivative,logistic regression,0.7100000000000001,2024_Field->2025_Field,year
+scaler,none (centred),raw + LR,0.8500000000000001,2024_Field->2025_Field,year
+scaler,none (centred),PROSPECT + LR,0.8200000000000001,2024_Field->2025_Field,year
+scaler,none (centred),Q1,0.66,2024_Field->2025_Field,year
+scaler,none (centred),PQK,0.77,2024_Field->2025_Field,year
+scaler,none (centred),Q4b,0.5800000000000001,2024_Field->2025_Field,year
+scaler,none (centred),Q4b no coupling,0.5800000000000001,2024_Field->2025_Field,year
+scaler,one global SD,raw + LR,0.86,2024_Field->2025_Field,year
+scaler,one global SD,PROSPECT + LR,0.8500000000000001,2024_Field->2025_Field,year
+scaler,one global SD,Q1,0.66,2024_Field->2025_Field,year
+scaler,one global SD,PQK,0.79,2024_Field->2025_Field,year
+scaler,one global SD,Q4b,0.59,2024_Field->2025_Field,year
+scaler,one global SD,Q4b no coupling,0.5800000000000001,2024_Field->2025_Field,year
+scaler,z-score,raw + LR,0.8,2024_Field->2025_Field,year
+scaler,z-score,PROSPECT + LR,0.78,2024_Field->2025_Field,year
+scaler,z-score,Q1,0.72,2024_Field->2025_Field,year
+scaler,z-score,PQK,0.51,2024_Field->2025_Field,year
+scaler,z-score,Q4b,0.86,2024_Field->2025_Field,year
+scaler,z-score,Q4b no coupling,0.86,2024_Field->2025_Field,year
+scaler,"z-score, clip 3",raw + LR,0.8200000000000001,2024_Field->2025_Field,year
+scaler,"z-score, clip 3",PROSPECT + LR,0.77,2024_Field->2025_Field,year
+scaler,"z-score, clip 3",Q1,0.73,2024_Field->2025_Field,year
+scaler,"z-score, clip 3",PQK,0.48,2024_Field->2025_Field,year
+scaler,"z-score, clip 3",Q4b,0.87,2024_Field->2025_Field,year
+scaler,"z-score, clip 3",Q4b no coupling,0.85,2024_Field->2025_Field,year
+scaler,"robust (median, IQR), clip 3",raw + LR,0.82,2024_Field->2025_Field,year
+scaler,"robust (median, IQR), clip 3",PROSPECT + LR,0.8,2024_Field->2025_Field,year
+scaler,"robust (median, IQR), clip 3",Q1,0.72,2024_Field->2025_Field,year
+scaler,"robust (median, IQR), clip 3",PQK,0.64,2024_Field->2025_Field,year
+scaler,"robust (median, IQR), clip 3",Q4b,0.87,2024_Field->2025_Field,year
+scaler,"robust (median, IQR), clip 3",Q4b no coupling,0.82,2024_Field->2025_Field,year
+scaler,min-max,raw + LR,0.8200000000000001,2024_Field->2025_Field,year
+scaler,min-max,PROSPECT + LR,0.8200000000000001,2024_Field->2025_Field,year
+scaler,min-max,Q1,0.65,2024_Field->2025_Field,year
+scaler,min-max,PQK,0.42000000000000004,2024_Field->2025_Field,year
+scaler,min-max,Q4b,0.72,2024_Field->2025_Field,year
+scaler,min-max,Q4b no coupling,0.73,2024_Field->2025_Field,year
+spectrum,as published,logistic regression,0.5833333333333333,2025_Field->2024_Field,year
+spectrum,splice corrected,logistic regression,0.5694444444444444,2025_Field->2024_Field,year
+spectrum,splice + smoothing,logistic regression,0.5694444444444444,2025_Field->2024_Field,year
+spectrum,splice + absorbance log(1/R),logistic regression,0.576388888888889,2025_Field->2024_Field,year
+spectrum,splice + vector norm,logistic regression,0.7152777777777778,2025_Field->2024_Field,year
+spectrum,splice + SNV,logistic regression,0.6666666666666667,2025_Field->2024_Field,year
+spectrum,splice + EMSC,logistic regression,0.75,2025_Field->2024_Field,year
+spectrum,splice + first derivative,logistic regression,0.7152777777777778,2025_Field->2024_Field,year
+spectrum,splice + smoothed derivative,logistic regression,0.6944444444444444,2025_Field->2024_Field,year
+scaler,none (centred),raw + LR,0.6666666666666667,2025_Field->2024_Field,year
+scaler,none (centred),PROSPECT + LR,0.8055555555555555,2025_Field->2024_Field,year
+scaler,none (centred),Q1,0.7152777777777778,2025_Field->2024_Field,year
+scaler,none (centred),PQK,0.7777777777777777,2025_Field->2024_Field,year
+scaler,none (centred),Q4b,0.38888888888888884,2025_Field->2024_Field,year
+scaler,none (centred),Q4b no coupling,0.6180555555555556,2025_Field->2024_Field,year
+scaler,one global SD,raw + LR,0.6527777777777778,2025_Field->2024_Field,year
+scaler,one global SD,PROSPECT + LR,0.8263888888888888,2025_Field->2024_Field,year
+scaler,one global SD,Q1,0.7361111111111112,2025_Field->2024_Field,year
+scaler,one global SD,PQK,0.7777777777777777,2025_Field->2024_Field,year
+scaler,one global SD,Q4b,0.3958333333333333,2025_Field->2024_Field,year
+scaler,one global SD,Q4b no coupling,0.6319444444444444,2025_Field->2024_Field,year
+scaler,z-score,raw + LR,0.5763888888888888,2025_Field->2024_Field,year
+scaler,z-score,PROSPECT + LR,0.7708333333333333,2025_Field->2024_Field,year
+scaler,z-score,Q1,0.6805555555555555,2025_Field->2024_Field,year
+scaler,z-score,PQK,0.7916666666666667,2025_Field->2024_Field,year
+scaler,z-score,Q4b,0.7777777777777778,2025_Field->2024_Field,year
+scaler,z-score,Q4b no coupling,0.7847222222222223,2025_Field->2024_Field,year
+scaler,"z-score, clip 3",raw + LR,0.5694444444444444,2025_Field->2024_Field,year
+scaler,"z-score, clip 3",PROSPECT + LR,0.7708333333333333,2025_Field->2024_Field,year
+scaler,"z-score, clip 3",Q1,0.6805555555555555,2025_Field->2024_Field,year
+scaler,"z-score, clip 3",PQK,0.7916666666666667,2025_Field->2024_Field,year
+scaler,"z-score, clip 3",Q4b,0.763888888888889,2025_Field->2024_Field,year
+scaler,"z-score, clip 3",Q4b no coupling,0.7708333333333334,2025_Field->2024_Field,year
+scaler,"robust (median, IQR), clip 3",raw + LR,0.5555555555555556,2025_Field->2024_Field,year
+scaler,"robust (median, IQR), clip 3",PROSPECT + LR,0.7361111111111112,2025_Field->2024_Field,year
+scaler,"robust (median, IQR), clip 3",Q1,0.6736111111111112,2025_Field->2024_Field,year
+scaler,"robust (median, IQR), clip 3",PQK,0.7222222222222222,2025_Field->2024_Field,year
+scaler,"robust (median, IQR), clip 3",Q4b,0.7847222222222222,2025_Field->2024_Field,year
+scaler,"robust (median, IQR), clip 3",Q4b no coupling,0.7777777777777778,2025_Field->2024_Field,year
+scaler,min-max,raw + LR,0.6666666666666666,2025_Field->2024_Field,year
+scaler,min-max,PROSPECT + LR,0.8055555555555555,2025_Field->2024_Field,year
+scaler,min-max,Q1,0.701388888888889,2025_Field->2024_Field,year
+scaler,min-max,PQK,0.7569444444444443,2025_Field->2024_Field,year
+scaler,min-max,Q4b,0.7777777777777778,2025_Field->2024_Field,year
+scaler,min-max,Q4b no coupling,0.7986111111111112,2025_Field->2024_Field,year
+spectrum,as published,logistic regression,0.923611111111111,2024_GH->2024_Field,env
+spectrum,splice corrected,logistic regression,0.923611111111111,2024_GH->2024_Field,env
+spectrum,splice + smoothing,logistic regression,0.923611111111111,2024_GH->2024_Field,env
+spectrum,splice + absorbance log(1/R),logistic regression,0.923611111111111,2024_GH->2024_Field,env
+spectrum,splice + vector norm,logistic regression,0.861111111111111,2024_GH->2024_Field,env
+spectrum,splice + SNV,logistic regression,0.9027777777777779,2024_GH->2024_Field,env
+spectrum,splice + EMSC,logistic regression,0.8958333333333335,2024_GH->2024_Field,env
+spectrum,splice + first derivative,logistic regression,0.8958333333333334,2024_GH->2024_Field,env
+spectrum,splice + smoothed derivative,logistic regression,0.8819444444444444,2024_GH->2024_Field,env
+scaler,none (centred),raw + LR,0.7152777777777778,2024_GH->2024_Field,env
+scaler,none (centred),PROSPECT + LR,0.8680555555555556,2024_GH->2024_Field,env
+scaler,none (centred),Q1,0.9166666666666667,2024_GH->2024_Field,env
+scaler,none (centred),PQK,0.9027777777777778,2024_GH->2024_Field,env
+scaler,none (centred),Q4b,0.8958333333333334,2024_GH->2024_Field,env
+scaler,none (centred),Q4b no coupling,0.9027777777777778,2024_GH->2024_Field,env
+scaler,one global SD,raw + LR,0.736111111111111,2024_GH->2024_Field,env
+scaler,one global SD,PROSPECT + LR,0.8541666666666667,2024_GH->2024_Field,env
+scaler,one global SD,Q1,0.9166666666666667,2024_GH->2024_Field,env
+scaler,one global SD,PQK,0.9027777777777778,2024_GH->2024_Field,env
+scaler,one global SD,Q4b,0.8888888888888888,2024_GH->2024_Field,env
+scaler,one global SD,Q4b no coupling,0.9027777777777778,2024_GH->2024_Field,env
+scaler,z-score,raw + LR,0.923611111111111,2024_GH->2024_Field,env
+scaler,z-score,PROSPECT + LR,0.923611111111111,2024_GH->2024_Field,env
+scaler,z-score,Q1,0.7361111111111112,2024_GH->2024_Field,env
+scaler,z-score,PQK,0.9097222222222222,2024_GH->2024_Field,env
+scaler,z-score,Q4b,0.9305555555555556,2024_GH->2024_Field,env
+scaler,z-score,Q4b no coupling,0.8611111111111112,2024_GH->2024_Field,env
+scaler,"z-score, clip 3",raw + LR,0.923611111111111,2024_GH->2024_Field,env
+scaler,"z-score, clip 3",PROSPECT + LR,0.923611111111111,2024_GH->2024_Field,env
+scaler,"z-score, clip 3",Q1,0.7361111111111112,2024_GH->2024_Field,env
+scaler,"z-score, clip 3",PQK,0.9097222222222222,2024_GH->2024_Field,env
+scaler,"z-score, clip 3",Q4b,0.9305555555555556,2024_GH->2024_Field,env
+scaler,"z-score, clip 3",Q4b no coupling,0.8611111111111112,2024_GH->2024_Field,env
+scaler,"robust (median, IQR), clip 3",raw + LR,0.923611111111111,2024_GH->2024_Field,env
+scaler,"robust (median, IQR), clip 3",PROSPECT + LR,0.8958333333333334,2024_GH->2024_Field,env
+scaler,"robust (median, IQR), clip 3",Q1,0.8055555555555556,2024_GH->2024_Field,env
+scaler,"robust (median, IQR), clip 3",PQK,0.9027777777777778,2024_GH->2024_Field,env
+scaler,"robust (median, IQR), clip 3",Q4b,0.9375,2024_GH->2024_Field,env
+scaler,"robust (median, IQR), clip 3",Q4b no coupling,0.9166666666666667,2024_GH->2024_Field,env
+scaler,min-max,raw + LR,0.8958333333333334,2024_GH->2024_Field,env
+scaler,min-max,PROSPECT + LR,0.9027777777777778,2024_GH->2024_Field,env
+scaler,min-max,Q1,0.7708333333333333,2024_GH->2024_Field,env
+scaler,min-max,PQK,0.9027777777777778,2024_GH->2024_Field,env
+scaler,min-max,Q4b,0.9305555555555556,2024_GH->2024_Field,env
+scaler,min-max,Q4b no coupling,0.8958333333333334,2024_GH->2024_Field,env
+spectrum,as published,logistic regression,1.0,2024_Field->2024_GH,env
+spectrum,splice corrected,logistic regression,1.0,2024_Field->2024_GH,env
+spectrum,splice + smoothing,logistic regression,1.0,2024_Field->2024_GH,env
+spectrum,splice + absorbance log(1/R),logistic regression,1.0,2024_Field->2024_GH,env
+spectrum,splice + vector norm,logistic regression,0.8402777777777778,2024_Field->2024_GH,env
+spectrum,splice + SNV,logistic regression,0.8472222222222222,2024_Field->2024_GH,env
+spectrum,splice + EMSC,logistic regression,1.0,2024_Field->2024_GH,env
+spectrum,splice + first derivative,logistic regression,1.0,2024_Field->2024_GH,env
+spectrum,splice + smoothed derivative,logistic regression,0.9791666666666667,2024_Field->2024_GH,env
+scaler,none (centred),raw + LR,0.986111111111111,2024_Field->2024_GH,env
+scaler,none (centred),PROSPECT + LR,1.0,2024_Field->2024_GH,env
+scaler,none (centred),Q1,0.861111111111111,2024_Field->2024_GH,env
+scaler,none (centred),PQK,0.8333333333333334,2024_Field->2024_GH,env
+scaler,none (centred),Q4b,0.9791666666666667,2024_Field->2024_GH,env
+scaler,none (centred),Q4b no coupling,0.9652777777777778,2024_Field->2024_GH,env
+scaler,one global SD,raw + LR,1.0,2024_Field->2024_GH,env
+scaler,one global SD,PROSPECT + LR,1.0,2024_Field->2024_GH,env
+scaler,one global SD,Q1,0.7777777777777778,2024_Field->2024_GH,env
+scaler,one global SD,PQK,0.7777777777777778,2024_Field->2024_GH,env
+scaler,one global SD,Q4b,0.9791666666666667,2024_Field->2024_GH,env
+scaler,one global SD,Q4b no coupling,0.9722222222222223,2024_Field->2024_GH,env
+scaler,z-score,raw + LR,1.0,2024_Field->2024_GH,env
+scaler,z-score,PROSPECT + LR,1.0,2024_Field->2024_GH,env
+scaler,z-score,Q1,0.9930555555555555,2024_Field->2024_GH,env
+scaler,z-score,PQK,0.9583333333333334,2024_Field->2024_GH,env
+scaler,z-score,Q4b,1.0,2024_Field->2024_GH,env
+scaler,z-score,Q4b no coupling,1.0,2024_Field->2024_GH,env
+scaler,"z-score, clip 3",raw + LR,1.0,2024_Field->2024_GH,env
+scaler,"z-score, clip 3",PROSPECT + LR,1.0,2024_Field->2024_GH,env
+scaler,"z-score, clip 3",Q1,0.9930555555555555,2024_Field->2024_GH,env
+scaler,"z-score, clip 3",PQK,0.9166666666666667,2024_Field->2024_GH,env
+scaler,"z-score, clip 3",Q4b,1.0,2024_Field->2024_GH,env
+scaler,"z-score, clip 3",Q4b no coupling,1.0,2024_Field->2024_GH,env
+scaler,"robust (median, IQR), clip 3",raw + LR,1.0,2024_Field->2024_GH,env
+scaler,"robust (median, IQR), clip 3",PROSPECT + LR,1.0,2024_Field->2024_GH,env
+scaler,"robust (median, IQR), clip 3",Q1,0.9305555555555556,2024_Field->2024_GH,env
+scaler,"robust (median, IQR), clip 3",PQK,0.9166666666666666,2024_Field->2024_GH,env
+scaler,"robust (median, IQR), clip 3",Q4b,1.0,2024_Field->2024_GH,env
+scaler,"robust (median, IQR), clip 3",Q4b no coupling,1.0,2024_Field->2024_GH,env
+scaler,min-max,raw + LR,1.0,2024_Field->2024_GH,env
+scaler,min-max,PROSPECT + LR,1.0,2024_Field->2024_GH,env
+scaler,min-max,Q1,0.9791666666666666,2024_Field->2024_GH,env
+scaler,min-max,PQK,0.2569444444444444,2024_Field->2024_GH,env
+scaler,min-max,Q4b,1.0,2024_Field->2024_GH,env
+scaler,min-max,Q4b no coupling,1.0,2024_Field->2024_GH,env
+spectrum,as published,logistic regression,0.84,2025_GH->2025_Field,env
+spectrum,splice corrected,logistic regression,0.8500000000000001,2025_GH->2025_Field,env
+spectrum,splice + smoothing,logistic regression,0.8500000000000001,2025_GH->2025_Field,env
+spectrum,splice + absorbance log(1/R),logistic regression,0.8400000000000001,2025_GH->2025_Field,env
+spectrum,splice + vector norm,logistic regression,0.7100000000000001,2025_GH->2025_Field,env
+spectrum,splice + SNV,logistic regression,0.72,2025_GH->2025_Field,env
+spectrum,splice + EMSC,logistic regression,0.77,2025_GH->2025_Field,env
+spectrum,splice + first derivative,logistic regression,0.8,2025_GH->2025_Field,env
+spectrum,splice + smoothed derivative,logistic regression,0.82,2025_GH->2025_Field,env
+scaler,none (centred),raw + LR,0.8699999999999999,2025_GH->2025_Field,env
+scaler,none (centred),PROSPECT + LR,0.8,2025_GH->2025_Field,env
+scaler,none (centred),Q1,0.6,2025_GH->2025_Field,env
+scaler,none (centred),PQK,0.5800000000000001,2025_GH->2025_Field,env
+scaler,none (centred),Q4b,0.5900000000000001,2025_GH->2025_Field,env
+scaler,none (centred),Q4b no coupling,0.5900000000000001,2025_GH->2025_Field,env
+scaler,one global SD,raw + LR,0.8699999999999999,2025_GH->2025_Field,env
+scaler,one global SD,PROSPECT + LR,0.79,2025_GH->2025_Field,env
+scaler,one global SD,Q1,0.52,2025_GH->2025_Field,env
+scaler,one global SD,PQK,0.6,2025_GH->2025_Field,env
+scaler,one global SD,Q4b,0.5900000000000001,2025_GH->2025_Field,env
+scaler,one global SD,Q4b no coupling,0.5900000000000001,2025_GH->2025_Field,env
+scaler,z-score,raw + LR,0.8500000000000001,2025_GH->2025_Field,env
+scaler,z-score,PROSPECT + LR,0.8200000000000001,2025_GH->2025_Field,env
+scaler,z-score,Q1,0.7799999999999999,2025_GH->2025_Field,env
+scaler,z-score,PQK,0.69,2025_GH->2025_Field,env
+scaler,z-score,Q4b,0.51,2025_GH->2025_Field,env
+scaler,z-score,Q4b no coupling,0.49,2025_GH->2025_Field,env
+scaler,"z-score, clip 3",raw + LR,0.8500000000000001,2025_GH->2025_Field,env
+scaler,"z-score, clip 3",PROSPECT + LR,0.8200000000000001,2025_GH->2025_Field,env
+scaler,"z-score, clip 3",Q1,0.7799999999999999,2025_GH->2025_Field,env
+scaler,"z-score, clip 3",PQK,0.69,2025_GH->2025_Field,env
+scaler,"z-score, clip 3",Q4b,0.51,2025_GH->2025_Field,env
+scaler,"z-score, clip 3",Q4b no coupling,0.49,2025_GH->2025_Field,env
+scaler,"robust (median, IQR), clip 3",raw + LR,0.8500000000000001,2025_GH->2025_Field,env
+scaler,"robust (median, IQR), clip 3",PROSPECT + LR,0.8300000000000001,2025_GH->2025_Field,env
+scaler,"robust (median, IQR), clip 3",Q1,0.56,2025_GH->2025_Field,env
+scaler,"robust (median, IQR), clip 3",PQK,0.52,2025_GH->2025_Field,env
+scaler,"robust (median, IQR), clip 3",Q4b,0.6000000000000001,2025_GH->2025_Field,env
+scaler,"robust (median, IQR), clip 3",Q4b no coupling,0.56,2025_GH->2025_Field,env
+scaler,min-max,raw + LR,0.8300000000000001,2025_GH->2025_Field,env
+scaler,min-max,PROSPECT + LR,0.81,2025_GH->2025_Field,env
+scaler,min-max,Q1,0.51,2025_GH->2025_Field,env
+scaler,min-max,PQK,0.55,2025_GH->2025_Field,env
+scaler,min-max,Q4b,0.63,2025_GH->2025_Field,env
+scaler,min-max,Q4b no coupling,0.6100000000000001,2025_GH->2025_Field,env
+spectrum,as published,logistic regression,0.7863894139886578,2025_Field->2025_GH,env
+spectrum,splice corrected,logistic regression,0.7655954631379962,2025_Field->2025_GH,env
+spectrum,splice + smoothing,logistic regression,0.7655954631379962,2025_Field->2025_GH,env
+spectrum,splice + absorbance log(1/R),logistic regression,0.773156899810964,2025_Field->2025_GH,env
+spectrum,splice + vector norm,logistic regression,0.5973534971644613,2025_Field->2025_GH,env
+spectrum,splice + SNV,logistic regression,0.6635160680529301,2025_Field->2025_GH,env
+spectrum,splice + EMSC,logistic regression,0.7353497164461247,2025_Field->2025_GH,env
+spectrum,splice + first derivative,logistic regression,0.8052930056710774,2025_Field->2025_GH,env
+spectrum,splice + smoothed derivative,logistic regression,0.7996219281663516,2025_Field->2025_GH,env
+scaler,none (centred),raw + LR,0.833648393194707,2025_Field->2025_GH,env
+scaler,none (centred),PROSPECT + LR,0.6181474480151229,2025_Field->2025_GH,env
+scaler,none (centred),Q1,0.2551984877126654,2025_Field->2025_GH,env
+scaler,none (centred),PQK,0.6767485822306238,2025_Field->2025_GH,env
+scaler,none (centred),Q4b,0.7977315689981096,2025_Field->2025_GH,env
+scaler,none (centred),Q4b no coupling,0.5822306238185255,2025_Field->2025_GH,env
+scaler,one global SD,raw + LR,0.833648393194707,2025_Field->2025_GH,env
+scaler,one global SD,PROSPECT + LR,0.6446124763705103,2025_Field->2025_GH,env
+scaler,one global SD,Q1,0.219281663516068,2025_Field->2025_GH,env
+scaler,one global SD,PQK,0.6880907372400756,2025_Field->2025_GH,env
+scaler,one global SD,Q4b,0.7977315689981096,2025_Field->2025_GH,env
+scaler,one global SD,Q4b no coupling,0.5841209829867675,2025_Field->2025_GH,env
+scaler,z-score,raw + LR,0.7655954631379962,2025_Field->2025_GH,env
+scaler,z-score,PROSPECT + LR,0.6238185255198487,2025_Field->2025_GH,env
+scaler,z-score,Q1,0.8204158790170133,2025_Field->2025_GH,env
+scaler,z-score,PQK,0.6672967863894138,2025_Field->2025_GH,env
+scaler,z-score,Q4b,0.5141776937618147,2025_Field->2025_GH,env
+scaler,z-score,Q4b no coupling,0.4971644612476371,2025_Field->2025_GH,env
+scaler,"z-score, clip 3",raw + LR,0.7655954631379962,2025_Field->2025_GH,env
+scaler,"z-score, clip 3",PROSPECT + LR,0.6332703213610585,2025_Field->2025_GH,env
+scaler,"z-score, clip 3",Q1,0.8185255198487713,2025_Field->2025_GH,env
+scaler,"z-score, clip 3",PQK,0.6597353497164462,2025_Field->2025_GH,env
+scaler,"z-score, clip 3",Q4b,0.5198487712665406,2025_Field->2025_GH,env
+scaler,"z-score, clip 3",Q4b no coupling,0.5066162570888468,2025_Field->2025_GH,env
+scaler,"robust (median, IQR), clip 3",raw + LR,0.7655954631379962,2025_Field->2025_GH,env
+scaler,"robust (median, IQR), clip 3",PROSPECT + LR,0.6332703213610587,2025_Field->2025_GH,env
+scaler,"robust (median, IQR), clip 3",Q1,0.6521739130434783,2025_Field->2025_GH,env
+scaler,"robust (median, IQR), clip 3",PQK,0.6521739130434783,2025_Field->2025_GH,env
+scaler,"robust (median, IQR), clip 3",Q4b,0.48393194706994325,2025_Field->2025_GH,env
+scaler,"robust (median, IQR), clip 3",Q4b no coupling,0.4801512287334594,2025_Field->2025_GH,env
+scaler,min-max,raw + LR,0.7939508506616257,2025_Field->2025_GH,env
+scaler,min-max,PROSPECT + LR,0.6351606805293006,2025_Field->2025_GH,env
+scaler,min-max,Q1,0.782608695652174,2025_Field->2025_GH,env
+scaler,min-max,PQK,0.6805293005671077,2025_Field->2025_GH,env
+scaler,min-max,Q4b,0.4593572778827978,2025_Field->2025_GH,env
+scaler,min-max,Q4b no coupling,0.43478260869565216,2025_Field->2025_GH,env
+spectrum,as published,logistic regression,0.9583333333333334,LODO->2024_GH,LODO
+spectrum,splice corrected,logistic regression,0.951388888888889,LODO->2024_GH,LODO
+spectrum,splice + smoothing,logistic regression,0.951388888888889,LODO->2024_GH,LODO
+spectrum,splice + absorbance log(1/R),logistic regression,0.9375,LODO->2024_GH,LODO
+spectrum,splice + vector norm,logistic regression,0.9375,LODO->2024_GH,LODO
+spectrum,splice + SNV,logistic regression,0.9097222222222222,LODO->2024_GH,LODO
+spectrum,splice + EMSC,logistic regression,0.8888888888888888,LODO->2024_GH,LODO
+spectrum,splice + first derivative,logistic regression,0.9513888888888888,LODO->2024_GH,LODO
+spectrum,splice + smoothed derivative,logistic regression,0.9583333333333334,LODO->2024_GH,LODO
+scaler,none (centred),raw + LR,0.8402777777777778,LODO->2024_GH,LODO
+scaler,none (centred),PROSPECT + LR,0.9583333333333334,LODO->2024_GH,LODO
+scaler,none (centred),Q1,0.9444444444444445,LODO->2024_GH,LODO
+scaler,none (centred),PQK,0.923611111111111,LODO->2024_GH,LODO
+scaler,none (centred),Q4b,0.9513888888888888,LODO->2024_GH,LODO
+scaler,none (centred),Q4b no coupling,0.9583333333333333,LODO->2024_GH,LODO
+scaler,one global SD,raw + LR,0.9305555555555556,LODO->2024_GH,LODO
+scaler,one global SD,PROSPECT + LR,0.986111111111111,LODO->2024_GH,LODO
+scaler,one global SD,Q1,0.9374999999999999,LODO->2024_GH,LODO
+scaler,one global SD,PQK,0.888888888888889,LODO->2024_GH,LODO
+scaler,one global SD,Q4b,0.9513888888888888,LODO->2024_GH,LODO
+scaler,one global SD,Q4b no coupling,0.9583333333333333,LODO->2024_GH,LODO
+scaler,z-score,raw + LR,0.951388888888889,LODO->2024_GH,LODO
+scaler,z-score,PROSPECT + LR,0.8611111111111112,LODO->2024_GH,LODO
+scaler,z-score,Q1,0.9722222222222222,LODO->2024_GH,LODO
+scaler,z-score,PQK,0.6458333333333333,LODO->2024_GH,LODO
+scaler,z-score,Q4b,0.9305555555555555,LODO->2024_GH,LODO
+scaler,z-score,Q4b no coupling,0.9652777777777777,LODO->2024_GH,LODO
+scaler,"z-score, clip 3",raw + LR,0.951388888888889,LODO->2024_GH,LODO
+scaler,"z-score, clip 3",PROSPECT + LR,0.8611111111111112,LODO->2024_GH,LODO
+scaler,"z-score, clip 3",Q1,0.9722222222222222,LODO->2024_GH,LODO
+scaler,"z-score, clip 3",PQK,0.638888888888889,LODO->2024_GH,LODO
+scaler,"z-score, clip 3",Q4b,0.923611111111111,LODO->2024_GH,LODO
+scaler,"z-score, clip 3",Q4b no coupling,0.9652777777777777,LODO->2024_GH,LODO
+scaler,"robust (median, IQR), clip 3",raw + LR,0.951388888888889,LODO->2024_GH,LODO
+scaler,"robust (median, IQR), clip 3",PROSPECT + LR,0.8472222222222222,LODO->2024_GH,LODO
+scaler,"robust (median, IQR), clip 3",Q1,0.9722222222222222,LODO->2024_GH,LODO
+scaler,"robust (median, IQR), clip 3",PQK,0.6805555555555556,LODO->2024_GH,LODO
+scaler,"robust (median, IQR), clip 3",Q4b,0.9791666666666666,LODO->2024_GH,LODO
+scaler,"robust (median, IQR), clip 3",Q4b no coupling,0.9861111111111112,LODO->2024_GH,LODO
+scaler,min-max,raw + LR,0.9722222222222223,LODO->2024_GH,LODO
+scaler,min-max,PROSPECT + LR,0.9513888888888888,LODO->2024_GH,LODO
+scaler,min-max,Q1,1.0,LODO->2024_GH,LODO
+scaler,min-max,PQK,0.9305555555555556,LODO->2024_GH,LODO
+scaler,min-max,Q4b,0.9791666666666667,LODO->2024_GH,LODO
+scaler,min-max,Q4b no coupling,0.986111111111111,LODO->2024_GH,LODO
+spectrum,as published,logistic regression,0.7291666666666666,LODO->2024_Field,LODO
+spectrum,splice corrected,logistic regression,0.75,LODO->2024_Field,LODO
+spectrum,splice + smoothing,logistic regression,0.75,LODO->2024_Field,LODO
+spectrum,splice + absorbance log(1/R),logistic regression,0.7222222222222222,LODO->2024_Field,LODO
+spectrum,splice + vector norm,logistic regression,0.5972222222222222,LODO->2024_Field,LODO
+spectrum,splice + SNV,logistic regression,0.5972222222222222,LODO->2024_Field,LODO
+spectrum,splice + EMSC,logistic regression,0.7013888888888888,LODO->2024_Field,LODO
+spectrum,splice + first derivative,logistic regression,0.736111111111111,LODO->2024_Field,LODO
+spectrum,splice + smoothed derivative,logistic regression,0.7777777777777778,LODO->2024_Field,LODO
+scaler,none (centred),raw + LR,0.6458333333333333,LODO->2024_Field,LODO
+scaler,none (centred),PROSPECT + LR,0.6875000000000001,LODO->2024_Field,LODO
+scaler,none (centred),Q1,0.7638888888888888,LODO->2024_Field,LODO
+scaler,none (centred),PQK,0.736111111111111,LODO->2024_Field,LODO
+scaler,none (centred),Q4b,0.625,LODO->2024_Field,LODO
+scaler,none (centred),Q4b no coupling,0.6319444444444444,LODO->2024_Field,LODO
+scaler,one global SD,raw + LR,0.6944444444444445,LODO->2024_Field,LODO
+scaler,one global SD,PROSPECT + LR,0.7777777777777778,LODO->2024_Field,LODO
+scaler,one global SD,Q1,0.7569444444444444,LODO->2024_Field,LODO
+scaler,one global SD,PQK,0.7569444444444443,LODO->2024_Field,LODO
+scaler,one global SD,Q4b,0.6388888888888888,LODO->2024_Field,LODO
+scaler,one global SD,Q4b no coupling,0.6319444444444444,LODO->2024_Field,LODO
+scaler,z-score,raw + LR,0.75,LODO->2024_Field,LODO
+scaler,z-score,PROSPECT + LR,0.736111111111111,LODO->2024_Field,LODO
+scaler,z-score,Q1,0.3819444444444444,LODO->2024_Field,LODO
+scaler,z-score,PQK,0.7083333333333334,LODO->2024_Field,LODO
+scaler,z-score,Q4b,0.75,LODO->2024_Field,LODO
+scaler,z-score,Q4b no coupling,0.7361111111111112,LODO->2024_Field,LODO
+scaler,"z-score, clip 3",raw + LR,0.7430555555555556,LODO->2024_Field,LODO
+scaler,"z-score, clip 3",PROSPECT + LR,0.736111111111111,LODO->2024_Field,LODO
+scaler,"z-score, clip 3",Q1,0.3819444444444444,LODO->2024_Field,LODO
+scaler,"z-score, clip 3",PQK,0.701388888888889,LODO->2024_Field,LODO
+scaler,"z-score, clip 3",Q4b,0.75,LODO->2024_Field,LODO
+scaler,"z-score, clip 3",Q4b no coupling,0.75,LODO->2024_Field,LODO
+scaler,"robust (median, IQR), clip 3",raw + LR,0.7569444444444444,LODO->2024_Field,LODO
+scaler,"robust (median, IQR), clip 3",PROSPECT + LR,0.7152777777777778,LODO->2024_Field,LODO
+scaler,"robust (median, IQR), clip 3",Q1,0.2708333333333333,LODO->2024_Field,LODO
+scaler,"robust (median, IQR), clip 3",PQK,0.6944444444444445,LODO->2024_Field,LODO
+scaler,"robust (median, IQR), clip 3",Q4b,0.6805555555555556,LODO->2024_Field,LODO
+scaler,"robust (median, IQR), clip 3",Q4b no coupling,0.6805555555555556,LODO->2024_Field,LODO
+scaler,min-max,raw + LR,0.7152777777777778,LODO->2024_Field,LODO
+scaler,min-max,PROSPECT + LR,0.7152777777777778,LODO->2024_Field,LODO
+scaler,min-max,Q1,0.8125,LODO->2024_Field,LODO
+scaler,min-max,PQK,0.6736111111111112,LODO->2024_Field,LODO
+scaler,min-max,Q4b,0.7222222222222222,LODO->2024_Field,LODO
+scaler,min-max,Q4b no coupling,0.7083333333333334,LODO->2024_Field,LODO
+spectrum,as published,logistic regression,0.6899810964083176,LODO->2025_GH,LODO
+spectrum,splice corrected,logistic regression,0.6843100189035918,LODO->2025_GH,LODO
+spectrum,splice + smoothing,logistic regression,0.6843100189035918,LODO->2025_GH,LODO
+spectrum,splice + absorbance log(1/R),logistic regression,0.6729678638941399,LODO->2025_GH,LODO
+spectrum,splice + vector norm,logistic regression,0.5803402646502834,LODO->2025_GH,LODO
+spectrum,splice + SNV,logistic regression,0.5879017013232514,LODO->2025_GH,LODO
+spectrum,splice + EMSC,logistic regression,0.5897920604914934,LODO->2025_GH,LODO
+spectrum,splice + first derivative,logistic regression,0.6408317580340265,LODO->2025_GH,LODO
+spectrum,splice + smoothed derivative,logistic regression,0.6691871455576559,LODO->2025_GH,LODO
+scaler,none (centred),raw + LR,0.8128544423440454,LODO->2025_GH,LODO
+scaler,none (centred),PROSPECT + LR,0.5784499054820416,LODO->2025_GH,LODO
+scaler,none (centred),Q1,0.610586011342155,LODO->2025_GH,LODO
+scaler,none (centred),PQK,0.6313799621928166,LODO->2025_GH,LODO
+scaler,none (centred),Q4b,0.6408317580340264,LODO->2025_GH,LODO
+scaler,none (centred),Q4b no coupling,0.6124763705103969,LODO->2025_GH,LODO
+scaler,one global SD,raw + LR,0.776937618147448,LODO->2025_GH,LODO
+scaler,one global SD,PROSPECT + LR,0.616257088846881,LODO->2025_GH,LODO
+scaler,one global SD,Q1,0.5803402646502835,LODO->2025_GH,LODO
+scaler,one global SD,PQK,0.6275992438563326,LODO->2025_GH,LODO
+scaler,one global SD,Q4b,0.6408317580340264,LODO->2025_GH,LODO
+scaler,one global SD,Q4b no coupling,0.610586011342155,LODO->2025_GH,LODO
+scaler,z-score,raw + LR,0.6880907372400756,LODO->2025_GH,LODO
+scaler,z-score,PROSPECT + LR,0.5879017013232515,LODO->2025_GH,LODO
+scaler,z-score,Q1,0.6370510396975425,LODO->2025_GH,LODO
+scaler,z-score,PQK,0.5671077504725898,LODO->2025_GH,LODO
+scaler,z-score,Q4b,0.6257088846880907,LODO->2025_GH,LODO
+scaler,z-score,Q4b no coupling,0.6049149338374291,LODO->2025_GH,LODO
+scaler,"z-score, clip 3",raw + LR,0.6843100189035918,LODO->2025_GH,LODO
+scaler,"z-score, clip 3",PROSPECT + LR,0.5860113421550095,LODO->2025_GH,LODO
+scaler,"z-score, clip 3",Q1,0.6370510396975425,LODO->2025_GH,LODO
+scaler,"z-score, clip 3",PQK,0.5746691871455576,LODO->2025_GH,LODO
+scaler,"z-score, clip 3",Q4b,0.6257088846880907,LODO->2025_GH,LODO
+scaler,"z-score, clip 3",Q4b no coupling,0.6049149338374291,LODO->2025_GH,LODO
+scaler,"robust (median, IQR), clip 3",raw + LR,0.6824196597353498,LODO->2025_GH,LODO
+scaler,"robust (median, IQR), clip 3",PROSPECT + LR,0.5916824196597352,LODO->2025_GH,LODO
+scaler,"robust (median, IQR), clip 3",Q1,0.6105860113421551,LODO->2025_GH,LODO
+scaler,"robust (median, IQR), clip 3",PQK,0.5879017013232515,LODO->2025_GH,LODO
+scaler,"robust (median, IQR), clip 3",Q4b,0.6030245746691872,LODO->2025_GH,LODO
+scaler,"robust (median, IQR), clip 3",Q4b no coupling,0.5973534971644613,LODO->2025_GH,LODO
+scaler,min-max,raw + LR,0.7051039697542534,LODO->2025_GH,LODO
+scaler,min-max,PROSPECT + LR,0.6030245746691871,LODO->2025_GH,LODO
+scaler,min-max,Q1,0.7504725897920606,LODO->2025_GH,LODO
+scaler,min-max,PQK,0.5160680529300566,LODO->2025_GH,LODO
+scaler,min-max,Q4b,0.6578449905482041,LODO->2025_GH,LODO
+scaler,min-max,Q4b no coupling,0.6313799621928167,LODO->2025_GH,LODO
+spectrum,as published,logistic regression,0.8300000000000001,LODO->2025_Field,LODO
+spectrum,splice corrected,logistic regression,0.8200000000000001,LODO->2025_Field,LODO
+spectrum,splice + smoothing,logistic regression,0.8200000000000001,LODO->2025_Field,LODO
+spectrum,splice + absorbance log(1/R),logistic regression,0.81,LODO->2025_Field,LODO
+spectrum,splice + vector norm,logistic regression,0.7200000000000001,LODO->2025_Field,LODO
+spectrum,splice + SNV,logistic regression,0.7,LODO->2025_Field,LODO
+spectrum,splice + EMSC,logistic regression,0.83,LODO->2025_Field,LODO
+spectrum,splice + first derivative,logistic regression,0.9,LODO->2025_Field,LODO
+spectrum,splice + smoothed derivative,logistic regression,0.8999999999999999,LODO->2025_Field,LODO
+scaler,none (centred),raw + LR,0.86,LODO->2025_Field,LODO
+scaler,none (centred),PROSPECT + LR,0.8300000000000001,LODO->2025_Field,LODO
+scaler,none (centred),Q1,0.81,LODO->2025_Field,LODO
+scaler,none (centred),PQK,0.85,LODO->2025_Field,LODO
+scaler,none (centred),Q4b,0.78,LODO->2025_Field,LODO
+scaler,none (centred),Q4b no coupling,0.8,LODO->2025_Field,LODO
+scaler,one global SD,raw + LR,0.87,LODO->2025_Field,LODO
+scaler,one global SD,PROSPECT + LR,0.81,LODO->2025_Field,LODO
+scaler,one global SD,Q1,0.8,LODO->2025_Field,LODO
+scaler,one global SD,PQK,0.86,LODO->2025_Field,LODO
+scaler,one global SD,Q4b,0.78,LODO->2025_Field,LODO
+scaler,one global SD,Q4b no coupling,0.79,LODO->2025_Field,LODO
+scaler,z-score,raw + LR,0.8200000000000001,LODO->2025_Field,LODO
+scaler,z-score,PROSPECT + LR,0.85,LODO->2025_Field,LODO
+scaler,z-score,Q1,0.6799999999999999,LODO->2025_Field,LODO
+scaler,z-score,PQK,0.79,LODO->2025_Field,LODO
+scaler,z-score,Q4b,0.81,LODO->2025_Field,LODO
+scaler,z-score,Q4b no coupling,0.8,LODO->2025_Field,LODO
+scaler,"z-score, clip 3",raw + LR,0.8200000000000001,LODO->2025_Field,LODO
+scaler,"z-score, clip 3",PROSPECT + LR,0.85,LODO->2025_Field,LODO
+scaler,"z-score, clip 3",Q1,0.6799999999999999,LODO->2025_Field,LODO
+scaler,"z-score, clip 3",PQK,0.77,LODO->2025_Field,LODO
+scaler,"z-score, clip 3",Q4b,0.81,LODO->2025_Field,LODO
+scaler,"z-score, clip 3",Q4b no coupling,0.8,LODO->2025_Field,LODO
+scaler,"robust (median, IQR), clip 3",raw + LR,0.8200000000000001,LODO->2025_Field,LODO
+scaler,"robust (median, IQR), clip 3",PROSPECT + LR,0.85,LODO->2025_Field,LODO
+scaler,"robust (median, IQR), clip 3",Q1,0.72,LODO->2025_Field,LODO
+scaler,"robust (median, IQR), clip 3",PQK,0.77,LODO->2025_Field,LODO
+scaler,"robust (median, IQR), clip 3",Q4b,0.78,LODO->2025_Field,LODO
+scaler,"robust (median, IQR), clip 3",Q4b no coupling,0.75,LODO->2025_Field,LODO
+scaler,min-max,raw + LR,0.85,LODO->2025_Field,LODO
+scaler,min-max,PROSPECT + LR,0.83,LODO->2025_Field,LODO
+scaler,min-max,Q1,0.76,LODO->2025_Field,LODO
+scaler,min-max,PQK,0.8200000000000001,LODO->2025_Field,LODO
+scaler,min-max,Q4b,0.81,LODO->2025_Field,LODO
+scaler,min-max,Q4b no coupling,0.77,LODO->2025_Field,LODO
+spectrum,as published,logistic regression,0.652892561983471,2024->2025,year
+spectrum,splice corrected,logistic regression,0.6510560146923783,2024->2025,year
+spectrum,splice + smoothing,logistic regression,0.6510560146923783,2024->2025,year
+spectrum,splice + absorbance log(1/R),logistic regression,0.6363636363636364,2024->2025,year
+spectrum,splice + vector norm,logistic regression,0.5867768595041323,2024->2025,year
+spectrum,splice + SNV,logistic regression,0.6225895316804407,2024->2025,year
+spectrum,splice + EMSC,logistic regression,0.5867768595041323,2024->2025,year
+spectrum,splice + first derivative,logistic regression,0.5638200183654729,2024->2025,year
+spectrum,splice + smoothed derivative,logistic regression,0.581267217630854,2024->2025,year
+scaler,none (centred),raw + LR,0.8236914600550964,2024->2025,year
+scaler,none (centred),PROSPECT + LR,0.6005509641873279,2024->2025,year
+scaler,none (centred),Q1,0.519742883379247,2024->2025,year
+scaler,none (centred),PQK,0.5482093663911846,2024->2025,year
+scaler,none (centred),Q4b,0.7502295684113867,2024->2025,year
+scaler,none (centred),Q4b no coupling,0.7392102846648301,2024->2025,year
+scaler,one global SD,raw + LR,0.7998163452708907,2024->2025,year
+scaler,one global SD,PROSPECT + LR,0.6336088154269972,2024->2025,year
+scaler,one global SD,Q1,0.5408631772268135,2024->2025,year
+scaler,one global SD,PQK,0.5766758494031221,2024->2025,year
+scaler,one global SD,Q4b,0.751147842056933,2024->2025,year
+scaler,one global SD,Q4b no coupling,0.736455463728191,2024->2025,year
+scaler,z-score,raw + LR,0.6538108356290174,2024->2025,year
+scaler,z-score,PROSPECT + LR,0.5821854912764004,2024->2025,year
+scaler,z-score,Q1,0.5638200183654729,2024->2025,year
+scaler,z-score,PQK,0.47107438016528924,2024->2025,year
+scaler,z-score,Q4b,0.7887970615243343,2024->2025,year
+scaler,z-score,Q4b no coupling,0.7676767676767677,2024->2025,year
+scaler,"z-score, clip 3",raw + LR,0.6510560146923783,2024->2025,year
+scaler,"z-score, clip 3",PROSPECT + LR,0.5794306703397613,2024->2025,year
+scaler,"z-score, clip 3",Q1,0.5647382920110192,2024->2025,year
+scaler,"z-score, clip 3",PQK,0.4793388429752066,2024->2025,year
+scaler,"z-score, clip 3",Q4b,0.7943067033976124,2024->2025,year
+scaler,"z-score, clip 3",Q4b no coupling,0.7722681359044996,2024->2025,year
+scaler,"robust (median, IQR), clip 3",raw + LR,0.642791551882461,2024->2025,year
+scaler,"robust (median, IQR), clip 3",PROSPECT + LR,0.5840220385674931,2024->2025,year
+scaler,"robust (median, IQR), clip 3",Q1,0.5032139577594124,2024->2025,year
+scaler,"robust (median, IQR), clip 3",PQK,0.4830119375573921,2024->2025,year
+scaler,"robust (median, IQR), clip 3",Q4b,0.7640036730945822,2024->2025,year
+scaler,"robust (median, IQR), clip 3",Q4b no coupling,0.7483930211202937,2024->2025,year
+scaler,min-max,raw + LR,0.6859504132231404,2024->2025,year
+scaler,min-max,PROSPECT + LR,0.6097337006427916,2024->2025,year
+scaler,min-max,Q1,0.6446280991735537,2024->2025,year
+scaler,min-max,PQK,0.5022956841138659,2024->2025,year
+scaler,min-max,Q4b,0.7814508723599634,2024->2025,year
+scaler,min-max,Q4b no coupling,0.7786960514233241,2024->2025,year
+spectrum,as published,logistic regression,0.6649305555555555,2025->2024,year
+spectrum,splice corrected,logistic regression,0.640625,2025->2024,year
+spectrum,splice + smoothing,logistic regression,0.640625,2025->2024,year
+spectrum,splice + absorbance log(1/R),logistic regression,0.6510416666666666,2025->2024,year
+spectrum,splice + vector norm,logistic regression,0.5364583333333333,2025->2024,year
+spectrum,splice + SNV,logistic regression,0.5277777777777778,2025->2024,year
+spectrum,splice + EMSC,logistic regression,0.48263888888888895,2025->2024,year
+spectrum,splice + first derivative,logistic regression,0.5833333333333334,2025->2024,year
+spectrum,splice + smoothed derivative,logistic regression,0.5711805555555556,2025->2024,year
+scaler,none (centred),raw + LR,0.7638888888888888,2025->2024,year
+scaler,none (centred),PROSPECT + LR,0.7829861111111112,2025->2024,year
+scaler,none (centred),Q1,0.8333333333333333,2025->2024,year
+scaler,none (centred),PQK,0.7621527777777778,2025->2024,year
+scaler,none (centred),Q4b,0.7118055555555556,2025->2024,year
+scaler,none (centred),Q4b no coupling,0.7187499999999999,2025->2024,year
+scaler,one global SD,raw + LR,0.7500000000000001,2025->2024,year
+scaler,one global SD,PROSPECT + LR,0.8854166666666666,2025->2024,year
+scaler,one global SD,Q1,0.8055555555555556,2025->2024,year
+scaler,one global SD,PQK,0.7604166666666666,2025->2024,year
+scaler,one global SD,Q4b,0.7170138888888888,2025->2024,year
+scaler,one global SD,Q4b no coupling,0.7187499999999999,2025->2024,year
+scaler,z-score,raw + LR,0.6475694444444444,2025->2024,year
+scaler,z-score,PROSPECT + LR,0.734375,2025->2024,year
+scaler,z-score,Q1,0.8871527777777778,2025->2024,year
+scaler,z-score,PQK,0.6979166666666667,2025->2024,year
+scaler,z-score,Q4b,0.7986111111111112,2025->2024,year
+scaler,z-score,Q4b no coupling,0.7725694444444444,2025->2024,year
+scaler,"z-score, clip 3",raw + LR,0.640625,2025->2024,year
+scaler,"z-score, clip 3",PROSPECT + LR,0.734375,2025->2024,year
+scaler,"z-score, clip 3",Q1,0.8871527777777778,2025->2024,year
+scaler,"z-score, clip 3",PQK,0.7430555555555556,2025->2024,year
+scaler,"z-score, clip 3",Q4b,0.7708333333333333,2025->2024,year
+scaler,"z-score, clip 3",Q4b no coupling,0.765625,2025->2024,year
+scaler,"robust (median, IQR), clip 3",raw + LR,0.640625,2025->2024,year
+scaler,"robust (median, IQR), clip 3",PROSPECT + LR,0.7326388888888888,2025->2024,year
+scaler,"robust (median, IQR), clip 3",Q1,0.8090277777777778,2025->2024,year
+scaler,"robust (median, IQR), clip 3",PQK,0.7361111111111112,2025->2024,year
+scaler,"robust (median, IQR), clip 3",Q4b,0.6631944444444444,2025->2024,year
+scaler,"robust (median, IQR), clip 3",Q4b no coupling,0.6423611111111112,2025->2024,year
+scaler,min-max,raw + LR,0.703125,2025->2024,year
+scaler,min-max,PROSPECT + LR,0.7795138888888888,2025->2024,year
+scaler,min-max,Q1,0.875,2025->2024,year
+scaler,min-max,PQK,0.7309027777777778,2025->2024,year
+scaler,min-max,Q4b,0.828125,2025->2024,year
+scaler,min-max,Q4b no coupling,0.8194444444444444,2025->2024,year
+spectrum,as published,logistic regression,0.7913223140495869,GH->Field,env
+spectrum,splice corrected,logistic regression,0.7975206611570248,GH->Field,env
+spectrum,splice + smoothing,logistic regression,0.7975206611570248,GH->Field,env
+spectrum,splice + absorbance log(1/R),logistic regression,0.7830578512396694,GH->Field,env
+spectrum,splice + vector norm,logistic regression,0.5991735537190083,GH->Field,env
+spectrum,splice + SNV,logistic regression,0.5991735537190083,GH->Field,env
+spectrum,splice + EMSC,logistic regression,0.737603305785124,GH->Field,env
+spectrum,splice + first derivative,logistic regression,0.7871900826446281,GH->Field,env
+spectrum,splice + smoothed derivative,logistic regression,0.8181818181818181,GH->Field,env
+scaler,none (centred),raw + LR,0.7210743801652894,GH->Field,env
+scaler,none (centred),PROSPECT + LR,0.6859504132231405,GH->Field,env
+scaler,none (centred),Q1,0.78099173553719,GH->Field,env
+scaler,none (centred),PQK,0.7727272727272727,GH->Field,env
+scaler,none (centred),Q4b,0.5888429752066116,GH->Field,env
+scaler,none (centred),Q4b no coupling,0.5909090909090909,GH->Field,env
+scaler,one global SD,raw + LR,0.762396694214876,GH->Field,env
+scaler,one global SD,PROSPECT + LR,0.7417355371900827,GH->Field,env
+scaler,one global SD,Q1,0.7603305785123967,GH->Field,env
+scaler,one global SD,PQK,0.7830578512396695,GH->Field,env
+scaler,one global SD,Q4b,0.5888429752066116,GH->Field,env
+scaler,one global SD,Q4b no coupling,0.5909090909090909,GH->Field,env
+scaler,z-score,raw + LR,0.7933884297520661,GH->Field,env
+scaler,z-score,PROSPECT + LR,0.6900826446280992,GH->Field,env
+scaler,z-score,Q1,0.6756198347107438,GH->Field,env
+scaler,z-score,PQK,0.7747933884297521,GH->Field,env
+scaler,z-score,Q4b,0.6962809917355373,GH->Field,env
+scaler,z-score,Q4b no coupling,0.6673553719008264,GH->Field,env
+scaler,"z-score, clip 3",raw + LR,0.7954545454545454,GH->Field,env
+scaler,"z-score, clip 3",PROSPECT + LR,0.6900826446280992,GH->Field,env
+scaler,"z-score, clip 3",Q1,0.6756198347107438,GH->Field,env
+scaler,"z-score, clip 3",PQK,0.7913223140495868,GH->Field,env
+scaler,"z-score, clip 3",Q4b,0.6983471074380166,GH->Field,env
+scaler,"z-score, clip 3",Q4b no coupling,0.6632231404958678,GH->Field,env
+scaler,"robust (median, IQR), clip 3",raw + LR,0.8057851239669421,GH->Field,env
+scaler,"robust (median, IQR), clip 3",PROSPECT + LR,0.7004132231404958,GH->Field,env
+scaler,"robust (median, IQR), clip 3",Q1,0.6115702479338844,GH->Field,env
+scaler,"robust (median, IQR), clip 3",PQK,0.7727272727272727,GH->Field,env
+scaler,"robust (median, IQR), clip 3",Q4b,0.5619834710743802,GH->Field,env
+scaler,"robust (median, IQR), clip 3",Q4b no coupling,0.5702479338842976,GH->Field,env
+scaler,min-max,raw + LR,0.7975206611570248,GH->Field,env
+scaler,min-max,PROSPECT + LR,0.7210743801652892,GH->Field,env
+scaler,min-max,Q1,0.5454545454545454,GH->Field,env
+scaler,min-max,PQK,0.7644628099173554,GH->Field,env
+scaler,min-max,Q4b,0.7685950413223139,GH->Field,env
+scaler,min-max,Q4b no coupling,0.7128099173553719,GH->Field,env
+spectrum,as published,logistic regression,0.8106122448979591,Field->GH,env
+spectrum,splice corrected,logistic regression,0.8040816326530612,Field->GH,env
+spectrum,splice + smoothing,logistic regression,0.8040816326530612,Field->GH,env
+spectrum,splice + absorbance log(1/R),logistic regression,0.796734693877551,Field->GH,env
+spectrum,splice + vector norm,logistic regression,0.7583673469387756,Field->GH,env
+spectrum,splice + SNV,logistic regression,0.7314285714285713,Field->GH,env
+spectrum,splice + EMSC,logistic regression,0.7583673469387756,Field->GH,env
+spectrum,splice + first derivative,logistic regression,0.8514285714285714,Field->GH,env
+spectrum,splice + smoothed derivative,logistic regression,0.8653061224489796,Field->GH,env
+scaler,none (centred),raw + LR,0.8514285714285714,Field->GH,env
+scaler,none (centred),PROSPECT + LR,0.7281632653061225,Field->GH,env
+scaler,none (centred),Q1,0.8073469387755102,Field->GH,env
+scaler,none (centred),PQK,0.7804081632653062,Field->GH,env
+scaler,none (centred),Q4b,0.7648979591836734,Field->GH,env
+scaler,none (centred),Q4b no coupling,0.7444897959183673,Field->GH,env
+scaler,one global SD,raw + LR,0.8465306122448979,Field->GH,env
+scaler,one global SD,PROSPECT + LR,0.7681632653061226,Field->GH,env
+scaler,one global SD,Q1,0.7893877551020408,Field->GH,env
+scaler,one global SD,PQK,0.7730612244897959,Field->GH,env
+scaler,one global SD,Q4b,0.7640816326530612,Field->GH,env
+scaler,one global SD,Q4b no coupling,0.743673469387755,Field->GH,env
+scaler,z-score,raw + LR,0.8040816326530612,Field->GH,env
+scaler,z-score,PROSPECT + LR,0.7306122448979592,Field->GH,env
+scaler,z-score,Q1,0.8048979591836736,Field->GH,env
+scaler,z-score,PQK,0.5453061224489796,Field->GH,env
+scaler,z-score,Q4b,0.7453061224489795,Field->GH,env
+scaler,z-score,Q4b no coupling,0.7240816326530612,Field->GH,env
+scaler,"z-score, clip 3",raw + LR,0.8040816326530612,Field->GH,env
+scaler,"z-score, clip 3",PROSPECT + LR,0.7322448979591837,Field->GH,env
+scaler,"z-score, clip 3",Q1,0.8048979591836736,Field->GH,env
+scaler,"z-score, clip 3",PQK,0.513469387755102,Field->GH,env
+scaler,"z-score, clip 3",Q4b,0.7453061224489795,Field->GH,env
+scaler,"z-score, clip 3",Q4b no coupling,0.7240816326530612,Field->GH,env
+scaler,"robust (median, IQR), clip 3",raw + LR,0.8097959183673469,Field->GH,env
+scaler,"robust (median, IQR), clip 3",PROSPECT + LR,0.7322448979591837,Field->GH,env
+scaler,"robust (median, IQR), clip 3",Q1,0.7910204081632654,Field->GH,env
+scaler,"robust (median, IQR), clip 3",PQK,0.6465306122448979,Field->GH,env
+scaler,"robust (median, IQR), clip 3",Q4b,0.7526530612244897,Field->GH,env
+scaler,"robust (median, IQR), clip 3",Q4b no coupling,0.7208163265306122,Field->GH,env
+scaler,min-max,raw + LR,0.8122448979591836,Field->GH,env
+scaler,min-max,PROSPECT + LR,0.7428571428571429,Field->GH,env
+scaler,min-max,Q1,0.8367346938775511,Field->GH,env
+scaler,min-max,PQK,0.7355102040816326,Field->GH,env
+scaler,min-max,Q4b,0.7722448979591836,Field->GH,env
+scaler,min-max,Q4b no coupling,0.7575510204081632,Field->GH,env

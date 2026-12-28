@@ -1,0 +1,99 @@
+
+== cross-year AUC over C
+C   kind                  rep       scaler  0.001   0.01    0.1    1.0   10.0  100.0  1000.0
+0   year                  raw  per channel  0.721  0.724  0.713  0.666  0.593  0.464   0.433
+1   year                  raw    one scale  0.778  0.774  0.748  0.695  0.648  0.504   0.453
+2   year      PROSPECT traits  per channel  0.811  0.810  0.788  0.716  0.636  0.610   0.601
+3   year      PROSPECT traits    one scale  0.813  0.805  0.771  0.714  0.652  0.609   0.602
+4   year            8 windows  per channel  0.636  0.645  0.664  0.639  0.610  0.568   0.553
+5   year            8 windows    one scale  0.732  0.724  0.705  0.676  0.640  0.587   0.553
+6   year          SNV windows  per channel  0.604  0.594  0.573  0.554  0.510  0.513   0.520
+7   year          SNV windows    one scale  0.602  0.610  0.628  0.591  0.549  0.525   0.518
+8   year     first derivative  per channel  0.711  0.698  0.647  0.553  0.530  0.537   0.538
+9   year     first derivative    one scale  0.698  0.697  0.694  0.662  0.643  0.628   0.624
+10  year  smoothed derivative  per channel  0.694  0.674  0.614  0.504  0.481  0.486   0.473
+11  year  smoothed derivative    one scale  0.704  0.702  0.695  0.665  0.642  0.599   0.598
+12  year        EMSC spectrum  per channel  0.725  0.698  0.664  0.601  0.516  0.525   0.546
+13  year        EMSC spectrum    one scale  0.643  0.647  0.631  0.618  0.528  0.529   0.544
+14  year              wavelet  per channel  0.714  0.697  0.657  0.557  0.528  0.528   0.534
+15  year              wavelet    one scale  0.701  0.701  0.692  0.647  0.617  0.571   0.574
+16  year             8 ratios  per channel  0.645  0.648  0.644  0.639  0.642  0.639   0.629
+17  year             8 ratios    one scale  0.583  0.583  0.585  0.585  0.708  0.677   0.635
+
+== all shifts
+kind            mode                  map        input   LODO    env   year
+0              C = 1             8 ratios    one scale  0.767  0.688  0.585
+1              C = 1             8 ratios  per channel  0.599  0.770  0.639
+2              C = 1            8 windows    one scale  0.794  0.851  0.676
+3              C = 1            8 windows  per channel  0.796  0.844  0.639
+4              C = 1        EMSC spectrum    one scale  0.702  0.777  0.618
+5              C = 1        EMSC spectrum  per channel  0.732  0.796  0.601
+6              C = 1      PROSPECT traits    one scale  0.746  0.787  0.714
+7              C = 1      PROSPECT traits  per channel  0.759  0.798  0.716
+8              C = 1          SNV windows    one scale  0.704  0.729  0.591
+9              C = 1          SNV windows  per channel  0.705  0.707  0.554
+10             C = 1     first derivative    one scale  0.822  0.855  0.662
+11             C = 1     first derivative  per channel  0.799  0.870  0.553
+12             C = 1                  raw    one scale  0.796  0.850  0.695
+13             C = 1                  raw  per channel  0.802  0.856  0.666
+14             C = 1  smoothed derivative    one scale  0.820  0.856  0.665
+15             C = 1  smoothed derivative  per channel  0.818  0.855  0.504
+16             C = 1              wavelet    one scale  0.818  0.852  0.647
+17             C = 1              wavelet  per channel  0.813  0.874  0.557
+18    C by source CV             8 ratios    one scale  0.750  0.730  0.636
+19    C by source CV             8 ratios  per channel  0.619  0.729  0.660
+20    C by source CV            8 windows    one scale  0.724  0.801  0.671
+21    C by source CV            8 windows  per channel  0.744  0.816  0.604
+22    C by source CV        EMSC spectrum    one scale  0.739  0.775  0.582
+23    C by source CV        EMSC spectrum  per channel  0.730  0.830  0.605
+24    C by source CV      PROSPECT traits    one scale  0.808  0.809  0.735
+25    C by source CV      PROSPECT traits  per channel  0.824  0.817  0.757
+26    C by source CV          SNV windows    one scale  0.664  0.658  0.569
+27    C by source CV          SNV windows  per channel  0.657  0.670  0.571
+28    C by source CV     first derivative    one scale  0.790  0.833  0.661
+29    C by source CV     first derivative  per channel  0.818  0.841  0.566
+30    C by source CV                  raw    one scale  0.739  0.810  0.726
+31    C by source CV                  raw  per channel  0.740  0.809  0.638
+32    C by source CV  smoothed derivative    one scale  0.784  0.832  0.642
+33    C by source CV  smoothed derivative  per channel  0.772  0.835  0.543
+34    C by source CV              wavelet    one scale  0.788  0.830  0.622
+35    C by source CV              wavelet  per channel  0.875  0.845  0.569
+
+== tests, cross-year
+                          family                    a                    b  auc_a  auc_b   diff     lo     hi      p  p_holm
+0                   scale, C = 1                  raw          per channel  0.695  0.666  0.028 -0.005  0.059  0.038   0.154
+1                   scale, C = 1      PROSPECT traits          per channel  0.714  0.716 -0.002 -0.026  0.024  0.859   0.859
+2                   scale, C = 1            8 windows          per channel  0.676  0.639  0.037  0.006  0.067  0.004   0.022
+3                   scale, C = 1          SNV windows          per channel  0.591  0.554  0.037  0.012  0.068  0.000   0.002
+4                   scale, C = 1     first derivative          per channel  0.662  0.553  0.109  0.048  0.170  0.000   0.003
+5                   scale, C = 1  smoothed derivative          per channel  0.665  0.504  0.161  0.087  0.235  0.000   0.002
+6                   scale, C = 1        EMSC spectrum          per channel  0.618  0.601  0.017 -0.024  0.063  0.348   0.697
+7                   scale, C = 1              wavelet          per channel  0.647  0.557  0.090  0.027  0.155  0.001   0.004
+8                   scale, C = 1             8 ratios          per channel  0.585  0.639 -0.054 -0.112  0.008  0.080   0.239
+9            H1 one scale, C = 1                  raw     first derivative  0.695  0.662  0.033 -0.019  0.080  0.206   0.412
+10           H1 one scale, C = 1                  raw  smoothed derivative  0.695  0.665  0.030 -0.023  0.078  0.254   0.412
+11           H1 one scale, C = 1                  raw        EMSC spectrum  0.695  0.618  0.077  0.004  0.144  0.043   0.215
+12           H1 one scale, C = 1                  raw             8 ratios  0.695  0.585  0.110  0.019  0.192  0.029   0.174
+13           H1 one scale, C = 1      PROSPECT traits     first derivative  0.714  0.662  0.052 -0.003  0.109  0.058   0.233
+14           H1 one scale, C = 1      PROSPECT traits  smoothed derivative  0.714  0.665  0.049 -0.007  0.107  0.085   0.254
+15           H1 one scale, C = 1      PROSPECT traits        EMSC spectrum  0.714  0.618  0.096  0.025  0.165  0.007   0.049
+16           H1 one scale, C = 1      PROSPECT traits             8 ratios  0.714  0.585  0.129  0.053  0.200  0.005   0.038
+17         scale, C by source CV                  raw          per channel  0.726  0.638  0.087  0.037  0.139  0.000   0.002
+18         scale, C by source CV      PROSPECT traits          per channel  0.735  0.757 -0.022 -0.047  0.004  0.045   0.136
+19         scale, C by source CV            8 windows          per channel  0.671  0.604  0.067  0.030  0.103  0.001   0.006
+20         scale, C by source CV          SNV windows          per channel  0.569  0.571 -0.002 -0.032  0.031  0.911   0.911
+21         scale, C by source CV     first derivative          per channel  0.661  0.566  0.096  0.029  0.166  0.007   0.045
+22         scale, C by source CV  smoothed derivative          per channel  0.642  0.543  0.100  0.033  0.165  0.002   0.016
+23         scale, C by source CV        EMSC spectrum          per channel  0.582  0.605 -0.023 -0.068  0.022  0.246   0.491
+24         scale, C by source CV              wavelet          per channel  0.622  0.569  0.053  0.001  0.108  0.031   0.125
+25         scale, C by source CV             8 ratios          per channel  0.636  0.660 -0.024 -0.046  0.001  0.013   0.067
+26  H1 one scale, C by source CV                  raw     first derivative  0.726  0.661  0.064  0.008  0.115  0.034   0.102
+27  H1 one scale, C by source CV                  raw  smoothed derivative  0.726  0.642  0.083  0.016  0.150  0.024   0.097
+28  H1 one scale, C by source CV                  raw        EMSC spectrum  0.726  0.582  0.144  0.055  0.237  0.003   0.021
+29  H1 one scale, C by source CV                  raw             8 ratios  0.726  0.636  0.089 -0.008  0.182  0.087   0.102
+30  H1 one scale, C by source CV      PROSPECT traits     first derivative  0.735  0.661  0.074  0.024  0.122  0.007   0.037
+31  H1 one scale, C by source CV      PROSPECT traits  smoothed derivative  0.735  0.642  0.093  0.032  0.153  0.006   0.036
+32  H1 one scale, C by source CV      PROSPECT traits        EMSC spectrum  0.735  0.582  0.154  0.077  0.229  0.000   0.004
+33  H1 one scale, C by source CV      PROSPECT traits             8 ratios  0.735  0.636  0.099  0.005  0.182  0.040   0.102
+34            H2 vs simple model                   Q1    traits, one scale  0.727  0.714  0.013 -0.041  0.067  0.578   0.578
+35            H2 vs simple model                  Q4b    traits, one scale  0.787  0.714  0.074 -0.027  0.176  0.111   0.222

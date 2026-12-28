@@ -10,18 +10,20 @@ Dữ liệu gồm 114 phổ lá, chia 4 nhóm theo năm và môi trường.
 |---|---|---|---|
 | [Data/](Data/) | Dữ liệu phổ gốc | | |
 | [Paper/](Paper/) | Bài báo gốc | | |
-| [Paper/acm_draft/](Paper/acm_draft/) | Bản thảo bài báo của nhóm (mẫu ACM sigconf, tiếng Anh); xem nhanh: [PDF](Paper/ACM_draft_preview.pdf). Nhánh `overleaf` chỉ chứa thư mục này để mở trên Overleaf | | [figures](Paper/acm_draft/figures/) |
+| [Paper/acm_draft/](Paper/acm_draft/) | Bản thảo bài báo của nhóm (mẫu ACM sigconf, tiếng Anh); xem nhanh: [PDF](Paper/ACM_draft_P04.pdf). Nhánh `overleaf` chỉ chứa thư mục này để mở trên Overleaf | | [figures](Paper/acm_draft/figures/) |
 | [Pipeline 01](Pipeline/Pipeline_01_Spectral_Baselines/README.md) | Các mô hình cơ sở | [PLAN](Pipeline/Pipeline_01_Spectral_Baselines/PLAN.md) | [figures](Pipeline/Pipeline_01_Spectral_Baselines/results/figures/) |
 | [Pipeline 02](Pipeline/Pipeline_02_DomainShift_Quantum/README.md) | Dịch chuyển miền và học máy lượng tử | [PLAN](Pipeline/Pipeline_02_DomainShift_Quantum/PLAN.md) | [figures](Pipeline/Pipeline_02_DomainShift_Quantum/results/figures/) |
 | [Pipeline 03](Pipeline/Pipeline_03_Physics_ReliableShift/README.md) | Đặc trưng vật lý (PROSPECT), cổng rủi ro, few-shot | [PLAN](Pipeline/Pipeline_03_Physics_ReliableShift/PLAN.md) | [figures](Pipeline/Pipeline_03_Physics_ReliableShift/results/figures/) |
+| [Pipeline 04](Pipeline/Pipeline_04_Quantum_ShiftFeatures/README.md) | Kiểm định lại H1–H3: mạch lượng tử thiết kế cho dịch chuyển miền, đối chứng cổ điển, ML/DL mạnh | [PLAN](Pipeline/Pipeline_04_Quantum_ShiftFeatures/PLAN.md), [PROTOCOL](Pipeline/Pipeline_04_Quantum_ShiftFeatures/PROTOCOL.md) | [figures](Pipeline/Pipeline_04_Quantum_ShiftFeatures/results/figures/) |
 
-Pipeline 03 dùng lại mã của Pipeline 02, nên hai thư mục phải nằm cạnh nhau. Cách chạy có trong README của từng pipeline.
+Pipeline 03 dùng lại mã của Pipeline 02, Pipeline 04 dùng lại mã của cả hai, nên các thư mục phải nằm cạnh nhau. Cách chạy có trong README của từng pipeline.
 
 ## Kết quả chính
 
 - Chuyển năm vẫn chưa giải quyết được. Giữ biên độ phản xạ giúp một phần: hồi quy logistic đạt AUC 0,716 trên 7 tham số PROSPECT và 0,664 trên phổ thô.
-- Chuyển môi trường cải thiện được nhờ căn chỉnh bằng phổ đích không nhãn.
-- Chưa thấy lợi thế của mô hình lượng tử so với đối chứng cổ điển.
+- Chuyển môi trường cải thiện được nhờ căn chỉnh bằng phổ đích không nhãn, chủ yếu khi đầu vào là đạo hàm.
+- Chưa thấy lợi thế lượng tử: bản đồ chuỗi spin đạt AUC chuyển năm 0,787 (0,802 khi điều chuẩn mạnh), còn hồi quy logistic điều chuẩn mạnh trên đặc trưng PROSPECT đạt 0,807 (phân tích hậu nghiệm).
+- SpectralFormer + đạo hàm + phổ đích không nhãn đạt 0,826 khi chuyển năm; kết quả hậu nghiệm, cần mùa vụ mới để xác nhận.
 - Giới hạn lớn nhất: chỉ có 4 nhóm và một cặp năm.
 
 ## Nguồn và giấy phép

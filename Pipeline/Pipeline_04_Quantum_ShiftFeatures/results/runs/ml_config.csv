@@ -1,0 +1,481 @@
+task,map,input,mode,config,source_cv
+2024_GH->2025_GH,PLS-DA,traits,A,0,1.0
+2024_GH->2025_GH,PLS-DA,traits,B,0,1.0
+2025_GH->2024_GH,PLS-DA,traits,A,2,0.8930555555555556
+2025_GH->2024_GH,PLS-DA,traits,B,2,0.8847222222222223
+2024_Field->2025_Field,PLS-DA,traits,A,1,0.8888888888888888
+2024_Field->2025_Field,PLS-DA,traits,B,1,0.8888888888888888
+2025_Field->2024_Field,PLS-DA,traits,A,1,0.9166666666666666
+2025_Field->2024_Field,PLS-DA,traits,B,2,0.9166666666666665
+2024_GH->2024_Field,PLS-DA,traits,A,0,1.0
+2024_GH->2024_Field,PLS-DA,traits,B,0,1.0
+2024_Field->2024_GH,PLS-DA,traits,A,1,0.8888888888888888
+2024_Field->2024_GH,PLS-DA,traits,B,1,0.8888888888888888
+2025_GH->2025_Field,PLS-DA,traits,A,2,0.8930555555555556
+2025_GH->2025_Field,PLS-DA,traits,B,2,0.8847222222222223
+2025_Field->2025_GH,PLS-DA,traits,A,1,0.9166666666666666
+2025_Field->2025_GH,PLS-DA,traits,B,2,0.9166666666666665
+LODO->2024_GH,PLS-DA,traits,A,0,0.7618283973955051
+LODO->2024_GH,PLS-DA,traits,B,0,0.7643259469299166
+LODO->2024_Field,PLS-DA,traits,A,0,0.8172733319330672
+LODO->2024_Field,PLS-DA,traits,B,0,0.8242046488832877
+LODO->2025_GH,PLS-DA,traits,A,0,0.9057407407407407
+LODO->2025_GH,PLS-DA,traits,B,0,0.8967592592592593
+LODO->2025_Field,PLS-DA,traits,A,0,0.8131607505426031
+LODO->2025_Field,PLS-DA,traits,B,0,0.8104214800812154
+2024->2025,PLS-DA,traits,A,3,0.9722222222222221
+2024->2025,PLS-DA,traits,B,2,0.96875
+2025->2024,PLS-DA,traits,A,3,0.7822778827977315
+2025->2024,PLS-DA,traits,B,3,0.7649905482041588
+GH->Field,PLS-DA,traits,A,0,0.8134714345725687
+GH->Field,PLS-DA,traits,B,0,0.8191425120772946
+Field->GH,PLS-DA,traits,A,0,0.8366666666666667
+Field->GH,PLS-DA,traits,B,0,0.8616666666666667
+2024_GH->2025_GH,SVM-RBF,traits,A,0,1.0
+2024_GH->2025_GH,SVM-RBF,traits,B,0,1.0
+2025_GH->2024_GH,SVM-RBF,traits,A,8,0.9152777777777779
+2025_GH->2024_GH,SVM-RBF,traits,B,8,0.9152777777777779
+2024_Field->2025_Field,SVM-RBF,traits,A,10,0.9444444444444444
+2024_Field->2025_Field,SVM-RBF,traits,B,6,0.9444444444444444
+2025_Field->2024_Field,SVM-RBF,traits,A,8,0.9583333333333333
+2025_Field->2024_Field,SVM-RBF,traits,B,8,0.9583333333333333
+2024_GH->2024_Field,SVM-RBF,traits,A,0,1.0
+2024_GH->2024_Field,SVM-RBF,traits,B,0,1.0
+2024_Field->2024_GH,SVM-RBF,traits,A,10,0.9444444444444444
+2024_Field->2024_GH,SVM-RBF,traits,B,6,0.9444444444444444
+2025_GH->2025_Field,SVM-RBF,traits,A,8,0.9152777777777779
+2025_GH->2025_Field,SVM-RBF,traits,B,8,0.9152777777777779
+2025_Field->2025_GH,SVM-RBF,traits,A,8,0.9583333333333333
+2025_Field->2025_GH,SVM-RBF,traits,B,8,0.9583333333333333
+LODO->2024_GH,SVM-RBF,traits,A,0,0.7578649443394245
+LODO->2024_GH,SVM-RBF,traits,B,0,0.7618054680389273
+LODO->2024_Field,SVM-RBF,traits,A,0,0.8164604774907231
+LODO->2024_Field,SVM-RBF,traits,B,0,0.8202411958272071
+LODO->2025_GH,SVM-RBF,traits,A,0,0.9057407407407407
+LODO->2025_GH,SVM-RBF,traits,B,2,0.9109259259259259
+LODO->2025_Field,SVM-RBF,traits,A,0,0.8137908702653504
+LODO->2025_Field,SVM-RBF,traits,B,2,0.8098176153469159
+2024->2025,SVM-RBF,traits,A,13,0.9791666666666666
+2024->2025,SVM-RBF,traits,B,10,0.9861111111111112
+2025->2024,SVM-RBF,traits,A,0,0.72703213610586
+2025->2024,SVM-RBF,traits,B,1,0.7323062381852552
+GH->Field,SVM-RBF,traits,A,0,0.8093625288804873
+GH->Field,SVM-RBF,traits,B,0,0.8181973324931737
+Field->GH,SVM-RBF,traits,A,0,0.8416666666666667
+Field->GH,SVM-RBF,traits,B,1,0.8586111111111111
+2024_GH->2025_GH,Random Forest,traits,A,0,1.0
+2024_GH->2025_GH,Random Forest,traits,B,0,1.0
+2025_GH->2024_GH,Random Forest,traits,A,3,0.8527777777777777
+2025_GH->2024_GH,Random Forest,traits,B,3,0.8527777777777777
+2024_Field->2025_Field,Random Forest,traits,A,0,0.9166666666666667
+2024_Field->2025_Field,Random Forest,traits,B,0,0.9166666666666667
+2025_Field->2024_Field,Random Forest,traits,A,0,0.75
+2025_Field->2024_Field,Random Forest,traits,B,0,0.75
+2024_GH->2024_Field,Random Forest,traits,A,0,1.0
+2024_GH->2024_Field,Random Forest,traits,B,0,1.0
+2024_Field->2024_GH,Random Forest,traits,A,0,0.9166666666666667
+2024_Field->2024_GH,Random Forest,traits,B,0,0.9166666666666667
+2025_GH->2025_Field,Random Forest,traits,A,3,0.8527777777777777
+2025_GH->2025_Field,Random Forest,traits,B,3,0.8527777777777777
+2025_Field->2025_GH,Random Forest,traits,A,0,0.75
+2025_Field->2025_GH,Random Forest,traits,B,0,0.75
+LODO->2024_GH,Random Forest,traits,A,1,0.5928945249597424
+LODO->2024_GH,Random Forest,traits,B,1,0.6473258419099629
+LODO->2024_Field,Random Forest,traits,A,1,0.7846844150388574
+LODO->2024_Field,Random Forest,traits,B,1,0.7719537212070293
+LODO->2025_GH,Random Forest,traits,A,1,0.9080555555555556
+LODO->2025_GH,Random Forest,traits,B,1,0.9062962962962962
+LODO->2025_Field,Random Forest,traits,A,0,0.6869398935797802
+LODO->2025_Field,Random Forest,traits,B,0,0.760904571868655
+2024->2025,Random Forest,traits,A,1,0.9305555555555556
+2024->2025,Random Forest,traits,B,2,0.9600694444444444
+2025->2024,Random Forest,traits,A,0,0.6712854442344045
+2025->2024,Random Forest,traits,B,0,0.6771550094517957
+GH->Field,Random Forest,traits,A,0,0.6536048099138836
+GH->Field,Random Forest,traits,B,1,0.7356450850661627
+Field->GH,Random Forest,traits,A,1,0.7969444444444445
+Field->GH,Random Forest,traits,B,3,0.8525
+2024_GH->2025_GH,XGBoost,traits,A,0,1.0
+2024_GH->2025_GH,XGBoost,traits,B,0,1.0
+2025_GH->2024_GH,XGBoost,traits,A,7,0.8680555555555556
+2025_GH->2024_GH,XGBoost,traits,B,7,0.8680555555555556
+2024_Field->2025_Field,XGBoost,traits,A,3,0.9444444444444444
+2024_Field->2025_Field,XGBoost,traits,B,3,0.9444444444444444
+2025_Field->2024_Field,XGBoost,traits,A,0,0.75
+2025_Field->2024_Field,XGBoost,traits,B,0,0.75
+2024_GH->2024_Field,XGBoost,traits,A,0,1.0
+2024_GH->2024_Field,XGBoost,traits,B,0,1.0
+2024_Field->2024_GH,XGBoost,traits,A,3,0.9444444444444444
+2024_Field->2024_GH,XGBoost,traits,B,3,0.9444444444444444
+2025_GH->2025_Field,XGBoost,traits,A,7,0.8680555555555556
+2025_GH->2025_Field,XGBoost,traits,B,7,0.8680555555555556
+2025_Field->2025_GH,XGBoost,traits,A,0,0.75
+2025_Field->2025_GH,XGBoost,traits,B,0,0.75
+LODO->2024_GH,XGBoost,traits,A,4,0.5996779388083737
+LODO->2024_GH,XGBoost,traits,B,0,0.6623819400686131
+LODO->2024_Field,XGBoost,traits,A,4,0.7517813134495555
+LODO->2024_Field,XGBoost,traits,B,0,0.7714547013932648
+LODO->2025_GH,XGBoost,traits,A,0,0.8912499999999999
+LODO->2025_GH,XGBoost,traits,B,0,0.8964351851851853
+LODO->2025_Field,XGBoost,traits,A,0,0.6720861338654345
+LODO->2025_Field,XGBoost,traits,B,7,0.7704788909892879
+2024->2025,XGBoost,traits,A,2,0.9322916666666667
+2024->2025,XGBoost,traits,B,0,0.96875
+2025->2024,XGBoost,traits,A,2,0.6851890359168241
+2025->2024,XGBoost,traits,B,3,0.6950661625708885
+GH->Field,XGBoost,traits,A,0,0.6994197647553035
+GH->Field,XGBoost,traits,B,3,0.750006563747112
+Field->GH,XGBoost,traits,A,5,0.7228472222222222
+Field->GH,XGBoost,traits,B,4,0.8388194444444446
+2024_GH->2025_GH,Gaussian process,traits,A,0,
+2024_GH->2025_GH,Gaussian process,traits,B,0,
+2025_GH->2024_GH,Gaussian process,traits,A,0,
+2025_GH->2024_GH,Gaussian process,traits,B,0,
+2024_Field->2025_Field,Gaussian process,traits,A,0,
+2024_Field->2025_Field,Gaussian process,traits,B,0,
+2025_Field->2024_Field,Gaussian process,traits,A,0,
+2025_Field->2024_Field,Gaussian process,traits,B,0,
+2024_GH->2024_Field,Gaussian process,traits,A,0,
+2024_GH->2024_Field,Gaussian process,traits,B,0,
+2024_Field->2024_GH,Gaussian process,traits,A,0,
+2024_Field->2024_GH,Gaussian process,traits,B,0,
+2025_GH->2025_Field,Gaussian process,traits,A,0,
+2025_GH->2025_Field,Gaussian process,traits,B,0,
+2025_Field->2025_GH,Gaussian process,traits,A,0,
+2025_Field->2025_GH,Gaussian process,traits,B,0,
+LODO->2024_GH,Gaussian process,traits,A,0,
+LODO->2024_GH,Gaussian process,traits,B,0,
+LODO->2024_Field,Gaussian process,traits,A,0,
+LODO->2024_Field,Gaussian process,traits,B,0,
+LODO->2025_GH,Gaussian process,traits,A,0,
+LODO->2025_GH,Gaussian process,traits,B,0,
+LODO->2025_Field,Gaussian process,traits,A,0,
+LODO->2025_Field,Gaussian process,traits,B,0,
+2024->2025,Gaussian process,traits,A,0,
+2024->2025,Gaussian process,traits,B,0,
+2025->2024,Gaussian process,traits,A,0,
+2025->2024,Gaussian process,traits,B,0,
+GH->Field,Gaussian process,traits,A,0,
+GH->Field,Gaussian process,traits,B,0,
+Field->GH,Gaussian process,traits,A,0,
+Field->GH,Gaussian process,traits,B,0,
+2024_GH->2025_GH,PLS-DA,amplitude,A,0,1.0
+2024_GH->2025_GH,PLS-DA,amplitude,B,0,1.0
+2025_GH->2024_GH,PLS-DA,amplitude,A,4,0.888888888888889
+2025_GH->2024_GH,PLS-DA,amplitude,B,4,0.8819444444444445
+2024_Field->2025_Field,PLS-DA,amplitude,A,1,0.8888888888888888
+2024_Field->2025_Field,PLS-DA,amplitude,B,1,0.8888888888888888
+2025_Field->2024_Field,PLS-DA,amplitude,A,3,0.9583333333333334
+2025_Field->2024_Field,PLS-DA,amplitude,B,3,0.9166666666666667
+2024_GH->2024_Field,PLS-DA,amplitude,A,0,1.0
+2024_GH->2024_Field,PLS-DA,amplitude,B,0,1.0
+2024_Field->2024_GH,PLS-DA,amplitude,A,1,0.8888888888888888
+2024_Field->2024_GH,PLS-DA,amplitude,B,1,0.8888888888888888
+2025_GH->2025_Field,PLS-DA,amplitude,A,4,0.888888888888889
+2025_GH->2025_Field,PLS-DA,amplitude,B,4,0.8819444444444445
+2025_Field->2025_GH,PLS-DA,amplitude,A,3,0.9583333333333334
+2025_Field->2025_GH,PLS-DA,amplitude,B,3,0.9166666666666667
+LODO->2024_GH,PLS-DA,amplitude,A,0,0.74120387873696
+LODO->2024_GH,PLS-DA,amplitude,B,0,0.7404402086396416
+LODO->2024_Field,PLS-DA,amplitude,A,1,0.7713752362948959
+LODO->2024_Field,PLS-DA,amplitude,B,0,0.7647437513127494
+LODO->2025_GH,PLS-DA,amplitude,A,2,0.898611111111111
+LODO->2025_GH,PLS-DA,amplitude,B,3,0.9012037037037037
+LODO->2025_Field,PLS-DA,amplitude,A,1,0.7732050339564517
+LODO->2025_Field,PLS-DA,amplitude,B,1,0.7439744801512287
+2024->2025,PLS-DA,amplitude,A,3,0.9791666666666667
+2024->2025,PLS-DA,amplitude,B,1,0.9652777777777777
+2025->2024,PLS-DA,amplitude,A,0,0.8283175803402646
+2025->2024,PLS-DA,amplitude,B,0,0.8302079395085065
+GH->Field,PLS-DA,amplitude,A,1,0.7295408002520478
+GH->Field,PLS-DA,amplitude,B,1,0.7253925120772946
+Field->GH,PLS-DA,amplitude,A,0,0.8065277777777777
+Field->GH,PLS-DA,amplitude,B,0,0.7661111111111112
+2024_GH->2025_GH,SVM-RBF,amplitude,A,0,1.0
+2024_GH->2025_GH,SVM-RBF,amplitude,B,0,1.0
+2025_GH->2024_GH,SVM-RBF,amplitude,A,9,0.9208333333333334
+2025_GH->2024_GH,SVM-RBF,amplitude,B,8,0.9305555555555556
+2024_Field->2025_Field,SVM-RBF,amplitude,A,13,0.9166666666666667
+2024_Field->2025_Field,SVM-RBF,amplitude,B,13,0.9444444444444444
+2025_Field->2024_Field,SVM-RBF,amplitude,A,10,1.0
+2025_Field->2024_Field,SVM-RBF,amplitude,B,10,1.0
+2024_GH->2024_Field,SVM-RBF,amplitude,A,0,1.0
+2024_GH->2024_Field,SVM-RBF,amplitude,B,0,1.0
+2024_Field->2024_GH,SVM-RBF,amplitude,A,13,0.9166666666666667
+2024_Field->2024_GH,SVM-RBF,amplitude,B,13,0.9444444444444444
+2025_GH->2025_Field,SVM-RBF,amplitude,A,9,0.9208333333333334
+2025_GH->2025_Field,SVM-RBF,amplitude,B,8,0.9305555555555556
+2025_Field->2025_GH,SVM-RBF,amplitude,A,10,1.0
+2025_Field->2025_GH,SVM-RBF,amplitude,B,10,1.0
+LODO->2024_GH,SVM-RBF,amplitude,A,0,0.7479426591052301
+LODO->2024_GH,SVM-RBF,amplitude,B,0,0.737289610025905
+LODO->2024_Field,SVM-RBF,amplitude,A,5,0.8206262689911082
+LODO->2024_Field,SVM-RBF,amplitude,B,3,0.7912490373170903
+LODO->2025_GH,SVM-RBF,amplitude,A,9,0.9312037037037038
+LODO->2025_GH,SVM-RBF,amplitude,B,8,0.883425925925926
+LODO->2025_Field,SVM-RBF,amplitude,A,1,0.7737432612196317
+LODO->2025_Field,SVM-RBF,amplitude,B,2,0.7586335153679199
+2024->2025,SVM-RBF,amplitude,A,9,0.9895833333333333
+2024->2025,SVM-RBF,amplitude,B,8,0.9652777777777778
+2025->2024,SVM-RBF,amplitude,A,4,0.8070982986767485
+2025->2024,SVM-RBF,amplitude,B,0,0.8283175803402646
+GH->Field,SVM-RBF,amplitude,A,1,0.7385856437723167
+GH->Field,SVM-RBF,amplitude,B,2,0.7253728208359588
+Field->GH,SVM-RBF,amplitude,A,1,0.8377777777777778
+Field->GH,SVM-RBF,amplitude,B,0,0.7711111111111112
+2024_GH->2025_GH,Random Forest,amplitude,A,0,1.0
+2024_GH->2025_GH,Random Forest,amplitude,B,0,1.0
+2025_GH->2024_GH,Random Forest,amplitude,A,2,0.8486111111111112
+2025_GH->2024_GH,Random Forest,amplitude,B,2,0.8486111111111112
+2024_Field->2025_Field,Random Forest,amplitude,A,3,0.9166666666666667
+2024_Field->2025_Field,Random Forest,amplitude,B,3,0.9166666666666667
+2025_Field->2024_Field,Random Forest,amplitude,A,2,0.8333333333333334
+2025_Field->2024_Field,Random Forest,amplitude,B,2,0.8333333333333334
+2024_GH->2024_Field,Random Forest,amplitude,A,0,1.0
+2024_GH->2024_Field,Random Forest,amplitude,B,0,1.0
+2024_Field->2024_GH,Random Forest,amplitude,A,3,0.9166666666666667
+2024_Field->2024_GH,Random Forest,amplitude,B,3,0.9166666666666667
+2025_GH->2025_Field,Random Forest,amplitude,A,2,0.8486111111111112
+2025_GH->2025_Field,Random Forest,amplitude,B,2,0.8486111111111112
+2025_Field->2025_GH,Random Forest,amplitude,A,2,0.8333333333333334
+2025_Field->2025_GH,Random Forest,amplitude,B,2,0.8333333333333334
+LODO->2024_GH,Random Forest,amplitude,A,1,0.6934450045508647
+LODO->2024_GH,Random Forest,amplitude,B,3,0.6876699572918854
+LODO->2024_Field,Random Forest,amplitude,A,1,0.7522003430651824
+LODO->2024_Field,Random Forest,amplitude,B,1,0.7640390674228104
+LODO->2025_GH,Random Forest,amplitude,A,0,0.9212962962962963
+LODO->2025_GH,Random Forest,amplitude,B,3,0.882962962962963
+LODO->2025_Field,Random Forest,amplitude,A,0,0.7016514387733669
+LODO->2025_Field,Random Forest,amplitude,B,1,0.697061191626409
+2024->2025,Random Forest,amplitude,A,0,0.951388888888889
+2024->2025,Random Forest,amplitude,B,3,0.9583333333333333
+2025->2024,Random Forest,amplitude,A,3,0.827249527410208
+2025->2024,Random Forest,amplitude,B,1,0.8126465028355387
+GH->Field,Random Forest,amplitude,A,2,0.5918399495904221
+GH->Field,Random Forest,amplitude,B,1,0.636447174963243
+Field->GH,Random Forest,amplitude,A,3,0.815
+Field->GH,Random Forest,amplitude,B,2,0.7582638888888888
+2024_GH->2025_GH,XGBoost,amplitude,A,0,1.0
+2024_GH->2025_GH,XGBoost,amplitude,B,0,1.0
+2025_GH->2024_GH,XGBoost,amplitude,A,3,0.9000000000000001
+2025_GH->2024_GH,XGBoost,amplitude,B,3,0.9000000000000001
+2024_Field->2025_Field,XGBoost,amplitude,A,0,0.9444444444444444
+2024_Field->2025_Field,XGBoost,amplitude,B,0,0.9444444444444444
+2025_Field->2024_Field,XGBoost,amplitude,A,2,0.75
+2025_Field->2024_Field,XGBoost,amplitude,B,2,0.75
+2024_GH->2024_Field,XGBoost,amplitude,A,0,1.0
+2024_GH->2024_Field,XGBoost,amplitude,B,0,1.0
+2024_Field->2024_GH,XGBoost,amplitude,A,0,0.9444444444444444
+2024_Field->2024_GH,XGBoost,amplitude,B,0,0.9444444444444444
+2025_GH->2025_Field,XGBoost,amplitude,A,3,0.9000000000000001
+2025_GH->2025_Field,XGBoost,amplitude,B,3,0.9000000000000001
+2025_Field->2025_GH,XGBoost,amplitude,A,2,0.75
+2025_Field->2025_GH,XGBoost,amplitude,B,2,0.75
+LODO->2024_GH,XGBoost,amplitude,A,6,0.704533186305398
+LODO->2024_GH,XGBoost,amplitude,B,1,0.6731836798991808
+LODO->2024_Field,XGBoost,amplitude,A,0,0.7913137996219282
+LODO->2024_Field,XGBoost,amplitude,B,2,0.7987285584261009
+LODO->2025_GH,XGBoost,amplitude,A,4,0.9026851851851851
+LODO->2025_GH,XGBoost,amplitude,B,0,0.8688425925925926
+LODO->2025_Field,XGBoost,amplitude,A,1,0.689937338094238
+LODO->2025_Field,XGBoost,amplitude,B,3,0.7348246166771687
+2024->2025,XGBoost,amplitude,A,0,0.9652777777777778
+2024->2025,XGBoost,amplitude,B,0,0.9600694444444444
+2025->2024,XGBoost,amplitude,A,4,0.8213799621928166
+2025->2024,XGBoost,amplitude,B,0,0.7849621928166352
+GH->Field,XGBoost,amplitude,A,2,0.6295158580130225
+GH->Field,XGBoost,amplitude,B,3,0.6996429321571098
+Field->GH,XGBoost,amplitude,A,4,0.7825694444444444
+Field->GH,XGBoost,amplitude,B,4,0.7206944444444444
+2024_GH->2025_GH,Gaussian process,amplitude,A,0,
+2024_GH->2025_GH,Gaussian process,amplitude,B,0,
+2025_GH->2024_GH,Gaussian process,amplitude,A,0,
+2025_GH->2024_GH,Gaussian process,amplitude,B,0,
+2024_Field->2025_Field,Gaussian process,amplitude,A,0,
+2024_Field->2025_Field,Gaussian process,amplitude,B,0,
+2025_Field->2024_Field,Gaussian process,amplitude,A,0,
+2025_Field->2024_Field,Gaussian process,amplitude,B,0,
+2024_GH->2024_Field,Gaussian process,amplitude,A,0,
+2024_GH->2024_Field,Gaussian process,amplitude,B,0,
+2024_Field->2024_GH,Gaussian process,amplitude,A,0,
+2024_Field->2024_GH,Gaussian process,amplitude,B,0,
+2025_GH->2025_Field,Gaussian process,amplitude,A,0,
+2025_GH->2025_Field,Gaussian process,amplitude,B,0,
+2025_Field->2025_GH,Gaussian process,amplitude,A,0,
+2025_Field->2025_GH,Gaussian process,amplitude,B,0,
+LODO->2024_GH,Gaussian process,amplitude,A,0,
+LODO->2024_GH,Gaussian process,amplitude,B,0,
+LODO->2024_Field,Gaussian process,amplitude,A,0,
+LODO->2024_Field,Gaussian process,amplitude,B,0,
+LODO->2025_GH,Gaussian process,amplitude,A,0,
+LODO->2025_GH,Gaussian process,amplitude,B,0,
+LODO->2025_Field,Gaussian process,amplitude,A,0,
+LODO->2025_Field,Gaussian process,amplitude,B,0,
+2024->2025,Gaussian process,amplitude,A,0,
+2024->2025,Gaussian process,amplitude,B,0,
+2025->2024,Gaussian process,amplitude,A,0,
+2025->2024,Gaussian process,amplitude,B,0,
+GH->Field,Gaussian process,amplitude,A,0,
+GH->Field,Gaussian process,amplitude,B,0,
+Field->GH,Gaussian process,amplitude,A,0,
+Field->GH,Gaussian process,amplitude,B,0,
+2024_GH->2025_GH,PLS-DA,derivative,A,0,1.0
+2024_GH->2025_GH,PLS-DA,derivative,B,0,1.0
+2025_GH->2024_GH,PLS-DA,derivative,A,4,0.9430555555555555
+2025_GH->2024_GH,PLS-DA,derivative,B,4,0.9430555555555555
+2024_Field->2025_Field,PLS-DA,derivative,A,0,0.9444444444444444
+2024_Field->2025_Field,PLS-DA,derivative,B,0,0.9444444444444444
+2025_Field->2024_Field,PLS-DA,derivative,A,2,0.8333333333333333
+2025_Field->2024_Field,PLS-DA,derivative,B,2,0.8333333333333333
+2024_GH->2024_Field,PLS-DA,derivative,A,0,1.0
+2024_GH->2024_Field,PLS-DA,derivative,B,0,1.0
+2024_Field->2024_GH,PLS-DA,derivative,A,0,0.9444444444444444
+2024_Field->2024_GH,PLS-DA,derivative,B,0,0.9444444444444444
+2025_GH->2025_Field,PLS-DA,derivative,A,4,0.9430555555555555
+2025_GH->2025_Field,PLS-DA,derivative,B,4,0.9430555555555555
+2025_Field->2025_GH,PLS-DA,derivative,A,2,0.8333333333333333
+2025_Field->2025_GH,PLS-DA,derivative,B,2,0.8333333333333333
+LODO->2024_GH,PLS-DA,derivative,A,4,0.8327156409717846
+LODO->2024_GH,PLS-DA,derivative,B,4,0.7911702723517468
+LODO->2024_Field,PLS-DA,derivative,A,0,0.7655812854442343
+LODO->2024_Field,PLS-DA,derivative,B,0,0.7636286144367429
+LODO->2025_GH,PLS-DA,derivative,A,1,0.9039814814814815
+LODO->2025_GH,PLS-DA,derivative,B,1,0.8560185185185185
+LODO->2025_Field,PLS-DA,derivative,A,3,0.7704920184835119
+LODO->2025_Field,PLS-DA,derivative,B,0,0.7147176713575579
+2024->2025,PLS-DA,derivative,A,1,0.9583333333333334
+2024->2025,PLS-DA,derivative,B,2,0.9618055555555556
+2025->2024,PLS-DA,derivative,A,2,0.7956332703213611
+2025->2024,PLS-DA,derivative,B,2,0.7655103969754253
+GH->Field,PLS-DA,derivative,A,0,0.715363106490233
+GH->Field,PLS-DA,derivative,B,0,0.6869289540012602
+Field->GH,PLS-DA,derivative,A,0,0.755
+Field->GH,PLS-DA,derivative,B,0,0.7330555555555556
+2024_GH->2025_GH,SVM-RBF,derivative,A,0,1.0
+2024_GH->2025_GH,SVM-RBF,derivative,B,0,1.0
+2025_GH->2024_GH,SVM-RBF,derivative,A,8,0.9388888888888889
+2025_GH->2024_GH,SVM-RBF,derivative,B,8,0.9388888888888889
+2024_Field->2025_Field,SVM-RBF,derivative,A,10,1.0
+2024_Field->2025_Field,SVM-RBF,derivative,B,6,1.0
+2025_Field->2024_Field,SVM-RBF,derivative,A,12,0.8333333333333333
+2025_Field->2024_Field,SVM-RBF,derivative,B,12,0.8333333333333333
+2024_GH->2024_Field,SVM-RBF,derivative,A,0,1.0
+2024_GH->2024_Field,SVM-RBF,derivative,B,0,1.0
+2024_Field->2024_GH,SVM-RBF,derivative,A,10,1.0
+2024_Field->2024_GH,SVM-RBF,derivative,B,6,1.0
+2025_GH->2025_Field,SVM-RBF,derivative,A,8,0.9388888888888889
+2025_GH->2025_Field,SVM-RBF,derivative,B,8,0.9388888888888889
+2025_Field->2025_GH,SVM-RBF,derivative,A,12,0.8333333333333333
+2025_Field->2025_GH,SVM-RBF,derivative,B,12,0.8333333333333333
+LODO->2024_GH,SVM-RBF,derivative,A,10,0.7609581320450886
+LODO->2024_GH,SVM-RBF,derivative,B,12,0.7264177693761815
+LODO->2024_Field,SVM-RBF,derivative,A,0,0.7489891829447596
+LODO->2024_Field,SVM-RBF,derivative,B,0,0.7577748022124203
+LODO->2025_GH,SVM-RBF,derivative,A,9,0.9201851851851852
+LODO->2025_GH,SVM-RBF,derivative,B,4,0.8567592592592591
+LODO->2025_Field,SVM-RBF,derivative,A,9,0.7515359168241966
+LODO->2025_Field,SVM-RBF,derivative,B,1,0.7239769306168172
+2024->2025,SVM-RBF,derivative,A,8,0.96875
+2024->2025,SVM-RBF,derivative,B,6,0.9548611111111112
+2025->2024,SVM-RBF,derivative,A,12,0.8653308128544422
+2025->2024,SVM-RBF,derivative,B,10,0.8345085066162571
+GH->Field,SVM-RBF,derivative,A,0,0.699892354547364
+GH->Field,SVM-RBF,derivative,B,0,0.6765122873345937
+Field->GH,SVM-RBF,derivative,A,0,0.7345833333333334
+Field->GH,SVM-RBF,derivative,B,0,0.7280555555555556
+2024_GH->2025_GH,Random Forest,derivative,A,0,1.0
+2024_GH->2025_GH,Random Forest,derivative,B,0,1.0
+2025_GH->2024_GH,Random Forest,derivative,A,0,0.9166666666666667
+2025_GH->2024_GH,Random Forest,derivative,B,0,0.9166666666666667
+2024_Field->2025_Field,Random Forest,derivative,A,1,1.0
+2024_Field->2025_Field,Random Forest,derivative,B,1,1.0
+2025_Field->2024_Field,Random Forest,derivative,A,0,0.625
+2025_Field->2024_Field,Random Forest,derivative,B,0,0.625
+2024_GH->2024_Field,Random Forest,derivative,A,0,1.0
+2024_GH->2024_Field,Random Forest,derivative,B,0,1.0
+2024_Field->2024_GH,Random Forest,derivative,A,1,1.0
+2024_Field->2024_GH,Random Forest,derivative,B,1,1.0
+2025_GH->2025_Field,Random Forest,derivative,A,0,0.9166666666666667
+2025_GH->2025_Field,Random Forest,derivative,B,0,0.9166666666666667
+2025_Field->2025_GH,Random Forest,derivative,A,0,0.625
+2025_Field->2025_GH,Random Forest,derivative,B,0,0.625
+LODO->2024_GH,Random Forest,derivative,A,3,0.7336350906672267
+LODO->2024_GH,Random Forest,derivative,B,2,0.710181772036687
+LODO->2024_Field,Random Forest,derivative,A,3,0.7917251277742772
+LODO->2024_Field,Random Forest,derivative,B,3,0.6996749632430161
+LODO->2025_GH,Random Forest,derivative,A,3,0.8875
+LODO->2025_GH,Random Forest,derivative,B,1,0.837037037037037
+LODO->2025_Field,Random Forest,derivative,A,2,0.7358660645522649
+LODO->2025_Field,Random Forest,derivative,B,3,0.6480781348456206
+2024->2025,Random Forest,derivative,A,1,0.9270833333333334
+2024->2025,Random Forest,derivative,B,0,0.9652777777777777
+2025->2024,Random Forest,derivative,A,3,0.8339886578449905
+2025->2024,Random Forest,derivative,B,2,0.869234404536862
+GH->Field,Random Forest,derivative,A,1,0.6207860743541272
+GH->Field,Random Forest,derivative,B,1,0.5854074774207099
+Field->GH,Random Forest,derivative,A,3,0.7766666666666666
+Field->GH,Random Forest,derivative,B,0,0.6786805555555555
+2024_GH->2025_GH,XGBoost,derivative,A,0,0.9722222222222222
+2024_GH->2025_GH,XGBoost,derivative,B,0,0.9722222222222222
+2025_GH->2024_GH,XGBoost,derivative,A,0,0.9076388888888889
+2025_GH->2024_GH,XGBoost,derivative,B,0,0.9076388888888889
+2024_Field->2025_Field,XGBoost,derivative,A,0,0.9722222222222222
+2024_Field->2025_Field,XGBoost,derivative,B,0,0.9722222222222222
+2025_Field->2024_Field,XGBoost,derivative,A,2,0.7083333333333334
+2025_Field->2024_Field,XGBoost,derivative,B,2,0.7083333333333334
+2024_GH->2024_Field,XGBoost,derivative,A,0,0.9722222222222222
+2024_GH->2024_Field,XGBoost,derivative,B,0,0.9722222222222222
+2024_Field->2024_GH,XGBoost,derivative,A,0,0.9722222222222222
+2024_Field->2024_GH,XGBoost,derivative,B,0,0.9722222222222222
+2025_GH->2025_Field,XGBoost,derivative,A,0,0.9076388888888889
+2025_GH->2025_Field,XGBoost,derivative,B,0,0.9076388888888889
+2025_Field->2025_GH,XGBoost,derivative,A,2,0.7083333333333334
+2025_Field->2025_GH,XGBoost,derivative,B,2,0.7083333333333334
+LODO->2024_GH,XGBoost,derivative,A,6,0.7600591612406358
+LODO->2024_GH,XGBoost,derivative,B,1,0.7658466358608136
+LODO->2024_Field,XGBoost,derivative,A,0,0.7724707694461946
+LODO->2024_Field,XGBoost,derivative,B,1,0.6917242526079955
+LODO->2025_GH,XGBoost,derivative,A,6,0.849537037037037
+LODO->2025_GH,XGBoost,derivative,B,0,0.8175925925925926
+LODO->2025_Field,XGBoost,derivative,A,3,0.8052711265140376
+LODO->2025_Field,XGBoost,derivative,B,3,0.7074406637261079
+2024->2025,XGBoost,derivative,A,0,0.9131944444444444
+2024->2025,XGBoost,derivative,B,2,0.9878472222222222
+2025->2024,XGBoost,derivative,A,6,0.8089886578449905
+2025->2024,XGBoost,derivative,B,0,0.8532892249527411
+GH->Field,XGBoost,derivative,A,0,0.5570520898970804
+GH->Field,XGBoost,derivative,B,0,0.41740180634320523
+Field->GH,XGBoost,derivative,A,0,0.7753472222222222
+Field->GH,XGBoost,derivative,B,0,0.6754166666666666
+2024_GH->2025_GH,Gaussian process,derivative,A,0,
+2024_GH->2025_GH,Gaussian process,derivative,B,0,
+2025_GH->2024_GH,Gaussian process,derivative,A,0,
+2025_GH->2024_GH,Gaussian process,derivative,B,0,
+2024_Field->2025_Field,Gaussian process,derivative,A,0,
+2024_Field->2025_Field,Gaussian process,derivative,B,0,
+2025_Field->2024_Field,Gaussian process,derivative,A,0,
+2025_Field->2024_Field,Gaussian process,derivative,B,0,
+2024_GH->2024_Field,Gaussian process,derivative,A,0,
+2024_GH->2024_Field,Gaussian process,derivative,B,0,
+2024_Field->2024_GH,Gaussian process,derivative,A,0,
+2024_Field->2024_GH,Gaussian process,derivative,B,0,
+2025_GH->2025_Field,Gaussian process,derivative,A,0,
+2025_GH->2025_Field,Gaussian process,derivative,B,0,
+2025_Field->2025_GH,Gaussian process,derivative,A,0,
+2025_Field->2025_GH,Gaussian process,derivative,B,0,
+LODO->2024_GH,Gaussian process,derivative,A,0,
+LODO->2024_GH,Gaussian process,derivative,B,0,
+LODO->2024_Field,Gaussian process,derivative,A,0,
+LODO->2024_Field,Gaussian process,derivative,B,0,
+LODO->2025_GH,Gaussian process,derivative,A,0,
+LODO->2025_GH,Gaussian process,derivative,B,0,
+LODO->2025_Field,Gaussian process,derivative,A,0,
+LODO->2025_Field,Gaussian process,derivative,B,0,
+2024->2025,Gaussian process,derivative,A,0,
+2024->2025,Gaussian process,derivative,B,0,
+2025->2024,Gaussian process,derivative,A,0,
+2025->2024,Gaussian process,derivative,B,0,
+GH->Field,Gaussian process,derivative,A,0,
+GH->Field,Gaussian process,derivative,B,0,
+Field->GH,Gaussian process,derivative,A,0,
+Field->GH,Gaussian process,derivative,B,0,

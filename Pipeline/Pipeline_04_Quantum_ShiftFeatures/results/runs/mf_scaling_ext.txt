@@ -1,0 +1,13 @@
+
+== drought, between species
+scaler               rep  one scale  per channel
+0          EMSC spectrum      0.552        0.556
+1        PROSPECT traits      0.546        0.537
+2       first derivative      0.522        0.550
+3                    raw      0.563        0.576
+target            CAAN4   CUPE  HEAN3  POCA19  RASA2   SEIT  SOBI2
+rep                                                               
+EMSC spectrum    -0.005  0.043 -0.013  -0.044  0.002 -0.039  0.024
+PROSPECT traits   0.030  0.007 -0.003   0.034 -0.004  0.000 -0.001
+first derivative -0.070  0.042 -0.022  -0.087 -0.011 -0.074  0.024
+raw               0.008 -0.037 -0.007  -0.003  0.012 -0.056 -0.011

@@ -1,0 +1,6 @@
+2024_GH->2025_GH same run repeated: 0.00e+00 | labels flipped: 0.00e+00 | AUC 0.887
+2025_GH->2024_GH same run repeated: 0.00e+00 | labels flipped: 0.00e+00 | AUC 0.882
+2024_Field->2025_Field same run repeated: 0.00e+00 | labels flipped: 0.00e+00 | AUC 0.760
+2025->2024 same run repeated: 0.00e+00 | labels flipped: 0.00e+00 | AUC 0.734
+2024->2025 same run repeated: 0.00e+00 | labels flipped: 0.00e+00 | AUC 0.863
+2025_Field->2024_Field same run repeated: 0.00e+00 | labels flipped: 0.00e+00 | AUC 0.847

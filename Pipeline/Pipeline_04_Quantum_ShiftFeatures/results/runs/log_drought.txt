@@ -1,0 +1,2 @@
+16 domains 1110 leaves
+drought done in 38 s

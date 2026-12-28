@@ -1,0 +1,48 @@
+
+== preprocessing
+kind      part                model                       variant   year    env   LODO
+0     spectrum  logistic regression                  as published  0.674  0.859  0.802
+1     spectrum  logistic regression              splice corrected  0.667  0.857  0.801
+2     spectrum  logistic regression            splice + smoothing  0.667  0.857  0.801
+3     spectrum  logistic regression  splice + absorbance log(1/R)  0.663  0.853  0.786
+4     spectrum  logistic regression          splice + vector norm  0.584  0.728  0.709
+5     spectrum  logistic regression                  splice + SNV  0.603  0.744  0.699
+6     spectrum  logistic regression                 splice + EMSC  0.589  0.816  0.753
+7     spectrum  logistic regression     splice + first derivative  0.575  0.857  0.807
+8     spectrum  logistic regression  splice + smoothed derivative  0.560  0.861  0.826
+9       scaler             raw + LR                none (centred)  0.780  0.830  0.790
+10      scaler             raw + LR                 one global SD  0.766  0.841  0.818
+11      scaler             raw + LR                       z-score  0.666  0.856  0.802
+12      scaler             raw + LR               z-score, clip 3  0.667  0.856  0.800
+13      scaler             raw + LR  robust (median, IQR), clip 3  0.657  0.859  0.803
+14      scaler             raw + LR                       min-max  0.707  0.855  0.811
+15      scaler        PROSPECT + LR                none (centred)  0.762  0.783  0.764
+16      scaler        PROSPECT + LR                 one global SD  0.804  0.800  0.798
+17      scaler        PROSPECT + LR                       z-score  0.716  0.798  0.759
+18      scaler        PROSPECT + LR               z-score, clip 3  0.716  0.800  0.758
+19      scaler        PROSPECT + LR  robust (median, IQR), clip 3  0.717  0.799  0.751
+20      scaler        PROSPECT + LR                       min-max  0.754  0.802  0.775
+21      scaler                   Q1                none (centred)  0.675  0.704  0.782
+22      scaler                   Q1                 one global SD  0.656  0.664  0.769
+23      scaler                   Q1                       z-score  0.726  0.802  0.668
+24      scaler                   Q1               z-score, clip 3  0.727  0.801  0.668
+25      scaler                   Q1  robust (median, IQR), clip 3  0.681  0.725  0.643
+26      scaler                   Q1                       min-max  0.731  0.737  0.831
+27      scaler                  PQK                none (centred)  0.676  0.758  0.785
+28      scaler                  PQK                 one global SD  0.669  0.754  0.783
+29      scaler                  PQK                       z-score  0.529  0.758  0.678
+30      scaler                  PQK               z-score, clip 3  0.534  0.747  0.671
+31      scaler                  PQK  robust (median, IQR), clip 3  0.548  0.735  0.683
+32      scaler                  PQK                       min-max  0.584  0.648  0.735
+33      scaler                  Q4b                none (centred)  0.665  0.769  0.749
+34      scaler                  Q4b                 one global SD  0.669  0.768  0.753
+35      scaler                  Q4b                       z-score  0.796  0.733  0.779
+36      scaler                  Q4b               z-score, clip 3  0.787  0.734  0.777
+37      scaler                  Q4b  robust (median, IQR), clip 3  0.762  0.723  0.761
+38      scaler                  Q4b                       min-max  0.771  0.760  0.792
+39      scaler      Q4b no coupling                none (centred)  0.698  0.729  0.751
+40      scaler      Q4b no coupling                 one global SD  0.700  0.731  0.748
+41      scaler      Q4b no coupling                       z-score  0.777  0.707  0.777
+42      scaler      Q4b no coupling               z-score, clip 3  0.771  0.708  0.780
+43      scaler      Q4b no coupling  robust (median, IQR), clip 3  0.743  0.708  0.754
+44      scaler      Q4b no coupling                       min-max  0.767  0.735  0.774

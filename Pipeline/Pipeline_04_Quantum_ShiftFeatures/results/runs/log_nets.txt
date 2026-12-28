@@ -1,0 +1,11 @@
+amplitude Dressed-QNN
+amplitude Exchange-QNN
+amplitude Separable-Dressed-QNN
+amplitude PM-Fourier-MLP
+amplitude PM-MLP
+derivative Dressed-QNN
+derivative Exchange-QNN
+derivative Separable-Dressed-QNN
+derivative PM-Fourier-MLP
+derivative PM-MLP
+nets done in 401 s
